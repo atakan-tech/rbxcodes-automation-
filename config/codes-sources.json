@@ -1,0 +1,15 @@
+{
+  "includeCurated": true,
+  "extraGames": 15,
+  "batchSize": 50,
+  "requestPauseSeconds": 0.35,
+  "feeds": [
+    {
+      "name": "Öffentlicher Code-Feed",
+      "url": "",
+      "enabled": false,
+      "gameSlug": "",
+      "note": "Öffentlichen RSS- oder Atom-Feed eintragen, enabled auf true setzen. Ohne gameSlug muss der Eintrag einen Spielnamen oder Slug aus config/games-catalog.json enthalten. Leere oder deaktivierte Feeds werden übersprungen. Es werden nur Codes gespeichert, die der Feed wörtlich nennt."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "updatesAndEvents": {
+    "includeCurated": true,
+    "extraGames": 25,
+    "batchSize": 50,
+    "maxUpdates": 120,
+    "requestPauseSeconds": 0.4
+  },
+  "monthlyRanking": {
+    "includeCurated": true,
+    "extraGames": 69,
+    "batchSize": 50,
+    "topN": 50,
+    "snapshotRetentionDays": 45,
+    "growthWindowDays": 30,
+    "requestPauseSeconds": 0.35
+  }
+}
