@@ -1,0 +1,108 @@
+{
+  "updatedAt": "2026-12-17T21:38:57Z",
+  "channelId": "1583222903275659356",
+  "lastMessageId": "1583228197695127695",
+  "followedChannels": [
+    {
+      "messageId": "1583225988115075165",
+      "followedAt": "2026-12-17T20:54:50Z",
+      "label": "BlushCrunch Studio #📢-announcement",
+      "guildName": "BlushCrunch Studio",
+      "channelName": "📢-announcement",
+      "sourceGuildId": "969934252844138496",
+      "sourceChannelId": "969959236085899284"
+    },
+    {
+      "messageId": "1583226295754686517",
+      "followedAt": "2026-12-17T20:56:03Z",
+      "label": "Steal an Egg #📢┇announcements",
+      "guildName": "Steal an Egg",
+      "channelName": "📢┇announcements",
+      "sourceGuildId": "1536773161868198028",
+      "sourceChannelId": "1536776534856302693"
+    },
+    {
+      "messageId": "1583226359096807578",
+      "followedAt": "2026-12-17T20:56:18Z",
+      "label": "Steal an Egg #📣┇updates",
+      "guildName": "Steal an Egg",
+      "channelName": "📣┇updates",
+      "sourceGuildId": "1536773161868198028",
+      "sourceChannelId": "1536776591563292826"
+    },
+    {
+      "messageId": "1583226415229173947",
+      "followedAt": "2026-12-17T20:56:32Z",
+      "label": "BlushCrunch Studio #📄-changelogs",
+      "guildName": "BlushCrunch Studio",
+      "channelName": "📄-changelogs",
+      "sourceGuildId": "969934252844138496",
+      "sourceChannelId": "969959279626960926"
+    },
+    {
+      "messageId": "1583227236159455386",
+      "followedAt": "2026-12-17T20:59:48Z",
+      "label": "Steal a Brainrot #📣┃announcements",
+      "guildName": "Steal a Brainrot",
+      "channelName": "📣┃announcements",
+      "sourceGuildId": "1376018788041887795",
+      "sourceChannelId": "1447619798744698991"
+    },
+    {
+      "messageId": "1583227262621450301",
+      "followedAt": "2026-12-17T20:59:54Z",
+      "label": "Steal a Brainrot #👀┃meta-sneak-peaks",
+      "guildName": "Steal a Brainrot",
+      "channelName": "👀┃meta-sneak-peaks",
+      "sourceGuildId": "1376018788041887795",
+      "sourceChannelId": "1450933730041532536"
+    },
+    {
+      "messageId": "1583227511544881204",
+      "followedAt": "2026-12-17T21:00:53Z",
+      "label": "Nosniy Games #announcements",
+      "guildName": "Nosniy Games",
+      "channelName": "announcements",
+      "sourceGuildId": "170261767480410112",
+      "sourceChannelId": "1343344587258724362"
+    },
+    {
+      "messageId": "1583227654180573258",
+      "followedAt": "2026-12-17T21:01:27Z",
+      "label": "Nosniy Games #updates",
+      "guildName": "Nosniy Games",
+      "channelName": "updates",
+      "sourceGuildId": "170261767480410112",
+      "sourceChannelId": "554317618916360192"
+    },
+    {
+      "messageId": "1583227768366309521",
+      "followedAt": "2026-12-17T21:01:54Z",
+      "label": "Brookhaven #📣┃game-announcements",
+      "guildName": "Brookhaven",
+      "channelName": "📣┃game-announcements",
+      "sourceGuildId": "482308357248647177",
+      "sourceChannelId": "1334210709948727326"
+    },
+    {
+      "messageId": "1583227871990784205",
+      "followedAt": "2026-12-17T21:02:19Z",
+      "label": "Brookhaven #🎮┃game-updates",
+      "guildName": "Brookhaven",
+      "channelName": "🎮┃game-updates",
+      "sourceGuildId": "482308357248647177",
+      "sourceChannelId": "1337506603506860094"
+    },
+    {
+      "messageId": "1583228197695127695",
+      "followedAt": "2026-12-17T21:03:37Z",
+      "label": "Adopt Me! #announcements",
+      "guildName": "Adopt Me!",
+      "channelName": "announcements",
+      "sourceGuildId": "602275027802652673",
+      "sourceChannelId": "602277125105385475"
+    }
+  ],
+  "items": [],
+  "detectedCodes": []
+}
