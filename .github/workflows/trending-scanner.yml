@@ -1,0 +1,42 @@
+name: Roblox Trending Scanner
+
+on:
+  schedule:
+    - cron: "15 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trending-scanner
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Trending-Spiele suchen
+        run: python scripts/trending_scanner.py
+
+      - name: Ergebnisse speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/trending-candidates.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update Roblox trending candidates"
+            git push
+          else
+            echo "Keine Änderungen gefunden."
+          fi
