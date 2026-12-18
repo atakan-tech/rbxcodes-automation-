@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:57:52Z",
+  "generatedAt": "2026-12-18T23:55:52Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -223,19 +223,6 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/notoriety-a-payday-experience"
     },
     {
-      "eventId": "6160702129454580326",
-      "universeId": 10776693015,
-      "slug": "anime-pixel-defense",
-      "gameName": "Anime Pixel Defense",
-      "title": "UPD 4 + TRADE + ADMIN",
-      "description": "",
-      "startTime": "2026-12-16T15:30:44.91+00:00",
-      "endTime": "2026-12-18T17:27:44.91+00:00",
-      "eventStatus": "active",
-      "eventUrl": "https://www.roblox.com/events/6160702129454580326",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/anime-pixel-defense"
-    },
-    {
       "eventId": "1929231146154066485",
       "universeId": 6035872082,
       "slug": "rivals",
@@ -262,6 +249,19 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/rivals"
     },
     {
+      "eventId": "2703420835546399367",
+      "universeId": 66654135,
+      "slug": "murder-mystery-2",
+      "gameName": "Murder Mystery 2",
+      "title": "Christmas 2026",
+      "description": "",
+      "startTime": "2026-12-18T20:00:00+00:00",
+      "endTime": "2027-01-18T20:00:10.958+00:00",
+      "eventStatus": "active",
+      "eventUrl": "https://www.roblox.com/events/2703420835546399367",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/murder-mystery-2"
+    },
+    {
       "eventId": "3385270472418656854",
       "universeId": 5569032992,
       "slug": "dandy-s-world",
@@ -270,22 +270,9 @@
       "description": "- Something is different about Experimental Twisted Bobette\n- New skin pack with emotes featuring music from the new official Dandy’s World song, It’s Christmas!\n",
       "startTime": "2026-12-18T20:00:15.497+00:00",
       "endTime": "2026-12-25T20:00:15.497+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/3385270472418656854",
       "rbxcodesUrl": "https://rbxcodes.online/codes/dandy-s-world"
-    },
-    {
-      "eventId": "2180524761097044555",
-      "universeId": 79301772,
-      "slug": "plane-crazy-update",
-      "gameName": "🔨Plane Crazy🔨 [UPDATE]",
-      "title": "Winter event",
-      "description": "Find the hidden winter event items for a limited time around the map",
-      "startTime": "2026-12-18T22:00:51.78+00:00",
-      "endTime": "2027-03-17T22:00:51.78+00:00",
-      "eventStatus": "upcoming",
-      "eventUrl": "https://www.roblox.com/events/2180524761097044555",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/plane-crazy-update"
     },
     {
       "eventId": "3708110008926470813",
@@ -296,9 +283,22 @@
       "description": "Floor 35 opens on Christmas Eve. Rumor has it Nicholas the Renegade will turn up somewhere in its huge winter forest, the Forest of Wandering.",
       "startTime": "2026-12-18T23:00:32.212+00:00",
       "endTime": "2026-12-28T06:00:32.212+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/3708110008926470813",
       "rbxcodesUrl": "https://rbxcodes.online/codes/link-start"
+    },
+    {
+      "eventId": "2180524761097044555",
+      "universeId": 79301772,
+      "slug": "plane-crazy-update",
+      "gameName": "🔨Plane Crazy🔨 [UPDATE]",
+      "title": "Winter event",
+      "description": "Find the hidden winter event items for a limited time around the map",
+      "startTime": "2026-12-19T00:20:51.78+00:00",
+      "endTime": "2027-03-17T22:00:51.78+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/2180524761097044555",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/plane-crazy-update"
     },
     {
       "eventId": "8970150012182987346",
@@ -312,19 +312,6 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/8970150012182987346",
       "rbxcodesUrl": "https://rbxcodes.online/codes/red-vs-blue-plane-wars"
-    },
-    {
-      "eventId": "6005772570427785874",
-      "universeId": 98929893,
-      "slug": "dragon-ball-rage",
-      "gameName": "Dragon Ball Rage",
-      "title": "The Winter Solstice",
-      "description": "A primordial force has awoken from its slumber, sending an ominous chill throughout the islands of Dragon Ball Rage. Watch the skies, traveler.\n\n- Everwinter Island has surfaced once more, harboring an ancient secret 💫 \n- Event enemies appear for a limited time! Defeat them to earn seasonal rewards! 🐅 \n- Battle Garuri to acquire his skills; a new ability awaits those looking to push their limits... ❄️\n- Limited-time bundle \"Gift of Polaris\", featuring a remastered event form and Winter-themed cosmetics 🎁\n- More balance changes 📜",
-      "startTime": "2026-12-19T12:32:42.869+00:00",
-      "endTime": "2027-01-31T20:32:42.869+00:00",
-      "eventStatus": "upcoming",
-      "eventUrl": "https://www.roblox.com/events/6005772570427785874",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/dragon-ball-rage"
     },
     {
       "eventId": "3876122601380250161",
@@ -409,8 +396,8 @@
       "universeId": 6931042565,
       "slug": "volleyball-legends",
       "gameName": "Volleyball Legends",
-      "title": "The CHRISTMAS Special!",
-      "description": "A CHRISTMAS surprise is coming…!\n",
+      "title": "STYLES RETURNING",
+      "description": "A whole bunch of styles are back for Christmas!\n\nStay tuned with the special STYLOTRON and follow the countdowns!\n\nPlus 2X LUCK for ALL OF DECEMBER!\n\nAnd we have a LOT in store for CHRISTMAS!",
       "startTime": "2026-12-19T16:30:19.417+00:00",
       "endTime": "2026-12-25T16:20:19.417+00:00",
       "eventStatus": "upcoming",
@@ -520,6 +507,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/2907122218580443699",
       "rbxcodesUrl": "https://rbxcodes.online/codes/toilet-tower-defense"
+    },
+    {
+      "eventId": "6005772570427785874",
+      "universeId": 98929893,
+      "slug": "dragon-ball-rage",
+      "gameName": "Dragon Ball Rage",
+      "title": "The Winter Solstice",
+      "description": "A primordial force has awoken from its slumber, sending an ominous chill throughout the islands of Dragon Ball Rage. Watch the skies, traveler.\n\n- Everwinter Island has surfaced once more, harboring an ancient secret 💫 \n- Event enemies appear for a limited time! Defeat them to earn seasonal rewards! 🐅 \n- Battle Garuri to acquire his skills; a new ability awaits those looking to push their limits... ❄️\n- Limited-time bundle \"Gift of Polaris\", featuring a remastered event form and Winter-themed cosmetics 🎁\n- More balance changes 📜",
+      "startTime": "2026-12-21T12:32:42.869+00:00",
+      "endTime": "2027-01-31T20:32:42.869+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/6005772570427785874",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/dragon-ball-rage"
     },
     {
       "eventId": "7459789059337093754",
@@ -650,6 +650,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/4365375306264085106",
       "rbxcodesUrl": "https://rbxcodes.online/codes/steal-a-brainrot"
+    },
+    {
+      "eventId": "7712504572108997375",
+      "universeId": 10775691788,
+      "slug": "throw-an-egg-into-space",
+      "gameName": "Throw An Egg Into Space",
+      "title": "???",
+      "description": "",
+      "startTime": "2026-12-26T14:00:57.116+00:00",
+      "endTime": "2027-01-01T21:55:57.116+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/7712504572108997375",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/throw-an-egg-into-space"
     },
     {
       "eventId": "7642335920972235315",
