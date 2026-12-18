@@ -562,7 +562,6 @@ def merge_new_codes(store: dict, slug: str, found: list[Candidate], today: str) 
         additions.append(
             {
                 "code": cand.code,
-                "status": "expired",
                 "reward": cand.reward,
                 "source": cand.source,
                 "foundAt": today,
@@ -667,6 +666,10 @@ def main(argv=None) -> int:
     except ValueError as exc:
         log(f"FEHLER: {exc}\nAbbruch, um bestehende Codes nicht zu gefährden.")
         return 1
+    if raw_store is not None and not isinstance(raw_store, dict):
+        log(f"FEHLER: {expired_path} hat nicht das erwartete Format (Objekt).\n"
+            "Abbruch, um bestehende Codes nicht zu gefährden.")
+        return 1
     store: dict = raw_store if isinstance(raw_store, dict) else {"updatedAt": None, "games": {}}
     if not isinstance(store.get("games"), dict):
         store["games"] = {}
@@ -710,6 +713,8 @@ def main(argv=None) -> int:
             return
         state["lastRun"] = utc_now().strftime("%Y-%m-%dT%H:%M:%SZ")
         if store != baseline or not store_existed:
+            if not store.get("updatedAt"):
+                store["updatedAt"] = utc_now().strftime("%Y-%m-%dT%H:%M:%SZ")
             write_json(expired_path, store)
         write_json(state_path, state)
 
