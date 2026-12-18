@@ -9,8 +9,8 @@ rbxcodes.online und merged sie in ``data/expired-codes.json``.
 
 Ablauf pro Lauf
 ---------------
-1. Slugs laden: ``https://rbxcodes.online/sitemap.xml`` (nur ``/codes/<slug>``
-   ohne Sprachpräfix) -> Cache in ``data/games-slugs.json``.
+1. Slugs laden: Cache ``data/games-slugs.json`` (volle Spieleliste) + neue ``/codes/<slug>``
+   aus ``https://rbxcodes.online/sitemap.xml`` werden zusammengeführt (bestehende bleiben erhalten).
 2. Die nächsten ``--batch-size`` noch nicht geprüften Spiele bestimmen
    (Fortschritt in ``data/expired-backfill-state.json``).
 3. Pro Spiel:
@@ -271,12 +271,23 @@ def load_catalogue(http: Http, cache_path: Path, force_refresh: bool) -> list[st
     log("Lade Slugs aus der Sitemap ...")
     slugs = fetch_sitemap_slugs(http)
     if slugs:
-        write_json(
-            cache_path,
-            {"updatedAt": utc_now().strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(slugs), "slugs": slugs},
+        # Merge statt Ersetzen: bestehende Cache-Slugs (z. B. die volle Spieleliste)
+        # bleiben erhalten, auch wenn die Sitemap (Smart-Mix) nur noch wenige Spiele listet.
+        merged = list(cached_slugs)
+        known = set(merged)
+        added = 0
+        for s in slugs:
+            if s not in known:
+                known.add(s)
+                merged.append(s)
+                added += 1
+        payload = dict(cache) if isinstance(cache, dict) else {}
+        payload.update(
+            {"updatedAt": utc_now().strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(merged), "slugs": merged}
         )
-        log(f"  {len(slugs)} Slugs gefunden und gecached.")
-        return slugs
+        write_json(cache_path, payload)
+        log(f"  {len(slugs)} Slugs in der Sitemap, {added} neu -> {len(merged)} Slugs im Cache (bestehende bleiben erhalten).")
+        return merged
     if cached_slugs:
         log(f"  Sitemap nicht verfügbar -> nutze alten Cache ({len(cached_slugs)} Spiele).")
         return cached_slugs
