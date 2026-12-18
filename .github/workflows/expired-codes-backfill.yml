@@ -9,7 +9,7 @@ on:
       batch_size:
         description: "Anzahl Spiele pro Lauf"
         required: false
-        default: "50"
+        default: "100"
         type: string
       slug:
         description: "Optional: einzelne(r) Slug(s), kommagetrennt (ignoriert den Batch-Fortschritt)"
@@ -17,10 +17,9 @@ on:
         default: ""
         type: string
   schedule:
-    # Alle 3 Stunden (8 Läufe/Tag x 50 Spiele = ~400 Spiele/Tag -> ~3.000 Spiele in ca. 8 Tagen).
+    # Stündlich (24 Läufe/Tag x 100 Spiele = ~2.400 Spiele/Tag). ~12 Sek./Spiel -> ~20 Min. pro Lauf.
     # Ist der Katalog durch, beendet sich das Skript in Sekunden ("Nichts zu tun").
-    # Seltener gewünscht? z. B. "17 */6 * * *" (alle 6 Std.) oder "17 4 * * *" (täglich).
-    - cron: "17 */3 * * *"
+    - cron: "7 * * * *"
 
 permissions:
   contents: write
@@ -51,7 +50,7 @@ jobs:
 
       - name: Run backfill
         env:
-          BATCH_SIZE: ${{ inputs.batch_size || '50' }}
+          BATCH_SIZE: ${{ inputs.batch_size || '100' }}
           SLUG: ${{ inputs.slug || '' }}
         run: |
           args=(--batch-size "$BATCH_SIZE" --max-minutes 45)
