@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:07:41Z",
+  "generatedAt": "2026-12-18T13:20:13Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -533,6 +533,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/2907122218580443699",
       "rbxcodesUrl": "https://rbxcodes.online/codes/toilet-tower-defense"
+    },
+    {
+      "eventId": "7459789059337093754",
+      "universeId": 88070565,
+      "slug": "welcome-to-bloxburg",
+      "gameName": "[🛠️] Welcome to Bloxburg ",
+      "title": "🏡 New Prebuilt! 🏡",
+      "description": "Hej Bloxburgers!! 👋\n\nBring your Bloxburg roleplay family together this Winter in \"Countryside Comfort\", our cozy new farmhouse prebuilt by capdo! 🏡",
+      "startTime": "2026-12-21T13:00:29.01+00:00",
+      "endTime": "2026-12-28T12:55:29.01+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/7459789059337093754",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/welcome-to-bloxburg"
     },
     {
       "eventId": "3531800201534767727",
