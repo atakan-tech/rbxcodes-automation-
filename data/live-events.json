@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:28:15Z",
+  "generatedAt": "2026-12-18T01:27:26Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -383,8 +383,8 @@
       "universeId": 10563114921,
       "slug": "steal-an-egg",
       "gameName": "Steal An Egg",
-      "title": "TRADING IS COMING!",
-      "description": "🎁 Trading is coming to Steal an Egg NEXT WEEK!\n\nBut there’s one problem… Krampus has captured Santa and stolen the Trade Hub Snow Globe!\n\nYou’ll need to storm Krampus Castle, defeat Krampus and free Santa to unlock the Trade Hub! 🎄",
+      "title": "Krampus Is Coming",
+      "description": "Krampus has captured Santa and invaded the christmas world.\n\nStorm Krampus Castle, defeat Krampus and free Santa",
       "startTime": "2026-12-19T15:00:31.652+00:00",
       "endTime": "2026-12-23T19:00:31.652+00:00",
       "eventStatus": "upcoming",
@@ -422,8 +422,8 @@
       "universeId": 6931042565,
       "slug": "volleyball-legends",
       "gameName": "Volleyball Legends",
-      "title": "UPDATE 101",
-      "description": "Sign up for the next content update!",
+      "title": "The CHRISTMAS Special!",
+      "description": "A CHRISTMAS surprise is coming…!\n",
       "startTime": "2026-12-19T16:30:19.417+00:00",
       "endTime": "2026-12-25T16:20:19.417+00:00",
       "eventStatus": "upcoming",
@@ -561,6 +561,19 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/update-fnaf-rp-tprr"
     },
     {
+      "eventId": "3087064344238883411",
+      "universeId": 10773025436,
+      "slug": "link-start",
+      "gameName": "Link Start",
+      "title": "Christmas Eve",
+      "description": "EMPOWERED NICHOLAS - 2x drop rates.\nFor 24 hours, monsters in Santa hats drop twice the candy canes.\n\nAt 00:00 UTC, Nicholas the Renegade drops into the clearing at the giant fir in Myujen, stronger than at any other time in the event. Everyone in the game at midnight gets a Christmas Eve title that cannot be earned again!\n\nEMPOWERED NICHOLAS AT:\n\nLos Angeles: 4 pm, 24 Dec\nNew York: 7 pm, 24 Dec\nSão Paulo: 9 pm, 24 Dec\nLondon: midnight\nBerlin / Paris: 1 am, 25 Dec\nManila: 8 am, 25 Dec\nSydney: 11 am, 25 Dec",
+      "startTime": "2026-12-24T12:00:51.572+00:00",
+      "endTime": "2026-12-25T12:00:51.572+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/3087064344238883411",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/link-start"
+    },
+    {
       "eventId": "6505370204994929259",
       "universeId": 107172930,
       "slug": "upd-horrific-housing",
@@ -611,6 +624,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/4365375306264085106",
       "rbxcodesUrl": "https://rbxcodes.online/codes/steal-a-brainrot"
+    },
+    {
+      "eventId": "7642335920972235315",
+      "universeId": 6931042565,
+      "slug": "volleyball-legends",
+      "gameName": "Volleyball Legends",
+      "title": "UPDATE 102",
+      "description": "Sign up for the next content update!",
+      "startTime": "2026-12-26T16:30:19.417+00:00",
+      "endTime": "2027-01-01T16:20:19.417+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/7642335920972235315",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/volleyball-legends"
     },
     {
       "eventId": "1653444644264084238",
