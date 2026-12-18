@@ -29,4 +29,4 @@ jobs:
         env:
           SCANNER_TOKEN: ${{ secrets.CREATOR_SCANNER_TOKEN }}
           RBX_SITE: https://rbxcodes.online
-        run: python scan_creators.py
+        run: python scripts/scan_creators.py --watchlist data/creators-watchlist.json
