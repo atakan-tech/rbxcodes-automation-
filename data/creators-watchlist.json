@@ -1,0 +1,5 @@
+{
+  "_hinweis": "Pro Eintrag entweder 'id' (UC… Kanal-ID) oder 'handle' (@name) angeben, 'name' ist optional. Der Scanner schaltet nur Kanäle frei, deren YouTube-Bio oder Links die Domain enthalten.",
+  "site_domain": "rbxcodes.online",
+  "channels": []
+}
