@@ -1,18 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:00:10Z",
-  "discovered": [
-    {
-      "gameSlug": "disaster-island-survival",
-      "gameName": "Disaster Island 🏝️ Survival",
-      "universeId": 5111507958,
-      "code": "100KLIKES",
-      "reward": "",
-      "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/14833592591",
-      "firstSeenAt": "2026-12-19T22:00:10Z",
-      "lastCheckedAt": "2026-12-19T22:00:10Z",
-      "source": "roblox-description"
-    }
-  ],
+  "generatedAt": "2026-12-19T22:32:17Z",
+  "discovered": [],
   "removed": []
 }
