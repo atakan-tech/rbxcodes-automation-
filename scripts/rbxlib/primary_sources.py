@@ -246,6 +246,175 @@ def is_high_confidence_code(token: str) -> bool:
     return True
 
 
+HIGH_CONFIDENCE_SOURCE_MAP = {
+    "roblox_description": "roblox-description",
+    "roblox_group_shout": "roblox-group-shout",
+}
+
+HIGH_CONFIDENCE_STOPWORDS = EXTRA_FALSE_POSITIVES | {
+    "update", "free", "like", "likes", "game", "games", "group", "discord", "roblox",
+    "new", "code", "codes", "redeem", "thank", "thanks", "soon", "here", "more",
+    "link", "join", "play", "coming", "patch", "fixes", "event", "reward", "rewards",
+    "bonus", "active", "expired", "working", "today", "beta", "alpha", "vip", "admin",
+    "mod", "dev", "server", "shop", "store", "trade", "help", "info", "rules", "faq",
+    "wiki", "twitter", "youtube", "tiktok", "trello", "none", "tba", "tbd", "yes", "no",
+    "all", "the", "and", "for", "with", "from", "your", "our", "out", "now", "get",
+    "use", "try", "off", "win", "pro", "max", "top", "big", "fun", "lol", "omg", "wow",
+    "hey", "bye", "day", "gift", "gifts", "pack", "packs", "cash", "gems", "coins",
+    "gold", "boost", "luck", "skin", "skins", "item", "items", "pet", "pets", "box",
+    "crate", "spin", "spins", "roll", "rolls", "key", "keys", "pass", "gamepass",
+    "christmas", "winter", "summer", "halloween", "release", "secret", "special", "promo",
+}
+
+AUTO_PROMOTE_TOKEN_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_\-!]{2,23}$")
+DATE_LIKE_RE = re.compile(
+    r"^(?:\d{4}|\d{1,2}[-/]\d{1,2}(?:[-/]\d{2,4})?|\d{4}-\d{1,2}(?:-\d{1,2})?)$"
+)
+URL_OR_HANDLE_FRAGMENTS = (
+    "http", "www.", ".com", ".gg", ".net", ".org", ".io", "@",
+    "discord", "trello", "twitter", "youtube", "tiktok",
+)
+
+
+def is_high_confidence_primary_candidate(candidate: dict) -> bool:
+    """Strict gate for auto-promoting official Roblox description/group-shout codes live.
+
+    Requires:
+      - Official primary source (roblox_description or roblox_group_shout) and active status
+      - Strict token hygiene (length 3-24, no stopwords, no pure numbers/dates, no URLs/handles)
+      - Explicit code-announcement context immediately next to the token
+      - No expired, milestone ("next code at ..."), or non-promo ("floor code") context
+    """
+    if not isinstance(candidate, dict):
+        return False
+    if candidate.get("sourceType") not in HIGH_CONFIDENCE_SOURCE_MAP:
+        return False
+    if str(candidate.get("status") or "").casefold() != "active":
+        return False
+
+    code = str(candidate.get("code") or "").strip()
+    if len(code) < 3 or len(code) > 24:
+        return False
+    if not AUTO_PROMOTE_TOKEN_RE.match(code):
+        return False
+    if code.isdigit() or DATE_LIKE_RE.match(code):
+        return False
+
+    low = code.casefold()
+    if low in HIGH_CONFIDENCE_STOPWORDS:
+        return False
+    if any(frag in low for frag in URL_OR_HANDLE_FRAGMENTS):
+        return False
+
+    snippet = str(candidate.get("snippet") or "")
+    if not snippet:
+        return False
+
+    esc = re.escape(code)
+    q = r"""["'\x60\u201c\u201d]?"""
+    # Reject truncated tokens immediately followed by version dot or backslash (e.g. V1.2.0 or PET\1BVISITS)
+    boundary_end = r"(?=$|(?![A-Za-z0-9_\-!\\])(?!\.[A-Za-z0-9]))"
+
+    # Reject milestone announcements ("next code at 50K", "Next Code: 120K likes")
+    if re.search(
+        rf"(?i)\bnext\s+codes?\s*(?:at|@|:|=|-)?\s*{q}{esc}{q}{boundary_end}",
+        snippet,
+    ):
+        return False
+    if re.search(
+        rf"(?i)\b(?:new|another)\s+codes?\s*(?:at|@)\s*{q}{esc}{q}{boundary_end}",
+        snippet,
+    ):
+        return False
+
+    # Reject non-promo codes (door/floor/safe/pin/vault/room/error/invite codes)
+    if re.search(
+        rf"(?i)\b(?:floor|door|safe|pin|gate|vault|room|pass|zip|area|qr|access|invite|server|error)\s+code\s*[:=\-]?\s*{q}{esc}{q}{boundary_end}",
+        snippet,
+    ):
+        return False
+
+    # Reject expired/previous/old/removed context around the token
+    if re.search(
+        rf"(?i)\b(?:expired|old|previous|prev|invalid|inactive|removed|patched)\s+(?:codes?\s*[:=\-]?\s*)?{q}{esc}{q}{boundary_end}",
+        snippet,
+    ):
+        return False
+    if re.search(
+        rf"(?i){q}{esc}{q}\s*(?:\(|\[|-|:)?\s*\b(?:expired|invalid|old|inactive|removed)\b",
+        snippet,
+    ):
+        return False
+
+    direct_patterns = (
+        rf"(?i)\b(?:use|redeem|enter|try|claim)\s+(?:the\s+)?(?:(?:new|latest|active|free|working|bonus|secret|special|promo|gift)\s+)?codes?\s*(?:is|=|:|-|\u2013|\u2014|->|=>)?\s*{q}{esc}{q}{boundary_end}",
+        rf"(?i)\bcodes?\s*(?:is|are|=|:|-|\u2013|\u2014|->|=>)\s*{q}{esc}{q}{boundary_end}",
+        rf"""(?i)\b(?:new|latest|active|current|working|free|bonus|secret|special|promo|gift)\s+code\s+["'\x60\u201c\u201d]{esc}["'\x60\u201c\u201d]{boundary_end}""",
+        rf"(?i)(?:^|\s)!code\s+{esc}{boundary_end}",
+        rf"""(?i)\bcodes?\s*[:=]\s*(?:["'\x60\u201c\u201d]?[A-Za-z0-9_\-!]{{3,24}}["'\x60\u201c\u201d]?\s*[,/|]\s*){{1,6}}{q}{esc}{q}{boundary_end}""",
+    )
+    return any(re.search(pat, snippet) for pat in direct_patterns)
+
+
+def candidate_to_code_found(candidate: dict) -> dict:
+    """Convert a high-confidence primary candidate into a merge_codes found item."""
+    source_type = str(candidate.get("sourceType") or "roblox_description")
+    return {
+        "gameSlug": str(candidate["slug"]),
+        "gameName": str(candidate["game"]),
+        "universeId": int(candidate["universeId"]),
+        "code": str(candidate["code"]).strip(),
+        "reward": str(candidate.get("reward") or "").strip(),
+        "status": "active",
+        "sourceUrl": str(candidate["sourceUrl"]),
+        "source": HIGH_CONFIDENCE_SOURCE_MAP.get(source_type, "roblox-description"),
+        "official": True,
+    }
+
+
+def split_primary_candidates(
+    candidates: list[dict],
+    existing_codes: list[dict] | None = None,
+) -> tuple[list[dict], list[dict]]:
+    """Split candidates into (auto_promoted_found, review_only_candidates).
+
+    Deduplicates case-insensitively against existing_codes and within the batch.
+    """
+    existing_by_uid: set[tuple[int, str]] = set()
+    existing_by_slug: set[tuple[str, str]] = set()
+    for rec in existing_codes or []:
+        if not isinstance(rec, dict) or not rec.get("code"):
+            continue
+        ck = str(rec["code"]).strip().casefold()
+        if rec.get("universeId"):
+            existing_by_uid.add((int(rec["universeId"]), ck))
+        if rec.get("gameSlug"):
+            existing_by_slug.add((str(rec["gameSlug"]).strip().casefold(), ck))
+
+    promoted: list[dict] = []
+    review_only: list[dict] = []
+    seen_promoted: set[tuple[int, str]] = set()
+
+    for cand in candidates:
+        if not isinstance(cand, dict) or not cand.get("code"):
+            continue
+        uid = int(cand.get("universeId") or 0)
+        slug_key = str(cand.get("slug") or "").strip().casefold()
+        code_key = str(cand["code"]).strip().casefold()
+
+        if (uid, code_key) in existing_by_uid or (slug_key, code_key) in existing_by_slug:
+            continue
+
+        if is_high_confidence_primary_candidate(cand):
+            if (uid, code_key) not in seen_promoted:
+                seen_promoted.add((uid, code_key))
+                promoted.append(candidate_to_code_found(cand))
+        else:
+            review_only.append(cand)
+
+    return promoted, review_only
+
+
 def extract_social_links(text: str | None) -> dict[str, list[str]]:
     """Extract official X handles, YouTube channels, Discord invites, and Trello boards from text."""
     if not text:
@@ -298,18 +467,31 @@ def extract_social_links(text: str | None) -> dict[str, list[str]]:
     }
 
 
-def _snippet_around(text: str, token: str, radius: int = 90) -> str:
-    idx = text.casefold().find(token.casefold())
-    if idx == -1:
+def _snippet_around_pos(text: str, idx: int, token_len: int, radius: int = 90) -> str:
+    if idx < 0:
         return " ".join(text.split())[:180]
     start = max(0, idx - radius)
-    end = min(len(text), idx + len(token) + radius)
+    end = min(len(text), idx + token_len + radius)
     snippet = " ".join(text[start:end].split())
     if start > 0:
         snippet = "..." + snippet
     if end < len(text):
         snippet = snippet + "..."
     return snippet[:220]
+
+
+def _snippet_around(text: str, token: str, radius: int = 90) -> str:
+    # Prefer an occurrence on a line that mentions "code" rather than an earlier title word
+    tok_low = token.casefold()
+    offset = 0
+    for line in text.splitlines(keepends=True):
+        line_low = line.casefold()
+        if "code" in line_low and tok_low in line_low:
+            pos = offset + line_low.find(tok_low)
+            return _snippet_around_pos(text, pos, len(token), radius=radius)
+        offset += len(line)
+    idx = text.casefold().find(tok_low)
+    return _snippet_around_pos(text, idx, len(token), radius=radius)
 
 
 def extract_primary_candidates_from_text(text: str | None) -> list[dict]:
@@ -999,10 +1181,20 @@ def run_primary_sources_scan(
         candidates_map.values(),
         key=lambda c: (-int(c.get("playing") or 0), c["sourceType"], c["slug"], c["code"]),
     )
+    existing_codes_doc = load_json(data_dir / "codes.json", {"codes": []})
+    auto_promoted_found, review_candidates = split_primary_candidates(
+        sorted_candidates,
+        existing_codes_doc.get("codes") or [],
+    )
+    stats["autoPromotedCount"] = len(auto_promoted_found)
+    stats["reviewCandidatesCount"] = len(review_candidates)
+    stats["autoPromotedFound"] = auto_promoted_found
+
     candidates_doc = {
         "generatedAt": now,
-        "count": len(sorted_candidates),
-        "candidates": sorted_candidates,
+        "count": len(review_candidates),
+        "autoPromotedCount": len(auto_promoted_found),
+        "candidates": review_candidates,
     }
 
     wrote_index = write_json_if_semantic_change(index_path, index_doc)

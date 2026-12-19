@@ -247,7 +247,7 @@ def _first_reward(official: list[dict], items: list[dict]) -> str:
 
 
 def _record_fields(record: dict) -> dict:
-    return {
+    out = {
         "gameSlug": record["gameSlug"],
         "gameName": record["gameName"],
         "universeId": int(record["universeId"]),
@@ -258,6 +258,9 @@ def _record_fields(record: dict) -> dict:
         "firstSeenAt": record["firstSeenAt"],
         "lastCheckedAt": record["lastCheckedAt"],
     }
+    if record.get("source"):
+        out["source"] = str(record["source"])
+    return out
 
 
 def merge_codes(
@@ -309,6 +312,8 @@ def merge_codes(
             if official:
                 record["sourceUrl"] = official[0]["sourceUrl"]
                 record["code"] = _prefer_case(record["code"], official[0]["code"])
+            if base.get("source") and not record.get("source"):
+                record["source"] = str(base["source"])
             continue
         record = {
             "gameSlug": base["gameSlug"],
@@ -321,6 +326,8 @@ def merge_codes(
             "firstSeenAt": now,
             "lastCheckedAt": now,
         }
+        if base.get("source"):
+            record["source"] = str(base["source"])
         index[key] = record
         current.append(record)
         discovered.append(dict(record))

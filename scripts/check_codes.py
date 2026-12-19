@@ -118,8 +118,41 @@ def run(root: Path, smoke: bool) -> int:
     found.extend(feed_found)
 
     data_dir = root / "data"
+    primary_found: list[dict] = []
+    if not smoke:
+        try:
+            ps_stats = run_primary_sources_scan(
+                root,
+                batch_size=50,
+                max_groups=35,
+                max_trello_boards=60,
+                max_runtime_seconds=180.0,
+                request_pause=0.2,
+            )
+            primary_found = list(ps_stats.get("autoPromotedFound") or [])
+            print(
+                f"primary_sources: games={ps_stats['gamesFetchedLive']}/{ps_stats['totalCatalogGames']} "
+                f"batches={ps_stats['batchRequests']} groups={ps_stats['groupsCheckedThisRun']} "
+                f"x={ps_stats['discoveredXHandles']} yt={ps_stats['discoveredYouTubeChannels']} "
+                f"trello={ps_stats['discoveredTrelloBoards']} "
+                f"auto_live={ps_stats.get('autoPromotedCount', 0)} "
+                f"review={ps_stats.get('reviewCandidatesCount', ps_stats['newCandidatesSpotted'])} "
+                f"elapsed={ps_stats['elapsedSeconds']}s"
+            )
+            if os.environ.get("GITHUB_ACTIONS") == "true":
+                ps_files = [
+                    str(data_dir / "primary-sources-index.json"),
+                    str(data_dir / "primary-source-candidates.json"),
+                ]
+                existing_ps = [f for f in ps_files if Path(f).exists()]
+                if existing_ps:
+                    subprocess.run(["git", "add", "--", *existing_ps], cwd=root, check=False)
+        except Exception as exc:
+            print(f"primary_sources: non-fatal error skipped: {exc}")
+
+    found.extend(primary_found)
     existing = load_json(data_dir / "codes.json", {"codes": []})
-    if not checked_ids and not feed_universes:
+    if not checked_ids and not feed_universes and not primary_found:
         print("No source responded. Leaving data/codes.json unchanged.")
         return 0
 
@@ -151,37 +184,10 @@ def run(root: Path, smoke: bool) -> int:
     )
     print(
         f"codes={len(codes)} discovered={len(changelog['discovered'])} "
-        f"removed={len(changelog['removed'])} checked_games={len(checked_ids)} "
+        f"removed={len(changelog['removed'])} auto_live={len(primary_found)} "
+        f"checked_games={len(checked_ids)} "
         f"wrote_codes={wrote_codes} wrote_changelog={wrote_changelog}"
     )
-
-    if not smoke:
-        try:
-            ps_stats = run_primary_sources_scan(
-                root,
-                batch_size=50,
-                max_groups=35,
-                max_trello_boards=60,
-                max_runtime_seconds=180.0,
-                request_pause=0.2,
-            )
-            print(
-                f"primary_sources: games={ps_stats['gamesFetchedLive']}/{ps_stats['totalCatalogGames']} "
-                f"batches={ps_stats['batchRequests']} groups={ps_stats['groupsCheckedThisRun']} "
-                f"x={ps_stats['discoveredXHandles']} yt={ps_stats['discoveredYouTubeChannels']} "
-                f"trello={ps_stats['discoveredTrelloBoards']} candidates={ps_stats['newCandidatesSpotted']} "
-                f"elapsed={ps_stats['elapsedSeconds']}s"
-            )
-            if os.environ.get("GITHUB_ACTIONS") == "true":
-                ps_files = [
-                    str(data_dir / "primary-sources-index.json"),
-                    str(data_dir / "primary-source-candidates.json"),
-                ]
-                existing_ps = [f for f in ps_files if Path(f).exists()]
-                if existing_ps:
-                    subprocess.run(["git", "add", "--", *existing_ps], cwd=root, check=False)
-        except Exception as exc:
-            print(f"primary_sources: non-fatal error skipped: {exc}")
 
     return 0
 
