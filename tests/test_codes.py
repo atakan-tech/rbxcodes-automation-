@@ -446,5 +446,119 @@ class PunctuationAndSourceHardeningTests(unittest.TestCase):
         self.assertEqual(len(changelog["discovered"]), 1)
 
 
+    def test_normalize_and_dedupe_multi_exclamation_and_case_variants(self):
+        from rbxlib.codes import normalize_code_key
+
+        self.assertEqual(normalize_code_key("10KCCU!"), "10kccu")
+        self.assertEqual(normalize_code_key("10KCCU!!"), "10kccu")
+        self.assertEqual(normalize_code_key("10KCCU!!!!"), "10kccu")
+        self.assertEqual(normalize_code_key("10MVISITS!"), normalize_code_key("10MVisits!"))
+
+        found = [
+            {
+                "gameSlug": "hunty-zombie",
+                "gameName": "Hunty Zombie",
+                "universeId": 77777,
+                "code": "10KCCU!!!!",
+                "reward": "100 Coins",
+                "status": "active",
+                "sourceUrl": "https://robloxden.com/game-codes/hunty-zombie",
+                "official": False,
+            },
+            {
+                "gameSlug": "hunty-zombie",
+                "gameName": "Hunty Zombie",
+                "universeId": 77777,
+                "code": "10KCCU!!",
+                "reward": "100 Coins",
+                "status": "active",
+                "sourceUrl": "https://beebom.com/hunty-zombie-codes",
+                "official": False,
+            },
+            {
+                "gameSlug": "hunty-zombie",
+                "gameName": "Hunty Zombie",
+                "universeId": 77777,
+                "code": "10KCCU!",
+                "reward": "100 Coins",
+                "status": "active",
+                "sourceUrl": "https://pockettactics.com/hunty-zombie/codes",
+                "official": False,
+            },
+        ]
+        codes, changelog = merge_codes(
+            [],
+            found,
+            checked_universe_ids=set(),
+            checked_feed_urls=set(),
+            now="2026-12-19T12:00:00Z",
+        )
+        self.assertEqual(len(codes), 1)
+        self.assertEqual(codes[0]["code"], "10KCCU!")
+        self.assertEqual(len(changelog["discovered"]), 1)
+
+    def test_merge_collapses_existing_multi_punctuation_and_case_duplicates(self):
+        existing = [
+            {
+                "gameSlug": "hunty-zombie",
+                "gameName": "Hunty Zombie",
+                "universeId": 77777,
+                "code": "10KCCU!!!!",
+                "reward": "",
+                "status": "active",
+                "sourceUrl": "https://robloxden.com/game-codes/hunty-zombie",
+                "firstSeenAt": "2026-12-18T00:00:00Z",
+                "lastCheckedAt": "2026-12-18T00:00:00Z",
+            },
+            {
+                "gameSlug": "hunty-zombie",
+                "gameName": "Hunty Zombie",
+                "universeId": 77777,
+                "code": "10KCCU!",
+                "reward": "100 Coins",
+                "status": "active",
+                "sourceUrl": "https://beebom.com/hunty-zombie-codes",
+                "firstSeenAt": "2026-12-17T00:00:00Z",
+                "lastCheckedAt": "2026-12-18T06:00:00Z",
+            },
+            {
+                "gameSlug": "hunty-zombie",
+                "gameName": "Hunty Zombie",
+                "universeId": 77777,
+                "code": "10MVISITS!",
+                "reward": "500 Gems",
+                "status": "active",
+                "sourceUrl": "https://www.roblox.com/games/77777",
+                "firstSeenAt": "2026-12-17T00:00:00Z",
+                "lastCheckedAt": "2026-12-18T00:00:00Z",
+            },
+            {
+                "gameSlug": "hunty-zombie",
+                "gameName": "Hunty Zombie",
+                "universeId": 77777,
+                "code": "10MVisits!",
+                "reward": "",
+                "status": "active",
+                "sourceUrl": "https://robloxden.com/game-codes/hunty-zombie",
+                "firstSeenAt": "2026-12-18T00:00:00Z",
+                "lastCheckedAt": "2026-12-18T00:00:00Z",
+            },
+        ]
+        codes, changelog = merge_codes(
+            existing,
+            [],
+            checked_universe_ids=set(),
+            checked_feed_urls=set(),
+            now="2026-12-19T12:00:00Z",
+        )
+        self.assertEqual(len(codes), 2)
+        by_code = {c["code"]: c for c in codes}
+        self.assertIn("10KCCU!", by_code)
+        self.assertEqual(by_code["10KCCU!"]["reward"], "100 Coins")
+        self.assertEqual(by_code["10KCCU!"]["firstSeenAt"], "2026-12-17T00:00:00Z")
+        self.assertIn("10MVISITS!", by_code)
+        self.assertEqual(changelog["discovered"], [])
+        self.assertEqual(changelog["removed"], [])
+
 if __name__ == "__main__":
     unittest.main()

@@ -188,7 +188,7 @@ def extract_codes(text: str | None) -> list[dict]:
     return _dedupe(found)
 
 
-TRAILING_PUNCT_RE = re.compile(r"[!?.,]+$")
+TRAILING_PUNCT_RE = re.compile(r"[\s!?.,]+$")
 
 
 def normalize_code_key(code: str | None) -> str:
@@ -223,7 +223,16 @@ def _code_key(universe_id, code: str):
     return (int(universe_id), normalize_code_key(code))
 
 
+def _trailing_punct_len(code: str) -> int:
+    m = TRAILING_PUNCT_RE.search(str(code or ""))
+    return len(m.group(0)) if m else 0
+
+
 def _prefer_case(existing: str, new: str) -> str:
+    if _trailing_punct_len(new) < _trailing_punct_len(existing):
+        return new
+    if _trailing_punct_len(existing) < _trailing_punct_len(new):
+        return existing
     if any(char.isupper() for char in existing):
         return existing
     if any(char.isupper() for char in new):
@@ -298,6 +307,20 @@ def merge_codes(
     for record in existing:
         item = _record_fields(record)
         key = _code_key(item["universeId"], item["code"])
+        if key in index:
+            prev = index[key]
+            prev["code"] = _prefer_case(prev["code"], item["code"])
+            if item.get("reward") and not prev.get("reward"):
+                prev["reward"] = item["reward"]
+            if item.get("source") and not prev.get("source"):
+                prev["source"] = item["source"]
+            if item.get("status") == "active" and prev.get("status") != "active":
+                prev["status"] = "active"
+            if item.get("firstSeenAt") and (not prev.get("firstSeenAt") or item["firstSeenAt"] < prev["firstSeenAt"]):
+                prev["firstSeenAt"] = item["firstSeenAt"]
+            if item.get("lastCheckedAt") and (not prev.get("lastCheckedAt") or item["lastCheckedAt"] > prev["lastCheckedAt"]):
+                prev["lastCheckedAt"] = item["lastCheckedAt"]
+            continue
         index[key] = item
         current.append(item)
 
@@ -334,11 +357,14 @@ def merge_codes(
             }
             if len(distinct_sources) < 2:
                 continue
+        preferred_code = base["code"]
+        for cand in (official or items)[1:]:
+            preferred_code = _prefer_case(preferred_code, cand["code"])
         record = {
             "gameSlug": base["gameSlug"],
             "gameName": base["gameName"],
             "universeId": int(base["universeId"]),
-            "code": base["code"],
+            "code": preferred_code,
             "reward": reward or base.get("reward") or "",
             "status": status,
             "sourceUrl": base["sourceUrl"],
