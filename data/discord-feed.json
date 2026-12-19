@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T21:38:57Z",
+  "updatedAt": "2026-12-19T00:41:08Z",
   "channelId": "1583222903275659356",
-  "lastMessageId": "1583228197695127695",
+  "lastMessageId": "1583622602495234292",
   "followedChannels": [
     {
       "messageId": "1583225988115075165",
@@ -103,6 +103,43 @@
       "sourceChannelId": "602277125105385475"
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "1583622579997122616",
+      "timestamp": "2026-12-18T23:10:45Z",
+      "editedAt": null,
+      "source": "BlushCrunch Studio #📄-changelogs",
+      "webhookId": "1583226411764678706",
+      "content": "**__Roleplay__**\n- New **Skate Rink Double Decker** in the Teleport menu, a two-level rink to skate on with more festive decoration! The original rink is now called Skate Rink Classic\n- Fixed an issue with the Default Sprout skin's ability sound effects missing in Roleplay\n- Fixed an issue with Twisted Sprout's ability sound effects missing in Roleplay\n- Fixed an issue with Twisted Razzle & Dazzle’s attack face not showing in the action menu",
+      "embeds": [],
+      "attachments": [],
+      "candidateCodes": [],
+      "sourceGuildId": "969934252844138496"
+    },
+    {
+      "id": "1583622580173283400",
+      "timestamp": "2026-12-18T23:10:45Z",
+      "editedAt": null,
+      "source": "BlushCrunch Studio #📄-changelogs",
+      "webhookId": "1583226411764678706",
+      "content": "**__CHANGELOG - 1.1.9 -- Christmas Week 2!!__**\n🎄 Christmas Week 2 is here! Skate for a high score in a new Dessa Experiment, encounter a more unstable Experimental Twisted Bobette, and Coal's and Bobette's golden skin quests are unlocked!\n🛷 The new premium **Sleigh-Time Bundle** has arrived for the holidays, and Brusha has joined the Lobby cleanup!\n\n**__Christmas Week 2__**\n- Golden skin quests for Coal and Bobette unlock today, December 18th\n  - Rewards an exclusive golden skin, golden sticker, and fan title for that Toon\n  - Quest progress from last year carries over\n- Earn 2x Ornaments this weekend, from December 18th to 20th!\n- Brusha joins the Lobby cleanup!\n  - Find Painting Supplies on your runs to help her decorate up the Lobby\n- New weekly quests in the Rewards tab\n  - Plus new daily quests that start appearing this week\n- A new Christmas Experiment from Dessa, **Skating Score Attack**, takes over Floor 5 of The Labs\n  - *On the next floor, skate the rink for 90 seconds. Chain tricks into combos and beat my score as a team to complete the experiment. I will be judging.*\n  - There are no Twisteds or machines on this Floor. Score points from ramp tricks, rail grinds, and reach the target score as a team before time runs out\n- Last week's **Snowed In** Experiment can now appear on other Experiment Floors in The Labs\n- **Experimental Twisted Bobette** grows more unstable in Week 2\n  - Her Research can now reach 50% this week, and her new look and ability can be found in Research\n  - Being chased by her now also gives you her Research, once per Floor\n- New in Bobette's Shop:\n  - 3 new Christmas skins for 600 Ornaments each: Winter Blossom Gigi, Holiday Hopper Goob & Festive Frills Scraps\n  - 5 new Christmas stickers for 250 Ornaments each, with 6 more arriving on December 25th and January 8th\n  - New Present Box profile backdrop for 1,200 Ornaments\n- 5 new Lore notes to find in The Labs\n- New Christmas Gossip from Bobette, and Dessa & Dioda\n- Even more is coming right before Christmas, so stay tuned!\n\n**__Lobby__**\n- New premium **Sleigh-Time Bundle** for 700 Robux, available only during the Christmas event\n  - Sleigh-Time skins for Pebble, Rudie, Ginger, Coal & Bobette\n  - A special Emote the Sleigh-Time skins can perform solo or in sync together\n  - A Profile Print, Frame and Backdrop, 5 stickers, and the \"It's Christmas!\" Profile Sound\n- Fixed Winter Rescue Rudie's nose and updated its color\n- Fixed skin tooltips sometimes not showing when hovering over skins\n- Fixed controller navigation for the page arrows and tabs in the Christmas calendar\n- Fixed a location that could cause players to fall through the Lobby\n- Fixed VeeMail invites not notifying the friends they were sent to\n- Fixed an issue causing Coal skins to have different walk and run animation playback speed\n- Fixed an issue where Christmas decorations on Iced Over floors are too bright.",
+      "embeds": [],
+      "attachments": [],
+      "candidateCodes": [],
+      "sourceGuildId": "969934252844138496"
+    },
+    {
+      "id": "1583622602495234292",
+      "timestamp": "2026-12-18T23:10:50Z",
+      "editedAt": null,
+      "source": "BlushCrunch Studio #📄-changelogs",
+      "webhookId": "1583226411764678706",
+      "content": "**__Game (Both game modes)__**\n- Fixed an issue that caused Twisted Rodger's capsule to float above the ground\n- Fixed an issue that could cause Winter Rescue Rudie to have a delay in loading\n- Fixed an issue with Winter Rescue Rudie's nose light during blackouts\n- Fixed an issue that could cause Winter Rescue Rudie to sit too far from machines\n- The ice on the Winter Wonderland Floor now skates like Iced Over Floors, hop included, and Twisteds skate on it too\n  - Sprinting on the ice now uses Stamina\n  - Twisted Razzle & Dazzle no longer appear on this Floor\n- Coal's **Avalanche!** ability description has been updated:\n  - *This Toon barks to trigger an Avalanche, leaving a trail of snow behind for 6 seconds. Toons can lose Twisteds by using snow to hide. Stacking snow in one place causes it to last longer. Has a Cooldown of 90.*\n- Quest text in the Stats panel is now highlighted the same way as the Rewards tab, so it's clear which quests count double while having a Christmas Toon or skin equipped\n- The \"Complete a Christmas floor with the C.H.E.E.R. meter full.\" daily quest now counts a greater range of the meter as full \n- Christmas Cookie quests now count teammates within a larger range of the cookie's buff\n- Fixed Twisted Bobette's Research being earned again each time the C.H.E.E.R. meter dropped and rose on the same Floor\n- Fixed Experimental Twisted Bobette's Research Capsules floating in the air\n- Adjusted the locations of Twisted Coal's satchel placements to reduce them from being found next to machines\n- Fixed Twisteds being able to hit skating Toons from outside of their usual range\n- Fixed Toons who fell through the Floor getting stuck underneath it instead of being sent back\n- Fixed Ginger reacting to the new lore video on the Winter Wonderland Floor with a line that Coal would say\n- Fixed Holiday Dandy's facial expressions incorrectly displaying in Dandy's Shop\n- Changed the Stats panel behavior to no longer scroll back to the top every time it updated\n- Items can now be picked up while on a machine, with a new \"Pickup (Extracting)\" keybind in the Controls tab of Settings\n- Fixed an issue causing incorrect transparency Toon Connie and Twisted Connie's translucency\n- Fixed an issue with the daily quest \"Be the last Toon into the elevator when a Floor is completed 2 times.\"\n- Fixed an issue that could cause machines to keep showing Ichor flowing after a failed skill check\n- Adjusted interact behavior so that only the nearest prompt shows when an item and a machine are both in reach, including Tapes and Twisted Rodger's capsule\n- Fixed the collision issue with some models on the Sprout's Cafe Floor during Iced Over\n- Fixed Christmas Cookies from stacking, disappearing, or mistakenly not being collectable\n\n**__The Labs__**\n- Reduced the build percentage requirement for the Snowed In experiment\n- Your hearts now glow to show what Twisted Dessa's and Twisted Dioda's attacks will take while they attack\n  - Every heart lights up for their Lethal attacks\n- Twisted Razzle & Dazzle no longer appear on Iced Over Floors or the Snowed In Experiment in The Labs\n- Pick-Me-Up, Patch Up, Nurse's Office and Get Well Soon no longer appear in the Floor 1 Card vote, as no Toon can be hurt before then\n- Fixed stamina items not being able to be thrown away on Iced Over Floors\n- Fixed Twisted Dessa slowly turning upside down as she attacks on Iced Over Floors\n- Fixed skate park rails blocking doorways on Iced Over Floors\n- Fixed the Labs run timer overlapping the C.H.E.E.R. meter\n- Fixed fast-skating Toons rolling through snow without picking it up during the Snowed In Experiment\n- Fixed an issue that could cause a cage in Catch and Release to appear inside Twisted Gigi's stash",
+      "embeds": [],
+      "attachments": [],
+      "candidateCodes": [],
+      "sourceGuildId": "969934252844138496"
+    }
+  ],
   "detectedCodes": []
 }
