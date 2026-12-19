@@ -1,5 +1,18 @@
 {
-  "generatedAt": "2026-12-19T11:01:51Z",
-  "discovered": [],
+  "generatedAt": "2026-12-19T12:41:30Z",
+  "discovered": [
+    {
+      "gameSlug": "upd-ragdoll-track-n-field",
+      "gameName": "[🎄] Ragdoll Track n Field❄️",
+      "universeId": 10776034567,
+      "code": "UPDATE2",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/110449313866466",
+      "firstSeenAt": "2026-12-19T12:41:30Z",
+      "lastCheckedAt": "2026-12-19T12:41:30Z",
+      "source": "roblox-description"
+    }
+  ],
   "removed": []
 }
