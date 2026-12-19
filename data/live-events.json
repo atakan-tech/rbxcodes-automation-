@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T08:58:56Z",
+  "generatedAt": "2026-12-19T13:12:25Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -93,19 +93,6 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/rivals"
     },
     {
-      "eventId": "2101087139736453729",
-      "universeId": 10775691788,
-      "slug": "throw-an-egg-into-space",
-      "gameName": "Throw An Egg Into Space",
-      "title": "CHRISTMAS UPDATE OUT NOW!",
-      "description": "🖥️ 4 NEW ARENAS: The Motherboard, The Desktop, The PC and ???, with 24 new pets and 31 new bars! Can you reach the last one?\n🎁 NEW Present Shop: catch presents while you throw and spend them on a Rainbow Egg, Super Lucky Throws and more!\n🏅 9 new badges\n🎟️ CODES: HOHOHO, 30KLIKES",
-      "startTime": "2026-12-12T16:00:11.088+00:00",
-      "endTime": "2026-12-19T11:00:11.088+00:00",
-      "eventStatus": "active",
-      "eventUrl": "https://www.roblox.com/events/2101087139736453729",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/throw-an-egg-into-space"
-    },
-    {
       "eventId": "7400047326986896146",
       "universeId": 5203828273,
       "slug": "dress-to-impress",
@@ -130,19 +117,6 @@
       "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/3934954371988718352",
       "rbxcodesUrl": "https://rbxcodes.online/codes/fisch"
-    },
-    {
-      "eventId": "7870844301043958546",
-      "universeId": 7326934954,
-      "slug": "99-nights-in-the-forest",
-      "gameName": "99 Nights in the Forest",
-      "title": "CHRISTMAS WEEK 1",
-      "description": "Reindeer have gotten stuck all around the forest. Use the tools from santa's sack to help them. Get candy canes for helping, and spend those at the new Christmas Shop in the lobby. \n\nThe map is also christmas themed",
-      "startTime": "2026-12-12T18:00:28.371+00:00",
-      "endTime": "2026-12-19T10:25:28.371+00:00",
-      "eventStatus": "active",
-      "eventUrl": "https://www.roblox.com/events/7870844301043958546",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/99-nights-in-the-forest"
     },
     {
       "eventId": "8529916573482353254",
@@ -296,7 +270,7 @@
       "description": "",
       "startTime": "2026-12-19T11:00:46.605+00:00",
       "endTime": "2026-12-26T22:00:46.605+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/8970150012182987346",
       "rbxcodesUrl": "https://rbxcodes.online/codes/red-vs-blue-plane-wars"
     },
@@ -309,7 +283,7 @@
       "description": "",
       "startTime": "2026-12-19T13:00:26.137+00:00",
       "endTime": "2026-12-19T23:55:26.137+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/3876122601380250161",
       "rbxcodesUrl": "https://rbxcodes.online/codes/snipe-for-animals"
     },
@@ -357,8 +331,8 @@
       "universeId": 10774764208,
       "slug": "anime-pixel-legends",
       "gameName": "Anime Pixel Legends",
-      "title": "NEXT UPDATE!",
-      "description": "???",
+      "title": "PIXELMAS & RANKED ARENA!",
+      "description": "🎄 HAPPY PIXELMAS! 🎄\n\n🎁 New Christmas Skins & Krampus Raid!\n❄️ Daily Quests & Frost Crystals!\n🏆 New Ranked Arena & Exclusive Rewards!\n🐾 Winter Pets & New Pet Charms!\n✨ UI Revamp & Quality of Life Improvements!",
       "startTime": "2026-12-19T16:00:55.177+00:00",
       "endTime": "2026-12-20T17:00:55.177+00:00",
       "eventStatus": "upcoming",
@@ -522,6 +496,19 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/welcome-to-bloxburg"
     },
     {
+      "eventId": "3557359263194153627",
+      "universeId": 16680835,
+      "slug": "notoriety-a-payday-experience",
+      "gameName": "Notoriety: A PAYDAY® Experience",
+      "title": "HEISTMAS",
+      "description": "❄️Celebrate Heistmas by playing Notoriety: A PAYDAY® Experience! \n\nEvery day, a new door on your advent calendar is opened, revealing your loot. Earn special limited-edition Krampus Safes to further deck out your character and weapons! These safes will also be available in the shop for a limited time.",
+      "startTime": "2026-12-21T17:00:57.751+00:00",
+      "endTime": "2027-01-03T07:55:57.751+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/3557359263194153627",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/notoriety-a-payday-experience"
+    },
+    {
       "eventId": "3531800201534767727",
       "universeId": 245662005,
       "slug": "jailbreak",
@@ -533,6 +520,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/3531800201534767727",
       "rbxcodesUrl": "https://rbxcodes.online/codes/jailbreak"
+    },
+    {
+      "eventId": "4403594745379684943",
+      "universeId": 16680835,
+      "slug": "notoriety-a-payday-experience",
+      "gameName": "Notoriety: A PAYDAY® Experience",
+      "title": "???",
+      "description": "Stay tuned for more updates to Notoriety: A PAYDAY® Experience! This event will update with more information soon.",
+      "startTime": "2026-12-22T17:00:57.751+00:00",
+      "endTime": "2026-12-27T07:55:57.751+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/4403594745379684943",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/notoriety-a-payday-experience"
     },
     {
       "eventId": "2841170468698980947",
@@ -572,6 +572,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/8321265425105158772",
       "rbxcodesUrl": "https://rbxcodes.online/codes/steal-an-anime-pack"
+    },
+    {
+      "eventId": "8387710862753923673",
+      "universeId": 16680835,
+      "slug": "notoriety-a-payday-experience",
+      "gameName": "Notoriety: A PAYDAY® Experience",
+      "title": "???",
+      "description": "Stay tuned for more updates to Notoriety: A PAYDAY® Experience! This event will update with more information soon. Exact time of release is subject to change.",
+      "startTime": "2026-12-23T17:00:57.751+00:00",
+      "endTime": "2027-01-01T07:55:57.751+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/8387710862753923673",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/notoriety-a-payday-experience"
     },
     {
       "eventId": "6346124169257812582",
