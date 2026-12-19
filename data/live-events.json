@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:59:07Z",
+  "generatedAt": "2026-12-19T08:58:56Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -208,19 +208,6 @@
       "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/8429758208249299731",
       "rbxcodesUrl": "https://rbxcodes.online/codes/typical-colors-2"
-    },
-    {
-      "eventId": "1912932851991577134",
-      "universeId": 16680835,
-      "slug": "notoriety-a-payday-experience",
-      "gameName": "Notoriety: A PAYDAY® Experience",
-      "title": "Shady Contracts - Week 12",
-      "description": "\"Every now and then, we receive anomalous contracts. We don't know who sent them or why. However, the rewards they promise us seem worthwhile. The catch is that we're only given a short duration of time before these contracts expire, and there's no telling when we'll see them again. Bring your crew and get rolling. Time is of the essence.\"",
-      "startTime": "2026-12-16T08:00:00+00:00",
-      "endTime": "2026-12-19T08:00:00+00:00",
-      "eventStatus": "active",
-      "eventUrl": "https://www.roblox.com/events/1912932851991577134",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/notoriety-a-payday-experience"
     },
     {
       "eventId": "1929231146154066485",
@@ -546,6 +533,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/3531800201534767727",
       "rbxcodesUrl": "https://rbxcodes.online/codes/jailbreak"
+    },
+    {
+      "eventId": "2841170468698980947",
+      "universeId": 7326934954,
+      "slug": "99-nights-in-the-forest",
+      "gameName": "99 Nights in the Forest",
+      "title": "CHRISTMAS WEEK 2",
+      "description": "More info coming soon",
+      "startTime": "2026-12-22T18:30:50.041+00:00",
+      "endTime": "2026-12-29T09:55:50.041+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/2841170468698980947",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/99-nights-in-the-forest"
     },
     {
       "eventId": "3171044226056192561",
