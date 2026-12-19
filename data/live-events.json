@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:55:52Z",
+  "generatedAt": "2026-12-19T01:27:13Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -294,7 +294,7 @@
       "gameName": "🔨Plane Crazy🔨 [UPDATE]",
       "title": "Winter event",
       "description": "Find the hidden winter event items for a limited time around the map",
-      "startTime": "2026-12-19T00:20:51.78+00:00",
+      "startTime": "2026-12-19T01:30:51.78+00:00",
       "endTime": "2027-03-17T22:00:51.78+00:00",
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/2180524761097044555",
@@ -366,19 +366,6 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/steal-an-egg"
     },
     {
-      "eventId": "2632306231710188119",
-      "universeId": 10776693015,
-      "slug": "anime-pixel-defense",
-      "gameName": "Anime Pixel Defense",
-      "title": "UPD 4.5 + ADMIN",
-      "description": "- NEW GAMEMODE\n- NEW GEAR \n- AND MORE",
-      "startTime": "2026-12-19T15:30:08.968+00:00",
-      "endTime": "2026-12-21T17:02:08.968+00:00",
-      "eventStatus": "upcoming",
-      "eventUrl": "https://www.roblox.com/events/2632306231710188119",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/anime-pixel-defense"
-    },
-    {
       "eventId": "3972935903862719078",
       "universeId": 10774764208,
       "slug": "anime-pixel-legends",
@@ -442,6 +429,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/1492046987281957443",
       "rbxcodesUrl": "https://rbxcodes.online/codes/blade-ball"
+    },
+    {
+      "eventId": "2632306231710188119",
+      "universeId": 10776693015,
+      "slug": "anime-pixel-defense",
+      "gameName": "Anime Pixel Defense",
+      "title": "UPD 4.5 + ADMIN",
+      "description": "- NEW GAMEMODE\n- NEW GEAR \n- AND MORE",
+      "startTime": "2026-12-19T17:30:08.968+00:00",
+      "endTime": "2026-12-21T17:02:08.968+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/2632306231710188119",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/anime-pixel-defense"
     },
     {
       "eventId": "731959204815962896",
@@ -639,6 +639,19 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/steal-a-brainrot"
     },
     {
+      "eventId": "3022711051530666597",
+      "universeId": 10774649708,
+      "slug": "chop-a-tree-and-grow-an-egg",
+      "gameName": "Chop a Tree and Grow an Egg",
+      "title": "XMAS",
+      "description": "Make sure to follow the event!",
+      "startTime": "2026-12-25T13:00:44.763+00:00",
+      "endTime": "2026-12-30T15:00:44.763+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/3022711051530666597",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/chop-a-tree-and-grow-an-egg"
+    },
+    {
       "eventId": "4365375306264085106",
       "universeId": 7709344486,
       "slug": "steal-a-brainrot",
@@ -650,6 +663,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/4365375306264085106",
       "rbxcodesUrl": "https://rbxcodes.online/codes/steal-a-brainrot"
+    },
+    {
+      "eventId": "3199380767316771378",
+      "universeId": 5361032378,
+      "slug": "sol-s-rng-x-ado",
+      "gameName": "Sol's RNG x Ado",
+      "title": "Ado’s TAKEOVER - Part 3",
+      "description": "🎤 Ado’s TAKEOVER is back for Round 3!\nThe third concert hits the stage soon. Mark your calendars!\n\n🗓️ December 26, 2026 — 2:00 PM JST / 12:00 AM EST (Dec 26) / 9:00 PM PST (Dec 25)\n⚠️ Heads up: This show starts three hours earlier than the previous two!\n\nTap \"Notify Me\" so you don't miss a beat!",
+      "startTime": "2026-12-26T05:00:20.889+00:00",
+      "endTime": "2026-12-26T06:00:20.889+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/3199380767316771378",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/sol-s-rng-x-ado"
     },
     {
       "eventId": "7712504572108997375",
