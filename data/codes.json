@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:10:12Z",
+  "generatedAt": "2026-12-19T09:09:45Z",
   "codes": [
     {
       "gameSlug": "1-shadow-army",
@@ -1067,6 +1067,18 @@
       "sourceUrl": "https://www.roblox.com/games/15111895255",
       "firstSeenAt": "2026-12-19T05:10:12Z",
       "lastCheckedAt": "2026-12-19T05:10:12Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "slime-build-a-keyboard",
+      "gameName": "[❄️] Build a Keyboard",
+      "universeId": 10771802547,
+      "code": "SNOWDAY",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/124776064870956",
+      "firstSeenAt": "2026-12-19T09:09:45Z",
+      "lastCheckedAt": "2026-12-19T09:09:45Z",
       "source": "roblox-description"
     },
     {

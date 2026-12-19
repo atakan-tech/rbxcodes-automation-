@@ -1,5 +1,18 @@
 {
-  "generatedAt": "2026-12-19T06:04:43Z",
-  "discovered": [],
+  "generatedAt": "2026-12-19T09:09:45Z",
+  "discovered": [
+    {
+      "gameSlug": "slime-build-a-keyboard",
+      "gameName": "[❄️] Build a Keyboard",
+      "universeId": 10771802547,
+      "code": "SNOWDAY",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/124776064870956",
+      "firstSeenAt": "2026-12-19T09:09:45Z",
+      "lastCheckedAt": "2026-12-19T09:09:45Z",
+      "source": "roblox-description"
+    }
+  ],
   "removed": []
 }
