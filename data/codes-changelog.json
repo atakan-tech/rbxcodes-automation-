@@ -1,5 +1,42 @@
 {
-  "generatedAt": "2026-12-19T17:59:33Z",
-  "discovered": [],
+  "generatedAt": "2026-12-19T18:39:27Z",
+  "discovered": [
+    {
+      "gameSlug": "realistic-ice-fishing",
+      "gameName": "[UPD] Realistic Ice Fishing",
+      "universeId": 10780161084,
+      "code": "FREECRATE",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/126828952205483",
+      "firstSeenAt": "2026-12-19T18:39:27Z",
+      "lastCheckedAt": "2026-12-19T18:39:27Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "realistic-ice-fishing",
+      "gameName": "[UPD] Realistic Ice Fishing",
+      "universeId": 10780161084,
+      "code": "ICEFISH",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/126828952205483",
+      "firstSeenAt": "2026-12-19T18:39:27Z",
+      "lastCheckedAt": "2026-12-19T18:39:27Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "realistic-ice-fishing",
+      "gameName": "[UPD] Realistic Ice Fishing",
+      "universeId": 10780161084,
+      "code": "WOODS",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/126828952205483",
+      "firstSeenAt": "2026-12-19T18:39:27Z",
+      "lastCheckedAt": "2026-12-19T18:39:27Z",
+      "source": "roblox-description"
+    }
+  ],
   "removed": []
 }
