@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T01:27:13Z",
+  "generatedAt": "2026-12-19T04:59:07Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -294,9 +294,9 @@
       "gameName": "🔨Plane Crazy🔨 [UPDATE]",
       "title": "Winter event",
       "description": "Find the hidden winter event items for a limited time around the map",
-      "startTime": "2026-12-19T01:30:51.78+00:00",
+      "startTime": "2026-12-19T02:55:51.78+00:00",
       "endTime": "2027-03-17T22:00:51.78+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/2180524761097044555",
       "rbxcodesUrl": "https://rbxcodes.online/codes/plane-crazy-update"
     },
