@@ -1,16 +1,40 @@
 {
-  "generatedAt": "2026-12-19T15:04:18Z",
+  "generatedAt": "2026-12-19T16:02:06Z",
   "discovered": [
     {
-      "gameSlug": "christmas-arise-crossover",
-      "gameName": "[😈KRAMPUS + 🎮PIXEL] ARISE CROSSOVER",
-      "universeId": 7074860883,
-      "code": "KRAMPUSNIGHT",
+      "gameSlug": "christmas-ribeira-fishing",
+      "gameName": "🎄[Christmas] Ribeira Fishing",
+      "universeId": 10775614220,
+      "code": "Cachorra",
       "reward": "",
       "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/87039211657390",
-      "firstSeenAt": "2026-12-19T15:04:18Z",
-      "lastCheckedAt": "2026-12-19T15:04:18Z",
+      "sourceUrl": "https://www.roblox.com/games/103394741086594",
+      "firstSeenAt": "2026-12-19T16:02:06Z",
+      "lastCheckedAt": "2026-12-19T16:02:06Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "king-crimson-the-bizarre-journey",
+      "gameName": "[KILLER QUEEN + TRADING] The Bizarre Journey",
+      "universeId": 10766431714,
+      "code": "15kLikes",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/112453860991361",
+      "firstSeenAt": "2026-12-19T16:02:06Z",
+      "lastCheckedAt": "2026-12-19T16:02:06Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "scp-anomaly-site",
+      "gameName": "SCP: Anomaly Site",
+      "universeId": 10050988996,
+      "code": "NEWYEAR",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/103506116893376",
+      "firstSeenAt": "2026-12-19T16:02:06Z",
+      "lastCheckedAt": "2026-12-19T16:02:06Z",
       "source": "roblox-description"
     }
   ],
