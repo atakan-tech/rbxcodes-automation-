@@ -1201,4 +1201,5 @@ def run_primary_sources_scan(
     wrote_candidates = write_json_if_semantic_change(candidates_path, candidates_doc)
     stats["wroteIndex"] = wrote_index
     stats["wroteCandidates"] = wrote_candidates
+    stats["checkedUniverseIds"] = sorted(game_rows.keys())
     return stats

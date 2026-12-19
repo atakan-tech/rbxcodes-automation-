@@ -1,6 +1,8 @@
 {
   "includeCurated": true,
-  "extraGames": 15,
+  "includeMonthlyTop": true,
+  "topPlayingLimit": 50,
+  "extraGames": 50,
   "batchSize": 50,
   "requestPauseSeconds": 0.35,
   "feeds": [

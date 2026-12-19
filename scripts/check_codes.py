@@ -16,7 +16,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from rbxlib.catalog import load_catalog, select_tracked_games
+from rbxlib.catalog import load_catalog, select_tracked_games, select_trending_and_tracked_games
 from rbxlib.codes import extract_codes, merge_codes
 from rbxlib.feeds import codes_from_feed
 from rbxlib.http import Client, HttpError
@@ -27,16 +27,75 @@ from rbxlib.primary_sources import run_primary_sources_scan
 from rbxlib.updates import collect_game_rows
 
 
-def tracked_games(catalog, sources, smoke: bool):
-    extra = 0 if smoke else int(sources.get("extraGames", 0))
-    games = select_tracked_games(
+def tracked_games(catalog, sources, smoke: bool, root: Path | None = None):
+    if smoke:
+        games = select_tracked_games(
+            catalog,
+            include_curated=bool(sources.get("includeCurated", True)),
+            extra_limit=0,
+        )
+        return [game for game in games if game.get("curated")][:2]
+
+    extra = int(sources.get("extraGames", 50))
+    monthly_top_games: list[dict] = []
+    primary_index_games: list[dict] = []
+    if root is not None:
+        if sources.get("includeMonthlyTop", True):
+            monthly_doc = load_json(root / "data" / "monthly-top.json", {})
+            if isinstance(monthly_doc, dict) and isinstance(monthly_doc.get("games"), list):
+                monthly_top_games = monthly_doc["games"]
+        if int(sources.get("topPlayingLimit", 50)) > 0:
+            ps_doc = load_json(root / "data" / "primary-sources-index.json", {})
+            if isinstance(ps_doc, dict) and isinstance(ps_doc.get("games"), list):
+                primary_index_games = ps_doc["games"]
+
+    return select_trending_and_tracked_games(
         catalog,
         include_curated=bool(sources.get("includeCurated", True)),
         extra_limit=extra,
+        monthly_top_games=monthly_top_games,
+        primary_index_games=primary_index_games,
+        top_playing_limit=int(sources.get("topPlayingLimit", 50)),
     )
-    if smoke:
-        games = [game for game in games if game.get("curated")][:2]
-    return games
+
+
+def build_checked_games(
+    existing_checked: dict | None,
+    games: list[dict],
+    codes: list[dict],
+    checked_universe_ids: set[int],
+    now: str,
+) -> dict[str, str]:
+    """Build deterministic slug -> ISO UTC last-checked map for verified games.
+
+    Preserves previous timestamps for games not reached in this run and only
+    updates games whose universeId actually returned live data this run.
+    """
+    result: dict[str, str] = {}
+    if isinstance(existing_checked, dict):
+        for slug, stamp in existing_checked.items():
+            if isinstance(slug, str) and slug.strip() and isinstance(stamp, str) and stamp.strip():
+                result[slug.strip().lower()] = stamp.strip()
+
+    for game in games:
+        uid = int(game.get("universeId") or 0)
+        slug = str(game.get("slug") or "").strip().lower()
+        if slug and uid in checked_universe_ids:
+            result[slug] = now
+
+    for record in codes:
+        if not isinstance(record, dict):
+            continue
+        slug = str(record.get("gameSlug") or "").strip().lower()
+        uid = int(record.get("universeId") or 0)
+        if not slug:
+            continue
+        if uid in checked_universe_ids:
+            result[slug] = now
+        elif slug not in result and record.get("lastCheckedAt"):
+            result[slug] = str(record["lastCheckedAt"])
+
+    return dict(sorted(result.items()))
 
 
 def codes_from_descriptions(games, rows):
@@ -97,14 +156,14 @@ def codes_from_feeds(client, feeds, games, on_error):
 def run(root: Path, smoke: bool) -> int:
     catalog = load_catalog(root / "config" / "games-catalog.json")
     sources = load_json(root / "config" / "codes-sources.json", {})
-    games = tracked_games(catalog, sources, smoke)
+    games = tracked_games(catalog, sources, smoke, root=root)
     if not games:
         print("No games selected. Check config/codes-sources.json.")
         return 1
 
     pause = float(sources.get("requestPauseSeconds", 0.35))
     client = Client(pause=pause)
-    print(f"Checking codes for {len(games)} game(s)")
+    print(f"Checking codes for {len(games)} priority game(s)")
     rows = collect_game_rows(
         client,
         [game["universeId"] for game in games],
@@ -119,6 +178,7 @@ def run(root: Path, smoke: bool) -> int:
 
     data_dir = root / "data"
     primary_found: list[dict] = []
+    primary_checked_ids: set[int] = set()
     if not smoke:
         try:
             ps_stats = run_primary_sources_scan(
@@ -130,6 +190,7 @@ def run(root: Path, smoke: bool) -> int:
                 request_pause=0.2,
             )
             primary_found = list(ps_stats.get("autoPromotedFound") or [])
+            primary_checked_ids = {int(uid) for uid in (ps_stats.get("checkedUniverseIds") or [])}
             print(
                 f"primary_sources: games={ps_stats['gamesFetchedLive']}/{ps_stats['totalCatalogGames']} "
                 f"batches={ps_stats['batchRequests']} groups={ps_stats['groupsCheckedThisRun']} "
@@ -152,7 +213,8 @@ def run(root: Path, smoke: bool) -> int:
 
     found.extend(primary_found)
     existing = load_json(data_dir / "codes.json", {"codes": []})
-    if not checked_ids and not feed_universes and not primary_found:
+    all_checked_ids = checked_ids | feed_universes | primary_checked_ids
+    if not all_checked_ids and not primary_found:
         print("No source responded. Leaving data/codes.json unchanged.")
         return 0
 
@@ -165,7 +227,14 @@ def run(root: Path, smoke: bool) -> int:
         checked_feed_universe_ids=feed_universes,
         now=now,
     )
-    document = {"generatedAt": now, "codes": codes}
+    checked_games = build_checked_games(
+        existing.get("checkedGames"),
+        games,
+        codes,
+        all_checked_ids,
+        now,
+    )
+    document = {"generatedAt": now, "checkedGames": checked_games, "codes": codes}
     change_document = {
         "generatedAt": now,
         "discovered": changelog["discovered"],
@@ -185,7 +254,7 @@ def run(root: Path, smoke: bool) -> int:
     print(
         f"codes={len(codes)} discovered={len(changelog['discovered'])} "
         f"removed={len(changelog['removed'])} auto_live={len(primary_found)} "
-        f"checked_games={len(checked_ids)} "
+        f"checked_games={len(checked_games)} live_priority={len(checked_ids)}/{len(games)} "
         f"wrote_codes={wrote_codes} wrote_changelog={wrote_changelog}"
     )
 

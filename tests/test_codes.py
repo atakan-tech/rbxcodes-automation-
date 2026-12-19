@@ -562,3 +562,71 @@ class PunctuationAndSourceHardeningTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TrendingAndCheckedGamesTests(unittest.TestCase):
+    def test_select_trending_and_tracked_games_deduplicates_in_priority_order(self):
+        from rbxlib.catalog import select_trending_and_tracked_games
+
+        catalog = [
+            {"universeId": 1, "placeId": 11, "slug": "steal-an-egg", "name": "Steal An Egg", "curated": True},
+            {"universeId": 2, "placeId": 22, "slug": "rivals", "name": "RIVALS", "curated": True},
+            {"universeId": 3, "placeId": 33, "slug": "murder-mystery-2", "name": "Murder Mystery 2", "curated": False},
+            {"universeId": 4, "placeId": 44, "slug": "brookhaven-rp", "name": "Brookhaven RP", "curated": False},
+            {"universeId": 5, "placeId": 55, "slug": "extra-game", "name": "Extra Game", "curated": False},
+        ]
+        monthly = [
+            {"universeId": 1, "placeId": 11, "slug": "steal-an-egg", "name": "Steal An Egg"},
+            {"universeId": 3, "placeId": 33, "slug": "murder-mystery-2", "name": "Murder Mystery 2"},
+        ]
+        primary_index = [
+            {"universeId": 4, "slug": "brookhaven-rp", "playing": 400000},
+            {"universeId": 1, "slug": "steal-an-egg", "playing": 500000},
+        ]
+        selected = select_trending_and_tracked_games(
+            catalog,
+            include_curated=True,
+            extra_limit=1,
+            monthly_top_games=monthly,
+            primary_index_games=primary_index,
+            top_playing_limit=2,
+        )
+        self.assertEqual(
+            [g["slug"] for g in selected],
+            ["steal-an-egg", "rivals", "murder-mystery-2", "brookhaven-rp", "extra-game"],
+        )
+
+    def test_build_checked_games_updates_only_live_checked_and_preserves_previous(self):
+        import check_codes
+
+        games = [
+            {"universeId": 1, "slug": "steal-an-egg"},
+            {"universeId": 2, "slug": "anime-pixel-legends"},
+        ]
+        existing = {
+            "steal-an-egg": "2026-12-19T10:00:00Z",
+            "anime-pixel-legends": "2026-12-19T10:00:00Z",
+        }
+        updated = check_codes.build_checked_games(
+            existing,
+            games,
+            codes=[],
+            checked_universe_ids={1},
+            now="2026-12-19T19:30:00Z",
+        )
+        self.assertEqual(updated["steal-an-egg"], "2026-12-19T19:30:00Z")
+        self.assertEqual(updated["anime-pixel-legends"], "2026-12-19T10:00:00Z")
+
+    def test_validate_codes_document_accepts_and_validates_checked_games(self):
+        doc_ok = {
+            "generatedAt": "2026-12-19T19:30:00Z",
+            "checkedGames": {"steal-an-egg": "2026-12-19T19:30:00Z"},
+            "codes": [],
+        }
+        self.assertEqual(validate_codes_document(doc_ok), [])
+        doc_bad = {
+            "generatedAt": "2026-12-19T19:30:00Z",
+            "checkedGames": ["not-a-dict"],
+            "codes": [],
+        }
+        self.assertTrue(validate_codes_document(doc_bad))

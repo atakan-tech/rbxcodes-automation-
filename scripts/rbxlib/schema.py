@@ -108,6 +108,18 @@ def validate_codes_document(document) -> list[str]:
         return errors
     for index, record in enumerate(document["codes"]):
         errors.extend(validate_code_record(record, f"codes[{index}]"))
+    checked_games = document.get("checkedGames")
+    if checked_games is not None:
+        if not isinstance(checked_games, dict):
+            errors.append("checkedGames must be an object")
+        else:
+            for slug, stamp in checked_games.items():
+                if not isinstance(slug, str) or not slug.strip():
+                    errors.append("checkedGames keys must be non-empty strings")
+                    break
+                if not isinstance(stamp, str) or not stamp.strip():
+                    errors.append(f"checkedGames[{slug}] must be a non-empty string")
+                    break
     return errors
 
 
