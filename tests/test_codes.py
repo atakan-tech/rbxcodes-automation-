@@ -311,5 +311,140 @@ class SelectGamesTests(unittest.TestCase):
         self.assertEqual([g["slug"] for g in selected], ["blox-fruits", "fisch"])
 
 
+
+
+class PunctuationAndSourceHardeningTests(unittest.TestCase):
+    def test_merge_rejects_trailing_punctuation_duplicate_of_active_code(self):
+        existing = [
+            {
+                "gameSlug": "anime-pixel-legends",
+                "gameName": "Anime Pixel Legends",
+                "universeId": 12345,
+                "code": "50KCCU",
+                "reward": "50 Gems",
+                "status": "active",
+                "sourceUrl": "https://www.roblox.com/games/127888232241302",
+                "firstSeenAt": "2026-12-18T00:00:00Z",
+                "lastCheckedAt": "2026-12-18T00:00:00Z",
+            }
+        ]
+        found = [
+            {
+                "gameSlug": "anime-pixel-legends",
+                "gameName": "Anime Pixel Legends",
+                "universeId": 12345,
+                "code": "50KCCU!",
+                "reward": "",
+                "status": "active",
+                "sourceUrl": "https://robloxden.com/game-codes/anime-pixel-legends",
+                "official": False,
+            }
+        ]
+        codes, changelog = merge_codes(
+            existing,
+            found,
+            checked_universe_ids=set(),
+            checked_feed_urls=set(),
+            now="2026-12-19T12:00:00Z",
+        )
+        self.assertEqual(len(codes), 1)
+        self.assertEqual(codes[0]["code"], "50KCCU")
+        self.assertEqual(changelog["discovered"], [])
+
+    def test_merge_rejects_trailing_punctuation_duplicate_of_expired_code(self):
+        existing = [
+            {
+                "gameSlug": "anime-fighters",
+                "gameName": "Anime Fighters",
+                "universeId": 99999,
+                "code": "SUMMEREVENT",
+                "reward": "",
+                "status": "expired",
+                "sourceUrl": "https://www.roblox.com/games/1",
+                "firstSeenAt": "2026-12-01T00:00:00Z",
+                "lastCheckedAt": "2026-12-18T00:00:00Z",
+            }
+        ]
+        found = [
+            {
+                "gameSlug": "anime-fighters",
+                "gameName": "Anime Fighters",
+                "universeId": 99999,
+                "code": "SUMMEREVENT!!!",
+                "reward": "",
+                "status": "active",
+                "sourceUrl": "https://robloxden.com/game-codes/anime-fighters",
+                "official": False,
+            }
+        ]
+        codes, changelog = merge_codes(
+            existing,
+            found,
+            checked_universe_ids=set(),
+            checked_feed_urls=set(),
+            now="2026-12-19T12:00:00Z",
+        )
+        self.assertEqual(len(codes), 1)
+        self.assertEqual(codes[0]["code"], "SUMMEREVENT")
+        self.assertEqual(changelog["discovered"], [])
+
+    def test_merge_skips_unconfirmed_single_source_nonofficial_code_without_reward(self):
+        found = [
+            {
+                "gameSlug": "anime-pixel-legends",
+                "gameName": "Anime Pixel Legends",
+                "universeId": 12345,
+                "code": "UNCONFIRMED1",
+                "reward": "",
+                "status": "active",
+                "sourceUrl": "https://robloxden.com/game-codes/anime-pixel-legends",
+                "official": False,
+            }
+        ]
+        codes, changelog = merge_codes(
+            [],
+            found,
+            checked_universe_ids=set(),
+            checked_feed_urls=set(),
+            now="2026-12-19T12:00:00Z",
+        )
+        self.assertEqual(codes, [])
+        self.assertEqual(changelog["discovered"], [])
+
+    def test_merge_allows_two_source_nonofficial_code_without_reward(self):
+        found = [
+            {
+                "gameSlug": "anime-pixel-legends",
+                "gameName": "Anime Pixel Legends",
+                "universeId": 12345,
+                "code": "CONFIRMED2",
+                "reward": "",
+                "status": "active",
+                "sourceUrl": "https://robloxden.com/game-codes/anime-pixel-legends",
+                "official": False,
+            },
+            {
+                "gameSlug": "anime-pixel-legends",
+                "gameName": "Anime Pixel Legends",
+                "universeId": 12345,
+                "code": "CONFIRMED2!",
+                "reward": "",
+                "status": "active",
+                "sourceUrl": "https://beebom.com/anime-pixel-legends-codes",
+                "official": False,
+            },
+        ]
+        codes, changelog = merge_codes(
+            [],
+            found,
+            checked_universe_ids=set(),
+            checked_feed_urls=set(),
+            now="2026-12-19T12:00:00Z",
+        )
+        self.assertEqual(len(codes), 1)
+        self.assertEqual(codes[0]["code"], "CONFIRMED2")
+        self.assertEqual(len(changelog["discovered"]), 1)
+
+
 if __name__ == "__main__":
     unittest.main()

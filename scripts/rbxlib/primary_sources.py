@@ -18,7 +18,7 @@ from pathlib import Path
 from typing import Callable
 
 from rbxlib.catalog import load_catalog
-from rbxlib.codes import extract_codes
+from rbxlib.codes import extract_codes, normalize_code_key
 from rbxlib.http import Client, HttpError
 from rbxlib.io import load_json, write_json_if_semantic_change
 from rbxlib.runtime import utc_now
@@ -385,7 +385,7 @@ def split_primary_candidates(
     for rec in existing_codes or []:
         if not isinstance(rec, dict) or not rec.get("code"):
             continue
-        ck = str(rec["code"]).strip().casefold()
+        ck = normalize_code_key(rec["code"])
         if rec.get("universeId"):
             existing_by_uid.add((int(rec["universeId"]), ck))
         if rec.get("gameSlug"):
@@ -400,7 +400,7 @@ def split_primary_candidates(
             continue
         uid = int(cand.get("universeId") or 0)
         slug_key = str(cand.get("slug") or "").strip().casefold()
-        code_key = str(cand["code"]).strip().casefold()
+        code_key = normalize_code_key(cand["code"])
 
         if (uid, code_key) in existing_by_uid or (slug_key, code_key) in existing_by_slug:
             continue
@@ -685,7 +685,7 @@ def load_known_codes(root: Path) -> tuple[dict[str, set[str]], dict[int, set[str
     for item in codes_doc.get("codes") or []:
         if not isinstance(item, dict) or not item.get("code"):
             continue
-        code_key = str(item["code"]).strip().casefold()
+        code_key = normalize_code_key(item["code"])
         slug = str(item.get("gameSlug") or "").strip().casefold()
         if slug:
             by_slug.setdefault(slug, set()).add(code_key)
@@ -703,9 +703,9 @@ def load_known_codes(root: Path) -> tuple[dict[str, set[str]], dict[int, set[str
             bucket = by_slug.setdefault(slug_key, set())
             for c in codes_list:
                 if isinstance(c, str) and c.strip():
-                    bucket.add(c.strip().casefold())
+                    bucket.add(normalize_code_key(c))
                 elif isinstance(c, dict) and c.get("code"):
-                    bucket.add(str(c["code"]).strip().casefold())
+                    bucket.add(normalize_code_key(c["code"]))
 
     return by_slug, by_uid
 
@@ -826,7 +826,7 @@ def run_primary_sources_scan(
     ):
         uid = int(game_entry["universeId"])
         slug = str(game_entry["slug"]).casefold()
-        code_key = code.casefold()
+        code_key = normalize_code_key(code)
         if code_key in known_by_uid.get(uid, set()) or code_key in known_by_slug.get(slug, set()):
             return
         dedupe_key = (uid, code_key)

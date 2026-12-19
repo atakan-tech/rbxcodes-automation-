@@ -188,11 +188,21 @@ def extract_codes(text: str | None) -> list[dict]:
     return _dedupe(found)
 
 
+TRAILING_PUNCT_RE = re.compile(r"[!?.,]+$")
+
+
+def normalize_code_key(code: str | None) -> str:
+    """Normalize a code for case- and trailing-punctuation-insensitive deduplication."""
+    return TRAILING_PUNCT_RE.sub("", str(code or "").strip()).strip().casefold()
+
+
 def _dedupe(items: list[dict]) -> list[dict]:
     order: list[str] = []
     by_key: dict[str, dict] = {}
     for item in items:
-        key = item["code"].casefold()
+        key = normalize_code_key(item["code"])
+        if not key:
+            continue
         if key not in by_key:
             by_key[key] = dict(item)
             order.append(key)
@@ -210,7 +220,7 @@ def _dedupe(items: list[dict]) -> list[dict]:
 
 
 def _code_key(universe_id, code: str):
-    return (int(universe_id), code.casefold())
+    return (int(universe_id), normalize_code_key(code))
 
 
 def _prefer_case(existing: str, new: str) -> str:
@@ -315,6 +325,15 @@ def merge_codes(
             if base.get("source") and not record.get("source"):
                 record["source"] = str(base["source"])
             continue
+        # Never auto-add an unconfirmed single-source non-official code with no reward
+        if not official and not (reward or base.get("reward")):
+            distinct_sources = {
+                str(it.get("sourceUrl") or it.get("source") or "").strip().casefold()
+                for it in items
+                if str(it.get("sourceUrl") or it.get("source") or "").strip()
+            }
+            if len(distinct_sources) < 2:
+                continue
         record = {
             "gameSlug": base["gameSlug"],
             "gameName": base["gameName"],
