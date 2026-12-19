@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:30:39Z",
+  "generatedAt": "2026-12-19T15:04:18Z",
   "codes": [
     {
       "gameSlug": "1-flash-evolution",
@@ -347,6 +347,18 @@
       "sourceUrl": "https://www.roblox.com/games/103402983218206",
       "firstSeenAt": "2026-12-19T05:10:12Z",
       "lastCheckedAt": "2026-12-19T05:10:12Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "christmas-arise-crossover",
+      "gameName": "[😈KRAMPUS + 🎮PIXEL] ARISE CROSSOVER",
+      "universeId": 7074860883,
+      "code": "KRAMPUSNIGHT",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/87039211657390",
+      "firstSeenAt": "2026-12-19T15:04:18Z",
+      "lastCheckedAt": "2026-12-19T15:04:18Z",
       "source": "roblox-description"
     },
     {
