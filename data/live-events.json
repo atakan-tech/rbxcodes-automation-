@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:57:44Z",
+  "generatedAt": "2026-12-19T20:54:32Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -344,8 +344,8 @@
       "universeId": 6931042565,
       "slug": "volleyball-legends",
       "gameName": "Volleyball Legends",
-      "title": "STYLES RETURNING",
-      "description": "A whole bunch of styles are back for Christmas!\n\nStay tuned with the special STYLOTRON and follow the countdowns!\n\nPlus 2X LUCK for ALL OF DECEMBER!\n\nAnd we have a LOT in store for CHRISTMAS!",
+      "title": "HOLIDAY HYPE!",
+      "description": "TIMESKIP KYAMO and TIMESKIP HINTO are back before Christmas!\n\nGet them before December 23rd!\n\nPlus extended luck all Christmas long!\n\nAnd something HUGE is coming at Christmas...",
       "startTime": "2026-12-19T16:30:19.417+00:00",
       "endTime": "2026-12-25T16:20:19.417+00:00",
       "eventStatus": "active",
@@ -361,7 +361,7 @@
       "description": "Your AI empire is heading for space. Build a rocket from the ground up!\n\n🚀 Buy a launch range behind your desert site\n👷 Hire chief engineer Rhea and a team of engineers\n🤝 Meet suppliers in person and pick who to trust\n🔧 Build the rocket in six sections, careful or rushed\n🔥 Test fire the engines and find the hidden faults before they find you\n📬 Contracts are back: rent out spare compute from your Mail app\n\nHit Notify Me so you're first on the launch pad!\nBuild an AI",
       "startTime": "2026-12-19T17:00:05.259+00:00",
       "endTime": "2026-12-21T08:00:05.259+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/4748815754741285456",
       "rbxcodesUrl": "https://rbxcodes.online/codes/build-an-ai"
     },
@@ -374,22 +374,9 @@
       "description": "🎁 New Advent Calendar Drops\n📦 New Limited Case\n⛄ Themed Trading Hub Map",
       "startTime": "2026-12-19T17:00:09.09+00:00",
       "endTime": "2027-01-11T00:00:09.09+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/5066319148433408787",
       "rbxcodesUrl": "https://rbxcodes.online/codes/upd-counter-blox"
-    },
-    {
-      "eventId": "1492046987281957443",
-      "universeId": 4777817887,
-      "slug": "blade-ball",
-      "gameName": "Blade Ball",
-      "title": "⛄ SNOWMAN UPDATE",
-      "description": "",
-      "startTime": "2026-12-19T17:00:18.199+00:00",
-      "endTime": "2026-12-19T18:00:18.199+00:00",
-      "eventStatus": "upcoming",
-      "eventUrl": "https://www.roblox.com/events/1492046987281957443",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/blade-ball"
     },
     {
       "eventId": "731959204815962896",
@@ -400,7 +387,7 @@
       "description": "-More named tv men will be added to godly crate!\n-New characters from Episode 83!\n-Secret...",
       "startTime": "2026-12-19T18:00:01.278+00:00",
       "endTime": "2026-12-21T18:00:01.278+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/731959204815962896",
       "rbxcodesUrl": "https://rbxcodes.online/codes/toilet-tower-defense"
     },
@@ -413,7 +400,7 @@
       "description": "More Description Soon.",
       "startTime": "2026-12-19T18:00:37.803+00:00",
       "endTime": "2027-01-08T18:00:37.803+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/2102583307163271842",
       "rbxcodesUrl": "https://rbxcodes.online/codes/the-forge"
     },
@@ -424,9 +411,9 @@
       "gameName": "Anime Pixel Defense",
       "title": "UPD 4.5 + ADMIN",
       "description": "- NEW GAMEMODE\n- NEW GEAR \n- AND MORE",
-      "startTime": "2026-12-19T19:30:08.968+00:00",
+      "startTime": "2026-12-19T19:40:08.968+00:00",
       "endTime": "2026-12-21T17:02:08.968+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/2632306231710188119",
       "rbxcodesUrl": "https://rbxcodes.online/codes/anime-pixel-defense"
     },
@@ -439,7 +426,7 @@
       "description": "THE BIGGEST CHRISTMAS UPDATE OF ALL",
       "startTime": "2026-12-19T20:00:43.355+00:00",
       "endTime": "2026-12-25T23:00:43.355+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/1139881117808198190",
       "rbxcodesUrl": "https://rbxcodes.online/codes/steal-a-brainrot"
     },
@@ -572,6 +559,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/8321265425105158772",
       "rbxcodesUrl": "https://rbxcodes.online/codes/steal-an-anime-pack"
+    },
+    {
+      "eventId": "8487308251352924734",
+      "universeId": 6931042565,
+      "slug": "volleyball-legends",
+      "gameName": "Volleyball Legends",
+      "title": "STYLE RETURN",
+      "description": "ANOTHER Style will be returning from the 23rd to 25th of December! Check the STYLOTRON on the 21st to see its rarity!",
+      "startTime": "2026-12-23T16:30:13.198+00:00",
+      "endTime": "2026-12-25T16:30:13.198+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/8487308251352924734",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/volleyball-legends"
     },
     {
       "eventId": "8387710862753923673",
