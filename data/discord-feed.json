@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T00:41:08Z",
+  "updatedAt": "2026-12-19T08:31:44Z",
   "channelId": "1583222903275659356",
-  "lastMessageId": "1583622602495234292",
+  "lastMessageId": "1583746429074276384",
   "followedChannels": [
     {
       "messageId": "1583225988115075165",
@@ -137,6 +137,43 @@
       "content": "**__Game (Both game modes)__**\n- Fixed an issue that caused Twisted Rodger's capsule to float above the ground\n- Fixed an issue that could cause Winter Rescue Rudie to have a delay in loading\n- Fixed an issue with Winter Rescue Rudie's nose light during blackouts\n- Fixed an issue that could cause Winter Rescue Rudie to sit too far from machines\n- The ice on the Winter Wonderland Floor now skates like Iced Over Floors, hop included, and Twisteds skate on it too\n  - Sprinting on the ice now uses Stamina\n  - Twisted Razzle & Dazzle no longer appear on this Floor\n- Coal's **Avalanche!** ability description has been updated:\n  - *This Toon barks to trigger an Avalanche, leaving a trail of snow behind for 6 seconds. Toons can lose Twisteds by using snow to hide. Stacking snow in one place causes it to last longer. Has a Cooldown of 90.*\n- Quest text in the Stats panel is now highlighted the same way as the Rewards tab, so it's clear which quests count double while having a Christmas Toon or skin equipped\n- The \"Complete a Christmas floor with the C.H.E.E.R. meter full.\" daily quest now counts a greater range of the meter as full \n- Christmas Cookie quests now count teammates within a larger range of the cookie's buff\n- Fixed Twisted Bobette's Research being earned again each time the C.H.E.E.R. meter dropped and rose on the same Floor\n- Fixed Experimental Twisted Bobette's Research Capsules floating in the air\n- Adjusted the locations of Twisted Coal's satchel placements to reduce them from being found next to machines\n- Fixed Twisteds being able to hit skating Toons from outside of their usual range\n- Fixed Toons who fell through the Floor getting stuck underneath it instead of being sent back\n- Fixed Ginger reacting to the new lore video on the Winter Wonderland Floor with a line that Coal would say\n- Fixed Holiday Dandy's facial expressions incorrectly displaying in Dandy's Shop\n- Changed the Stats panel behavior to no longer scroll back to the top every time it updated\n- Items can now be picked up while on a machine, with a new \"Pickup (Extracting)\" keybind in the Controls tab of Settings\n- Fixed an issue causing incorrect transparency Toon Connie and Twisted Connie's translucency\n- Fixed an issue with the daily quest \"Be the last Toon into the elevator when a Floor is completed 2 times.\"\n- Fixed an issue that could cause machines to keep showing Ichor flowing after a failed skill check\n- Adjusted interact behavior so that only the nearest prompt shows when an item and a machine are both in reach, including Tapes and Twisted Rodger's capsule\n- Fixed the collision issue with some models on the Sprout's Cafe Floor during Iced Over\n- Fixed Christmas Cookies from stacking, disappearing, or mistakenly not being collectable\n\n**__The Labs__**\n- Reduced the build percentage requirement for the Snowed In experiment\n- Your hearts now glow to show what Twisted Dessa's and Twisted Dioda's attacks will take while they attack\n  - Every heart lights up for their Lethal attacks\n- Twisted Razzle & Dazzle no longer appear on Iced Over Floors or the Snowed In Experiment in The Labs\n- Pick-Me-Up, Patch Up, Nurse's Office and Get Well Soon no longer appear in the Floor 1 Card vote, as no Toon can be hurt before then\n- Fixed stamina items not being able to be thrown away on Iced Over Floors\n- Fixed Twisted Dessa slowly turning upside down as she attacks on Iced Over Floors\n- Fixed skate park rails blocking doorways on Iced Over Floors\n- Fixed the Labs run timer overlapping the C.H.E.E.R. meter\n- Fixed fast-skating Toons rolling through snow without picking it up during the Snowed In Experiment\n- Fixed an issue that could cause a cage in Catch and Release to appear inside Twisted Gigi's stash",
       "embeds": [],
       "attachments": [],
+      "candidateCodes": [],
+      "sourceGuildId": "969934252844138496"
+    },
+    {
+      "id": "1583746426922336258",
+      "timestamp": "2026-12-19T07:22:52Z",
+      "editedAt": null,
+      "source": "BlushCrunch Studio #📢-announcement",
+      "webhookId": "1583225986437091488",
+      "content": "# Christmas Week 2 has arrived in Gardenview!\n\n@everyone\n🎄 Coal's and Bobette's golden skin quests unlock today!\n🛷 The new **Sleigh-Time Bundle** is available for the duration of the Christmas event! Sleigh-Time features skins for Pebble, Rudie, Ginger, Coal & Bobette, plus a special Emote featuring Rudie's new song *It's Christmas*.\n⛸️ Dessa's new Experiment *Skating Score Attack* takes over Floor 5 of The Labs... chain tricks into combos and beat her score!\n🧪 Experimental Twisted Bobette is getting more unstable... Her Research can now reach 50%, and a new look and upgraded ability are here!\n🎨 Brusha has joined the Holiday Lobby cleanup crew! Find Painting Supplies on your runs to help her continue preparing the Lobby for Christmas!\n🎁 Earn 2x Ornaments this weekend and spend them on new Christmas skins, stickers, and a Present Box backdrop in Bobette's Shop!\n\nEven more is coming before Christmas, so stay tuned!!\n\nChangelog: https://discord.com/channels/969934252844138496/969959279626960926/1583574300793770026\n\n[Play the update here!](https://www.roblox.com/join/9q5ok)",
+      "embeds": [],
+      "attachments": [
+        "https://cdn.discordapp.com/attachments/969959236085899284/1583577682896228562/Dandys_World_Xmas26_2.png?ex=6b278de5&is=6b263c65&hm=ac10098676937dd0732922c9a9a0b3cef0fa1a3817c8f8f859e0c4ba6b9a2977&"
+      ],
+      "candidateCodes": [],
+      "sourceGuildId": "969934252844138496"
+    },
+    {
+      "id": "1583746429074276384",
+      "timestamp": "2026-12-19T07:22:53Z",
+      "editedAt": null,
+      "source": "BlushCrunch Studio #📢-announcement",
+      "webhookId": "1583225986437091488",
+      "content": "Hello @everyone!\n\n__**IT’S CHRISTMAS!**__\n\nEr…it’s almost Christmas…but to our new Deluxe Rudie Plush from CultureFly, every day is Christmas!!\n\nWe’re excited to share that our Deluxe Rudie Plush is now available to order!\n\nWe also have a new shirt style by Punch so you can remind *everyone* that it’s Christmas…**every day of the year!**\n\n[PRE-ORDER THE NEW RUDIE PLUSH HERE!!](https://dandysworld.gg/collections/new-arrivals)",
+      "embeds": [
+        {
+          "title": "New Arrivals",
+          "description": "Welcome to the new official Dandy's World store!",
+          "url": "https://dandysworld.gg/collections/new-arrivals",
+          "author": "",
+          "fields": []
+        }
+      ],
+      "attachments": [
+        "https://cdn.discordapp.com/attachments/969959236085899284/1583529846020251849/DandysWorld_Plush_Rudie_DAWW001A_MAIN.jpg?ex=6b276157&is=6b260fd7&hm=5de5c603e01972504578a019fe76e9bdba4a2761fa40650a5c58cf70b0d130a4&",
+        "https://cdn.discordapp.com/attachments/969959236085899284/1583529846565371974/DandysWorld_Apparel_Rudie_DAWT071A_1.jpg?ex=6b276157&is=6b260fd7&hm=f2e5f98c12fff7cc13f1c20f46c15b5843fdfeccab4b737921e2c8a302a1bd36&"
+      ],
       "candidateCodes": [],
       "sourceGuildId": "969934252844138496"
     }
