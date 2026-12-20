@@ -1,5 +1,18 @@
 {
-  "generatedAt": "2026-12-19T22:32:17Z",
-  "discovered": [],
+  "generatedAt": "2026-12-20T00:45:02Z",
+  "discovered": [
+    {
+      "gameSlug": "drink-the-ocean",
+      "gameName": "🌊 Drink the Ocean",
+      "universeId": 10775491090,
+      "code": "CITY",
+      "reward": "+150 Pearls",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/78209250473851",
+      "firstSeenAt": "2026-12-20T00:45:02Z",
+      "lastCheckedAt": "2026-12-20T00:45:02Z",
+      "source": "roblox-description"
+    }
+  ],
   "removed": []
 }
