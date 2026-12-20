@@ -1,0 +1,103 @@
+name: X Auto Post
+on:
+  schedule:
+    # 5 staggered account slots (2x daily each, ~1h apart — never simultaneous)
+    # Slot 1: 14:15 & 19:15 MEZ (13:15 & 18:15 UTC)
+    - cron: "15 13,18 * * *"
+    # Slot 2: 15:20 & 20:20 MEZ (14:20 & 19:20 UTC)
+    - cron: "20 14,19 * * *"
+    # Slot 3: 16:25 & 21:25 MEZ (15:25 & 20:25 UTC)
+    - cron: "25 15,20 * * *"
+    # Slot 4: 17:30 & 22:30 MEZ (16:30 & 21:30 UTC)
+    - cron: "30 16,21 * * *"
+    # Slot 5: 18:35 & 23:35 MEZ (17:35 & 22:35 UTC)
+    - cron: "35 17,22 * * *"
+  workflow_dispatch:
+    inputs:
+      account_slot:
+        description: "Account slot to run (all or 1..5)"
+        type: choice
+        options:
+          - "all"
+          - "1"
+          - "2"
+          - "3"
+          - "4"
+          - "5"
+        default: "all"
+      dry_run:
+        description: "Preview only, do not post"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: x-auto-post
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Post to X
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          INPUT_SLOT: ${{ github.event.inputs.account_slot || 'all' }}
+          X_DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          X_LINK_IN_REPLY: "true"
+          X_ACC1_API_KEY: ${{ secrets.X_ACC1_API_KEY }}
+          X_ACC1_API_SECRET: ${{ secrets.X_ACC1_API_SECRET }}
+          X_ACC1_ACCESS_TOKEN: ${{ secrets.X_ACC1_ACCESS_TOKEN }}
+          X_ACC1_ACCESS_SECRET: ${{ secrets.X_ACC1_ACCESS_SECRET }}
+          X_ACC1_NAME: ${{ secrets.X_ACC1_NAME }}
+          X_ACC2_API_KEY: ${{ secrets.X_ACC2_API_KEY }}
+          X_ACC2_API_SECRET: ${{ secrets.X_ACC2_API_SECRET }}
+          X_ACC2_ACCESS_TOKEN: ${{ secrets.X_ACC2_ACCESS_TOKEN }}
+          X_ACC2_ACCESS_SECRET: ${{ secrets.X_ACC2_ACCESS_SECRET }}
+          X_ACC2_NAME: ${{ secrets.X_ACC2_NAME }}
+          X_ACC3_API_KEY: ${{ secrets.X_ACC3_API_KEY }}
+          X_ACC3_API_SECRET: ${{ secrets.X_ACC3_API_SECRET }}
+          X_ACC3_ACCESS_TOKEN: ${{ secrets.X_ACC3_ACCESS_TOKEN }}
+          X_ACC3_ACCESS_SECRET: ${{ secrets.X_ACC3_ACCESS_SECRET }}
+          X_ACC3_NAME: ${{ secrets.X_ACC3_NAME }}
+          X_ACC4_API_KEY: ${{ secrets.X_ACC4_API_KEY }}
+          X_ACC4_API_SECRET: ${{ secrets.X_ACC4_API_SECRET }}
+          X_ACC4_ACCESS_TOKEN: ${{ secrets.X_ACC4_ACCESS_TOKEN }}
+          X_ACC4_ACCESS_SECRET: ${{ secrets.X_ACC4_ACCESS_SECRET }}
+          X_ACC4_NAME: ${{ secrets.X_ACC4_NAME }}
+          X_ACC5_API_KEY: ${{ secrets.X_ACC5_API_KEY }}
+          X_ACC5_API_SECRET: ${{ secrets.X_ACC5_API_SECRET }}
+          X_ACC5_ACCESS_TOKEN: ${{ secrets.X_ACC5_ACCESS_TOKEN }}
+          X_ACC5_ACCESS_SECRET: ${{ secrets.X_ACC5_ACCESS_SECRET }}
+          X_ACC5_NAME: ${{ secrets.X_ACC5_NAME }}
+        run: |
+          SLOT="all"
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            case "$EVENT_SCHEDULE" in
+              "15 13,18 * * *") SLOT="1" ;;
+              "20 14,19 * * *") SLOT="2" ;;
+              "25 15,20 * * *") SLOT="3" ;;
+              "30 16,21 * * *") SLOT="4" ;;
+              "35 17,22 * * *") SLOT="5" ;;
+              *) SLOT="1" ;;
+            esac
+          else
+            SLOT="$INPUT_SLOT"
+          fi
+          echo "Running X auto-poster for slot: $SLOT (dry_run=$X_DRY_RUN)"
+          python3 scripts/x-pipeline/post_x.py --account-slot "$SLOT"
+      - name: Commit post log
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain scripts/x-pipeline/x_posts_log.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+            git add scripts/x-pipeline/x_posts_log.json
+            git commit -m "Update X posts log [skip ci]"
+            git pull --rebase origin main && git push origin HEAD:main
+          fi

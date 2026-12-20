@@ -1,0 +1,47 @@
+name: Weekly Competitor Gap Scan
+
+on:
+  schedule:
+    # every Monday 07:00 UTC (08:00 MEZ) — unlimited free public-repo minutes
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: competitor-gap-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Scan competitors (Firecrawl if key set, else free direct HTTP)
+        env:
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+          FIRECRAWL_MAX_CREDITS: "5"
+        run: python3 scripts/competitor_gap_scan.py
+      - name: Commit report if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/competitor-gap-latest.md reports/competitor-gap-latest.json
+          if git diff --cached -I'^Stand: ' -I'"generated"' --quiet; then
+            echo "Report inhaltlich unveraendert."
+          else
+            git commit -m "chore(seo): update competitor gap scan report [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: competitor-gap-latest
+          path: reports/competitor-gap-latest.*
