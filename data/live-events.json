@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:17:09Z",
+  "generatedAt": "2026-12-20T17:21:33Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -312,19 +312,6 @@
       "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/7933354412345524838",
       "rbxcodesUrl": "https://rbxcodes.online/codes/steal-an-egg"
-    },
-    {
-      "eventId": "3972935903862719078",
-      "universeId": 10774764208,
-      "slug": "anime-pixel-legends",
-      "gameName": "Anime Pixel Legends",
-      "title": "PIXELMAS & RANKED ARENA!",
-      "description": "🎄 HAPPY PIXELMAS! 🎄\n\n🎁 New Christmas Skins & Krampus Raid!\n❄️ Daily Quests & Frost Crystals!\n🏆 New Ranked Arena & Exclusive Rewards!\n🐾 Winter Pets & New Pet Charms!\n✨ UI Revamp & Quality of Life Improvements!",
-      "startTime": "2026-12-19T16:00:55.177+00:00",
-      "endTime": "2026-12-20T17:00:55.177+00:00",
-      "eventStatus": "active",
-      "eventUrl": "https://www.roblox.com/events/3972935903862719078",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/anime-pixel-legends"
     },
     {
       "eventId": "2831134670052262666",
@@ -793,6 +780,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/5476600394134192895",
       "rbxcodesUrl": "https://rbxcodes.online/codes/road-to-area-51"
+    },
+    {
+      "eventId": "3016815585072906889",
+      "universeId": 4778845442,
+      "slug": "toilet-tower-defense",
+      "gameName": "Toilet Tower Defense",
+      "title": "[🎄] ADMIN ABUSE 1",
+      "description": "First christmas admin abuse!\nThere will be a second one later today (for people who are in other time zones)!",
+      "startTime": "2026-12-25T18:00:55.525+00:00",
+      "endTime": "2026-12-25T19:00:55.525+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/3016815585072906889",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/toilet-tower-defense"
     },
     {
       "eventId": "4365375306264085106",
