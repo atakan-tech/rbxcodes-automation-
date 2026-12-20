@@ -1,0 +1,294 @@
+{
+  "generated": "2026-12-20 06:59 UTC",
+  "firecrawl_credits_used": 0,
+  "sources": [
+    {
+      "source": "robloxden.com",
+      "url": "https://robloxden.com/game-codes",
+      "games_found": 351,
+      "error": null
+    },
+    {
+      "source": "progameguides.com",
+      "url": "https://progameguides.com/roblox/",
+      "games_found": 0,
+      "error": "direct HTTP 403"
+    },
+    {
+      "source": "beebom.com",
+      "url": "https://beebom.com/tag/roblox-codes/",
+      "games_found": 47,
+      "error": null
+    }
+  ],
+  "own_games": {
+    "total": 2840,
+    "from_sitemap_en": 345,
+    "hub_pages_checked": 120
+  },
+  "competitor_games_total": 372,
+  "present_on_rbxcodes": 346,
+  "missing_count": 26,
+  "missing": [
+    {
+      "name": "Anime Ball Duels",
+      "competitor_slug": "anime-ball-duels",
+      "sources": [
+        "beebom.com"
+      ],
+      "competitor_urls": [
+        "https://beebom.com/anime-ball-duels-codes/"
+      ]
+    },
+    {
+      "name": "Basketball Rivals",
+      "competitor_slug": "basketball-rivals",
+      "sources": [
+        "beebom.com"
+      ],
+      "competitor_urls": [
+        "https://beebom.com/basketball-rivals-codes/"
+      ]
+    },
+    {
+      "name": "Don't Steal My Eggs!",
+      "competitor_slug": "dont-steal-my-eggs",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/dont-steal-my-eggs"
+      ]
+    },
+    {
+      "name": "Anime Apocalypse",
+      "competitor_slug": "anime-apocalypse",
+      "sources": [
+        "beebom.com"
+      ],
+      "competitor_urls": [
+        "https://beebom.com/anime-apocalypse-codes/"
+      ]
+    },
+    {
+      "name": "Haikyuu Legends",
+      "competitor_slug": "haikyuu-legends",
+      "sources": [
+        "beebom.com"
+      ],
+      "competitor_urls": [
+        "https://beebom.com/haikyuu-legends-codes/"
+      ]
+    },
+    {
+      "name": "Ro Ghoul",
+      "competitor_slug": "ro-ghoul",
+      "sources": [
+        "beebom.com"
+      ],
+      "competitor_urls": [
+        "https://beebom.com/roblox-ro-ghoul-codes/"
+      ]
+    },
+    {
+      "name": "Bitwalls",
+      "competitor_slug": "bitwalls",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/bitwalls"
+      ]
+    },
+    {
+      "name": "Elemental Champions",
+      "competitor_slug": "elemental-champions",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/elemental-champions"
+      ]
+    },
+    {
+      "name": "Ragdoll Fight Club",
+      "competitor_slug": "ragdoll-fight-club",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/ragdoll-fight-club"
+      ]
+    },
+    {
+      "name": "Tunnel Incremental",
+      "competitor_slug": "tunnel-incremental",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/tunnel-incremental"
+      ]
+    },
+    {
+      "name": "Catch And Ride A Sandworm",
+      "competitor_slug": "catch-and-ride-a-sandworm",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/catch-and-ride-a-sandworm"
+      ]
+    },
+    {
+      "name": "Skyfront Military Flight Sim",
+      "competitor_slug": "skyfront-military-flight-sim",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/skyfront-military-flight-sim"
+      ]
+    },
+    {
+      "name": "Ocean Life",
+      "competitor_slug": "ocean-life",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/ocean-life"
+      ]
+    },
+    {
+      "name": "Illegal Chess",
+      "competitor_slug": "illegal-chess",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/illegal-chess"
+      ]
+    },
+    {
+      "name": "Ultimate Draft",
+      "competitor_slug": "ultimate-draft",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/ultimate-draft"
+      ]
+    },
+    {
+      "name": "Warung Madura Tycoon",
+      "competitor_slug": "warung-madura-tycoon",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/warung-madura-tycoon"
+      ]
+    },
+    {
+      "name": "Operation One",
+      "competitor_slug": "operation-one",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/operation-one"
+      ]
+    },
+    {
+      "name": "San Diego Border Roleplay",
+      "competitor_slug": "san-diego-border-roleplay",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/san-diego-border-roleplay"
+      ]
+    },
+    {
+      "name": "Raise A Catboy",
+      "competitor_slug": "raise-a-catboy",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/raise-a-catboy"
+      ]
+    },
+    {
+      "name": "Super League Soccer",
+      "competitor_slug": "super-league-soccer",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/super-league-soccer"
+      ]
+    },
+    {
+      "name": "Bubu And Dudu Obby",
+      "competitor_slug": "bubu-and-dudu-obby",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/bubu-and-dudu-obby"
+      ]
+    },
+    {
+      "name": "Malam Sama Opah",
+      "competitor_slug": "malam-sama-opah",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/malam-sama-opah"
+      ]
+    },
+    {
+      "name": "St Blockade Reboot",
+      "competitor_slug": "st-blockade-reboot",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/st-blockade-reboot"
+      ]
+    },
+    {
+      "name": "Conquer Europe Ww 2",
+      "competitor_slug": "conquer-europe-ww-2",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/conquer-europe-ww-2"
+      ]
+    },
+    {
+      "name": "2",
+      "competitor_slug": "2",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/2"
+      ]
+    },
+    {
+      "name": "56",
+      "competitor_slug": "56",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/56"
+      ]
+    }
+  ]
+}
