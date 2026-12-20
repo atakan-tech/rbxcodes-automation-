@@ -1,30 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:33:16Z",
-  "discovered": [
-    {
-      "gameSlug": "pixel-smash-bugfixes",
-      "gameName": "Pixel Smash [CHRISTMAS]",
-      "universeId": 10778309940,
-      "code": "2KLIKES",
-      "reward": "",
-      "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/136156773542124",
-      "firstSeenAt": "2026-12-20T05:33:16Z",
-      "lastCheckedAt": "2026-12-20T05:33:16Z",
-      "source": "roblox-description"
-    },
-    {
-      "gameSlug": "pixel-smash-bugfixes",
-      "gameName": "Pixel Smash [CHRISTMAS]",
-      "universeId": 10778309940,
-      "code": "ADVENT",
-      "reward": "",
-      "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/136156773542124",
-      "firstSeenAt": "2026-12-20T05:33:16Z",
-      "lastCheckedAt": "2026-12-20T05:33:16Z",
-      "source": "roblox-description"
-    }
-  ],
+  "generatedAt": "2026-12-20T06:47:38Z",
+  "discovered": [],
   "removed": []
 }
