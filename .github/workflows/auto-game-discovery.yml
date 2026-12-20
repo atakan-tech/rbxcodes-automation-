@@ -1,0 +1,185 @@
+name: Scanner 6 - Auto Game Discovery (0-EUR)
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry-run (no worker.js commit or live deploy)"
+        required: false
+        default: "false"
+      max_games:
+        description: "Max new games to add (1-10)"
+        required: false
+        default: "10"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: auto-game-discovery
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ymptbpws5d-glitch/rbxcodes-online
+          ref: main
+          token: ${{ secrets.RBXCODES_ONLINE_PAT }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run Auto Game Discovery Scanner
+        env:
+          ADMIN_SECRET: ${{ secrets.ADMIN_SECRET }}
+        run: |
+          MAX_G="${{ inputs.max_games || '10' }}"
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 scripts/scanners/game_discovery_scanner.py --dry-run --max-games "${MAX_G}"
+          else
+            python3 scripts/scanners/game_discovery_scanner.py --apply --max-games "${MAX_G}"
+          fi
+
+      - name: Verify & Commit worker.js if new games were added
+        id: commit
+        if: inputs.dry_run != 'true'
+        run: |
+          if git diff --quiet -- worker.js; then
+            echo "worker_changed=false" >> "$GITHUB_OUTPUT"
+            echo "No new qualified games added in this run."
+            exit 0
+          fi
+          node --check worker.js
+          node scripts/verify-worker.mjs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add worker.js
+          git commit -m "feat(games): auto-game-discovery $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              echo "worker_changed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            sleep $((attempt * 5))
+          done
+          exit 1
+
+      - name: Deploy worker.js to Cloudflare (Content-Only PUT + SHA-256 verify)
+        if: inputs.dry_run != 'true' && steps.commit.outputs.worker_changed == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "${CLOUDFLARE_API_TOKEN}" ]; then
+            echo "CLOUDFLARE_API_TOKEN not set — skipping live Worker deploy."
+            exit 0
+          fi
+          ACCOUNT_ID="${CLOUDFLARE_ACCOUNT_ID:-46b9eb745aab2c26cdb362cab3bd59c8}"
+          SCRIPT_NAME="rbx-codes"
+          LOCAL_SHA=$(sha256sum worker.js | awk '{print $1}')
+          echo "Local worker.js SHA-256: ${LOCAL_SHA}"
+
+          # 1. Safe Content-Only PUT (preserves all 15 Bindings incl. TELEMETRY_DB, 39 Assets, Cron */2 * * * *)
+          HTTP_CODE=$(curl -sS -o /tmp/cf-deploy.json -w "%{http_code}" \
+            -X PUT "https://api.cloudflare.com/client/v4/accounts/${ACCOUNT_ID}/workers/scripts/${SCRIPT_NAME}/content" \
+            -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" \
+            -F 'metadata={"main_module":"worker.js"};type=application/json' \
+            -F 'worker.js=@worker.js;filename=worker.js;type=application/javascript+module')
+          echo "Content-Only PUT HTTP status: ${HTTP_CODE}"
+          python3 - <<'PY'
+          import json, sys
+          data = json.load(open('/tmp/cf-deploy.json', encoding='utf-8'))
+          if not data.get('success'):
+              print('Cloudflare deploy error:', json.dumps(data.get('errors', [])))
+              sys.exit(1)
+          print('Cloudflare Content-Only PUT succeeded.')
+          PY
+          test "${HTTP_CODE}" = "200"
+
+          # 2. Live SHA-256 verification via content/v2
+          LIVE_CODE=$(curl -sS -D /tmp/cf-live.hdr -o /tmp/cf-live.body -w "%{http_code}" \
+            -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" \
+            "https://api.cloudflare.com/client/v4/accounts/${ACCOUNT_ID}/workers/scripts/${SCRIPT_NAME}/content/v2")
+          test "${LIVE_CODE}" = "200"
+          LOCAL_SHA="${LOCAL_SHA}" python3 - <<'PY'
+          import email, hashlib, os, sys
+          hdrs = open('/tmp/cf-live.hdr', 'rb').read().split(b'\r\n\r\n')[0]
+          ct_line = next((l for l in hdrs.split(b'\r\n') if l.lower().startswith(b'content-type:')), None)
+          if not ct_line:
+              print('Missing Content-Type header in content/v2 response')
+              sys.exit(1)
+          raw = ct_line + b'\r\nMIME-Version: 1.0\r\n\r\n' + open('/tmp/cf-live.body', 'rb').read()
+          msg = email.message_from_bytes(raw)
+          live_bytes = None
+          if msg.is_multipart():
+              for part in msg.walk():
+                  if part.get_filename() == 'worker.js' or part.get_param('name', header='content-disposition') == 'worker.js':
+                      live_bytes = part.get_payload(decode=True)
+                      break
+          if live_bytes is None:
+              print('worker.js part not found in live content/v2 response')
+              sys.exit(1)
+          live_sha = hashlib.sha256(live_bytes).hexdigest()
+          local_sha = os.environ['LOCAL_SHA']
+          print(f'Live worker.js SHA-256:  {live_sha}')
+          if live_sha != local_sha:
+              print(f'SHA-256 MISMATCH: local={local_sha} live={live_sha}')
+              sys.exit(1)
+          print('PASS: Live SHA-256 matches local worker.js exactly.')
+          PY
+
+          # 3. Live smoke check (home + IndexNow route)
+          sleep 2
+          HOME_CODE=$(curl -sS -o /dev/null -w "%{http_code}" "https://rbxcodes.online/")
+          echo "Smoke check GET https://rbxcodes.online/ -> HTTP ${HOME_CODE}"
+          test "${HOME_CODE}" = "200"
+          IDX_CODE=$(curl -sS -o /tmp/idx.txt -w "%{http_code}" "https://rbxcodes.online/1247bdbfe281b2ac2064f2941831c505.txt")
+          echo "Smoke check GET IndexNow key -> HTTP ${IDX_CODE}"
+          test "${IDX_CODE}" = "200"
+          grep -q "1247bdbfe281b2ac2064f2941831c505" /tmp/idx.txt
+          echo "PASS: Live smoke check succeeded."
+
+      - name: IndexNow ping for newly discovered game pages
+        if: inputs.dry_run != 'true' && steps.commit.outputs.worker_changed == 'true'
+        continue-on-error: true
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          rpt_path = 'reports/game-discovery-latest.json'
+          if not os.path.exists(rpt_path):
+              raise SystemExit(0)
+          rpt = json.load(open(rpt_path, encoding='utf-8'))
+          urls = ['https://rbxcodes.online/', 'https://rbxcodes.online/new-codes', 'https://rbxcodes.online/sitemap.xml']
+          for g in rpt.get('added_games', []):
+              if g.get('url'):
+                  urls.append(g['url'])
+                  slug = g.get('slug')
+                  if slug:
+                      urls.append(f'https://rbxcodes.online/de/codes/{slug}')
+          urls = list(dict.fromkeys(urls))
+          payload = json.dumps({
+              'host': 'rbxcodes.online',
+              'key': '1247bdbfe281b2ac2064f2941831c505',
+              'keyLocation': 'https://rbxcodes.online/1247bdbfe281b2ac2064f2941831c505.txt',
+              'urlList': urls,
+          }).encode('utf-8')
+          req = urllib.request.Request(
+              'https://api.indexnow.org/indexnow',
+              data=payload,
+              headers={'Content-Type': 'application/json; charset=utf-8'},
+              method='POST',
+          )
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              print(f'IndexNow pinged {len(urls)} URLs -> HTTP {resp.status}')
+          PY
