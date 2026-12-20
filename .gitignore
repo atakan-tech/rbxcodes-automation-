@@ -3,3 +3,9 @@ __pycache__/
 .pytest_cache/
 .venv/
 .mypy_cache/
+output/
+scripts/social/out/
+scripts/social/_work/
+*.mp4
+*.wav
+*.mp3

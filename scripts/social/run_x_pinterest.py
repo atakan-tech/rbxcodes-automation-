@@ -1,0 +1,171 @@
+#!/usr/bin/env python3
+"""Queue X and Pinterest posts for games with fresh Roblox codes."""
+
+from __future__ import annotations
+
+import argparse
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+
+from buffer_client import (  # noqa: E402
+    MAIN_ORG_ID,
+    PINTEREST_CHANNEL_ID,
+    QUEUE_LIMIT,
+    X_CHANNEL_ID,
+    BufferClient,
+    BufferError,
+    image_asset,
+    metadata_for,
+)
+from captions import pinterest_caption, pinterest_title, x_caption  # noqa: E402
+from games import (  # noqa: E402
+    load_games,
+    mark_x_posted,
+    posted_codes_from_x_state,
+    select_games,
+)
+from paths import OUTPUT_DIR, X_STATE  # noqa: E402
+from runtime import (  # noqa: E402
+    add_common_args,
+    env_token,
+    load_state,
+    missing_secret_exit,
+    save_state,
+)
+
+MAX_POSTS = 5
+
+
+def render_thumbnail(game: dict, out_jpg: Path) -> Path:
+    import thumbnail as thumb_mod
+
+    out_jpg.parent.mkdir(parents=True, exist_ok=True)
+    thumb_mod.generate_thumbnail(
+        game_name=game["name"],
+        out_jpg=out_jpg,
+        universe_id=int(game["universeId"]) if game.get("universeId") else None,
+        best_code=(game.get("codes") or [{"code": "NEWCODE"}])[0]["code"],
+    )
+    return out_jpg
+
+
+def run(args, *, client: BufferClient | None = None, games=None, renderer=None) -> dict:
+    root = Path(args.root)
+    state_path = root / "data" / "social-state" / "x_posted_codes.json"
+    if not state_path.exists():
+        state_path = X_STATE
+    state = load_state(state_path, {})
+    catalog = games if games is not None else load_games(root, live=not args.offline)
+    selected = select_games(
+        catalog,
+        posted_codes_from_x_state(state),
+        min_codes=3,
+        require_new=True,
+        limit=MAX_POSTS,
+    )
+    result = {
+        "selected": [g["slug"] for g in selected],
+        "posted": [],
+        "skipped": [],
+        "dryRun": bool(args.dry_run),
+    }
+    if not selected:
+        print("No eligible games for X/Pinterest.")
+        return result
+
+    token = env_token("BUFFER_API_KEY_MAIN")
+    if not args.dry_run and not token and client is None:
+        result["skipped"].append("missing BUFFER_API_KEY_MAIN")
+        missing_secret_exit("BUFFER_API_KEY_MAIN")
+        return result
+
+    if client is None and not args.dry_run:
+        client = BufferClient(token)
+
+    x_free = QUEUE_LIMIT
+    pin_free = QUEUE_LIMIT
+    if client is not None:
+        x_free = client.free_slots(MAIN_ORG_ID, X_CHANNEL_ID)
+        pin_free = client.free_slots(MAIN_ORG_ID, PINTEREST_CHANNEL_ID)
+        print(f"X free slots: {x_free}/{QUEUE_LIMIT}; Pinterest free slots: {pin_free}/{QUEUE_LIMIT}")
+        if x_free <= 0 and pin_free <= 0:
+            print("X and Pinterest queues are full; skipping cleanly.")
+            result["skipped"].append("queues full")
+            return result
+
+    budget = min(MAX_POSTS, max(x_free, pin_free) if client is not None else MAX_POSTS)
+    renderer = renderer or render_thumbnail
+    out_dir = Path(args.root) / "output" / "social" / "x-pinterest"
+    posted_any = False
+
+    for game in selected[:budget]:
+        image_path = out_dir / f"{game['slug']}.jpg"
+        if not args.skip_render:
+            renderer(game, image_path)
+        x_text = x_caption(game)
+        pin_text = pinterest_caption(game)
+        pin_title = pinterest_title(game)
+        print(f"Selected {game['slug']} ({len(game['codes'])} codes, {len(game.get('newCodes') or [])} new)")
+
+        if args.dry_run:
+            result["posted"].append({"slug": game["slug"], "dryRun": True})
+            continue
+
+        assert client is not None
+        asset_id = None
+        if not args.skip_render:
+            asset = client.upload_file(image_path, MAIN_ORG_ID)
+            asset_id = asset["id"]
+        assets = [image_asset(asset_id)] if asset_id else []
+
+        posted_channels = []
+        if x_free > 0:
+            try:
+                post = client.create_post(channel_id=X_CHANNEL_ID, text=x_text, assets=assets)
+                posted_channels.append({"channel": "x", "id": post.get("id")})
+                x_free -= 1
+            except BufferError as exc:
+                print(f"X post skipped for {game['slug']}: {exc}")
+        else:
+            print("X queue is full; skipping X for this game.")
+
+        if pin_free > 0:
+            try:
+                post = client.create_post(
+                    channel_id=PINTEREST_CHANNEL_ID,
+                    text=pin_text,
+                    assets=assets,
+                    metadata=metadata_for("pinterest", game, title=pin_title, url=game.get("url")),
+                )
+                posted_channels.append({"channel": "pinterest", "id": post.get("id")})
+                pin_free -= 1
+            except BufferError as exc:
+                print(f"Pinterest post skipped for {game['slug']}: {exc}")
+        else:
+            print("Pinterest queue is full; skipping Pinterest for this game.")
+
+        if posted_channels:
+            state = mark_x_posted(state, game)
+            posted_any = True
+            result["posted"].append({"slug": game["slug"], "channels": posted_channels})
+
+    if posted_any and not args.dry_run:
+        save_state(state_path, state)
+    return result
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Schedule X and Pinterest code posts")
+    add_common_args(parser)
+    args = parser.parse_args(argv)
+    if not args.dry_run and not env_token("BUFFER_API_KEY_MAIN"):
+        return missing_secret_exit("BUFFER_API_KEY_MAIN")
+    run(args)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

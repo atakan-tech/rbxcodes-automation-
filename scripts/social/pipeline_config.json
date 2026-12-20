@@ -1,0 +1,64 @@
+{
+  "version": "4.0",
+  "theme": {
+    "name": "rbxcodes-dark",
+    "bg": "#090D16",
+    "surface": "#0F1626",
+    "accent_emerald": "#4ADE80",
+    "accent_cyan": "#38BDF8",
+    "accent_gold": "#FACC15",
+    "text_primary": "#F8FAFC",
+    "text_muted": "#94A3B8"
+  },
+  "shorts": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_duration_sec": [
+      15,
+      25
+    ],
+    "max_codes_featured": 3,
+    "safe_zones": {
+      "top": 180,
+      "bottom": 340,
+      "left": 60,
+      "right": 140
+    },
+    "crf": 20,
+    "preset": "veryfast",
+    "gameplay_dir": "assets/gameplay"
+  },
+  "audio": {
+    "primary_engine": "kokoro",
+    "kokoro_voice": "am_adam:60+am_liam:40",
+    "kokoro_speed": 1.08,
+    "fallback_engine": "edge",
+    "edge_voices": [
+      "en-US-SteffanNeural",
+      "en-US-BrianNeural"
+    ],
+    "edge_rate": "+4%",
+    "edge_pitch": "+0Hz",
+    "read_codes_aloud": true,
+    "music_db": -24,
+    "music_ducking": true,
+    "target_lufs": -14,
+    "target_tp": -1.5,
+    "target_lra": 11
+  },
+  "rate_limit": {
+    "max_shorts_per_day": 3,
+    "max_videos_per_day": 0,
+    "min_spacing_hours": 2.0,
+    "cooldown_days": 7,
+    "comment_on_shorts": true,
+    "quota_note": "3 shorts (+ optional 1 long video) x (1600 upload + 50 comment) = 4950-6600/10000 units/day",
+    "top_games_limit": 28
+  },
+  "qa": {
+    "min_active_codes": 2,
+    "max_hashtags": 4,
+    "min_frame_luma": 18
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "channel": "tiktok @rbxcodes8",
+  "posts": [
+    {
+      "id": "6b27d490c7a6e541bd395d26",
+      "status": "scheduled",
+      "game": "Blox Fruits",
+      "dueAt": "2026-12-21T08:54:00.000Z",
+      "sentAt": "null",
+      "slug": "blox-fruits",
+      "codes": [
+        "EASTEREXP",
+        "KITT_RESET",
+        "Sub2UncleKizaru"
+      ]
+    },
+    {
+      "id": "6b27d48fc7a6e541bd395d21",
+      "status": "scheduled",
+      "game": "Fisch",
+      "dueAt": "2026-12-20T14:48:00.000Z",
+      "sentAt": "null",
+      "slug": "fisch",
+      "codes": [
+        "scarlet",
+        "MerryFischmas3",
+        "CARBON"
+      ]
+    },
+    {
+      "id": "6b27d481cdca2b4c2a8794b3",
+      "status": "sending",
+      "game": "RIVALS",
+      "dueAt": "2026-12-20T13:13:37.494Z",
+      "sentAt": "null",
+      "slug": "rivals",
+      "codes": [
+        "ELBILLUG",
+        "FREE210",
+        "COMMUNITY29"
+      ]
+    },
+    {
+      "id": "6b27e901544619e16014ce63",
+      "status": "scheduled",
+      "game": "Bubble Gum Simulator INFINITY",
+      "dueAt": "2026-12-21T12:42:00.000Z",
+      "sentAt": "null",
+      "slug": "bubble-gum-simulator-infinity",
+      "codes": [
+        "Halloween2026",
+        "600M",
+        "summer"
+      ]
+    }
+  ]
+}

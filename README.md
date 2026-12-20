@@ -12,6 +12,9 @@ Die Spielliste steht in `config/games-catalog.json` (31 kuratierte Spiele, 3.207
 | Spielupdates und Live-Events | `.github/workflows/updates-and-events.yml` | `23 */4 * * *` (alle 4 Stunden, Minute 23) | `scripts/collect_updates_and_events.py` | `data/updates.json`, `data/live-events.json` |
 | Monatliches Top-Ranking | `.github/workflows/monthly-ranking.yml` | `17 4 * * *` (täglich 04:17 UTC) | `scripts/collect_monthly_ranking.py` | `data/snapshots.json`, `data/monthly-top.json` |
 | Trending Game Discovery | `.github/workflows/trending-game-discovery.yml` | `15 */3 * * *` (alle 3 Stunden, Minute 15) | `scripts/discover_trending_games.py` | `config/games-catalog.json`, `data/registry-slugs.json`, `data/games-slugs.json`, `data/codes.json` |
+| Social X und Pinterest | `.github/workflows/social-x-pinterest.yml` | `0 10,17 * * *` (11:00 und 18:00 MEZ) | `scripts/social/run_x_pinterest.py` | `data/social-state/x_posted_codes.json` |
+| Social TikTok | `.github/workflows/social-tiktok.yml` | `30 9,14,19 * * *` (10:30, 15:30 und 20:30 MEZ) | `scripts/social/run_tiktok.py` | `data/social-state/tiktok_posted_codes.json` |
+| Social Instagram | `.github/workflows/social-instagram.yml` | `0 9,14,19 * * *` (10:00, 15:00 und 20:00 MEZ) | `scripts/social/run_instagram.py` | `data/social-state/instagram_posted_codes.json` |
 
 Jeder Workflow hat zusätzlich `workflow_dispatch` und kann in GitHub von Hand gestartet werden. `permissions: contents: write` erlaubt den Commit zurück auf den Branch. Überlappende Läufe desselben Workflows warten nacheinander (`concurrency`), damit sich zwei Schreibvorgänge nicht überschreiben.
 
@@ -135,3 +138,11 @@ HTTP-Fehler, Timeouts und `429` werden mit Abstand wiederholt. Danach wird das b
 - Trending-Discovery: Deduplizierung, Spam-Filter, nur Spiele mit aktiven Codes, Quellenfehler ohne Abbruch
 
 Die Workflows führen dieselben Tests aus, bevor sie Daten schreiben.
+
+## Social Posts
+
+Drei geplante Workflows stellen Beiträge über die Buffer GraphQL API (`https://api.buffer.com`) in die Free-Queue (höchstens 10 geplante Posts je Kanal). Fehlt `BUFFER_API_KEY_MAIN` oder `BUFFER_API_KEY_IG`, endet der Lauf ohne Fehler. `--dry-run` bzw. das Workflow-Input `dry_run` wählt Spiele aus, postet aber nicht und schreibt den State nicht zurück.
+
+X und Pinterest nehmen bis zu `min(5, freie Slots)` Spiele mit mindestens 3 aktiven Codes und mindestens einem neuen Code gegenüber `data/social-state/x_posted_codes.json`. TikTok und Instagram verlangen zusätzlich 7 Tage Abstand je Spiel. Instagram postet um 10:00 und 20:00 MEZ ein Reel und um 15:00 MEZ einen 4:5 Feed-Post.
+
+Die Social-Skripte brauchen Pillow, ffmpeg und Edge-TTS. Die übrigen Collector bleiben bei der Standardbibliothek.
