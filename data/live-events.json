@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:00:07Z",
+  "generatedAt": "2026-12-20T09:00:43Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -392,19 +392,6 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/the-forge"
     },
     {
-      "eventId": "2632306231710188119",
-      "universeId": 10776693015,
-      "slug": "anime-pixel-defense",
-      "gameName": "Anime Pixel Defense",
-      "title": "UPD 4.5 + ADMIN",
-      "description": "- NEW GAMEMODE\n- NEW GEAR \n- AND MORE",
-      "startTime": "2026-12-19T19:40:08.968+00:00",
-      "endTime": "2026-12-21T17:02:08.968+00:00",
-      "eventStatus": "active",
-      "eventUrl": "https://www.roblox.com/events/2632306231710188119",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/anime-pixel-defense"
-    },
-    {
       "eventId": "1139881117808198190",
       "universeId": 7709344486,
       "slug": "steal-a-brainrot",
@@ -572,6 +559,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/8321265425105158772",
       "rbxcodesUrl": "https://rbxcodes.online/codes/steal-an-anime-pack"
+    },
+    {
+      "eventId": "3186971771226161752",
+      "universeId": 10776693015,
+      "slug": "anime-pixel-defense",
+      "gameName": "Anime Pixel Defense",
+      "title": "UPD 5.0 + DBZ",
+      "description": "",
+      "startTime": "2026-12-23T15:30:48.918+00:00",
+      "endTime": "2026-12-23T19:30:48.918+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/3186971771226161752",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/anime-pixel-defense"
     },
     {
       "eventId": "8487308251352924734",
@@ -780,6 +780,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/7039678073853313655",
       "rbxcodesUrl": "https://rbxcodes.online/codes/steal-an-egg"
+    },
+    {
+      "eventId": "5476600394134192895",
+      "universeId": 10776816185,
+      "slug": "road-to-area-51",
+      "gameName": "Road to Area 51",
+      "title": "CHRISTMAS DAY ???",
+      "description": "More to come soon!",
+      "startTime": "2026-12-25T17:00:51.571+00:00",
+      "endTime": "2027-01-01T17:00:51.571+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/5476600394134192895",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/road-to-area-51"
     },
     {
       "eventId": "4365375306264085106",
