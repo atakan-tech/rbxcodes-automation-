@@ -1,5 +1,31 @@
 {
-  "generatedAt": "2026-12-20T12:50:35Z",
-  "discovered": [],
-  "removed": []
+  "generatedAt": "2026-12-20T13:51:37Z",
+  "discovered": [
+    {
+      "gameSlug": "run-a-sari-sari-store",
+      "gameName": "[🎄] Run a Sari-Sari Store!",
+      "universeId": 10126644530,
+      "code": "QOLUPDATE",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/104178853788462",
+      "firstSeenAt": "2026-12-20T13:51:37Z",
+      "lastCheckedAt": "2026-12-20T13:51:37Z",
+      "source": "roblox-description"
+    }
+  ],
+  "removed": [
+    {
+      "gameSlug": "drag-an-egg",
+      "gameName": "[🎄] Drag An Egg",
+      "universeId": 10770618194,
+      "code": "SNOWDAY",
+      "reward": "",
+      "status": "expired",
+      "sourceUrl": "https://www.roblox.com/games/129522611302751",
+      "firstSeenAt": "2026-12-19T05:10:12Z",
+      "lastCheckedAt": "2026-12-20T13:51:37Z",
+      "source": "roblox-description"
+    }
+  ]
 }
