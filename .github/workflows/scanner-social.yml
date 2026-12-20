@@ -1,0 +1,33 @@
+name: Scanner 5 - Bluesky AT-Protocol & Social RSS
+
+on:
+  schedule:
+    - cron: "*/20 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: scanner-social
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ymptbpws5d-glitch/rbxcodes-online
+          ref: main
+          token: ${{ secrets.RBXCODES_ONLINE_PAT }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Social Scanner (Bluesky + RSS)
+        env:
+          ADMIN_SECRET: ${{ secrets.ADMIN_SECRET }}
+        run: python3 scripts/scanners/social_scanner.py

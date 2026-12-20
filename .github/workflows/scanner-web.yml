@@ -1,0 +1,36 @@
+name: Scanner 4 - Web Sitemaps & Google News RSS
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: scanner-web
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ymptbpws5d-glitch/rbxcodes-online
+          ref: main
+          token: ${{ secrets.RBXCODES_ONLINE_PAT }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install httpx & trafilatura
+        run: pip install --quiet httpx trafilatura
+
+      - name: Run Web Sitemap & Google News Scanner
+        env:
+          ADMIN_SECRET: ${{ secrets.ADMIN_SECRET }}
+        run: python3 scripts/scanners/web_scanner.py

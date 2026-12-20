@@ -1,0 +1,68 @@
+name: Scanner 1 - Roblox Descriptions & Group Shouts
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry-run (no worker.js commit)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: scanner-roblox
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: ymptbpws5d-glitch/rbxcodes-online
+          ref: main
+          token: ${{ secrets.RBXCODES_ONLINE_PAT }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run Roblox Description & Group Shout Scanner
+        env:
+          ADMIN_SECRET: ${{ secrets.ADMIN_SECRET }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 scripts/scanners/roblox_scanner.py --dry-run
+          else
+            python3 scripts/scanners/roblox_scanner.py --apply
+          fi
+
+      - name: Verify & Commit worker.js if changed
+        if: inputs.dry_run != 'true'
+        run: |
+          if git diff --quiet -- worker.js; then
+            echo "No new auto_published Roblox codes."
+            exit 0
+          fi
+          node --check worker.js
+          node scripts/verify-worker.mjs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add worker.js
+          git commit -m "chore(codes): roblox scanner $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep $((attempt * 5))
+          done
+          exit 1
