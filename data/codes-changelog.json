@@ -1,5 +1,18 @@
 {
-  "generatedAt": "2026-12-20T17:49:59Z",
-  "discovered": [],
+  "generatedAt": "2026-12-20T18:45:32Z",
+  "discovered": [
+    {
+      "gameSlug": "drag-an-egg",
+      "gameName": "[❄️] Drag An Egg",
+      "universeId": 10770618194,
+      "code": "JINGLEJAW",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/129522611302751",
+      "firstSeenAt": "2026-12-20T18:45:32Z",
+      "lastCheckedAt": "2026-12-20T18:45:32Z",
+      "source": "roblox-description"
+    }
+  ],
   "removed": []
 }
