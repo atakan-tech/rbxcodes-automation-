@@ -1,9 +1,10 @@
 name: Social RSS Check (Buffer / X / Reddit)
 
 on:
-  schedule:
-    # every 6 hours (00:30, 06:30, 12:30, 18:30 UTC) — unlimited free public-repo minutes
-    - cron: "30 */6 * * *"
+  # PAUSED (social media paused by user) — keep workflow_dispatch for manual runs
+  # schedule:
+  #   # every 6 hours (00:30, 06:30, 12:30, 18:30 UTC) — unlimited free public-repo minutes
+  #   - cron: "30 */6 * * *"
   workflow_dispatch:
 
 permissions:
