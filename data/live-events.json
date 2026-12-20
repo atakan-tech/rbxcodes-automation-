@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T01:22:42Z",
+  "generatedAt": "2026-12-20T05:00:07Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -437,9 +437,9 @@
       "gameName": "Fish It!",
       "title": "CHRISTMAS - WEEK 2",
       "description": "NEW FORGOTTEN, +10 CHRISTMAS FISH, EXPANDED ISLAND, NEW QUESTS AND SNOWMAN BUILDING!",
-      "startTime": "2026-12-20T02:00:38.808+00:00",
+      "startTime": "2026-12-20T02:10:38.808+00:00",
       "endTime": "2026-12-24T02:00:38+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/8174015307124048435",
       "rbxcodesUrl": "https://rbxcodes.online/codes/fish-it"
     },
