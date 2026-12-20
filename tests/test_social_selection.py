@@ -14,7 +14,7 @@ from games import (  # noqa: E402
     posted_codes_from_x_state,
     select_games,
 )
-from privacy import contains_private_details  # noqa: E402
+from privacy import assert_public_text, contains_private_details  # noqa: E402
 
 
 def game(slug, codes, name=None):
@@ -82,3 +82,45 @@ class SelectionTests(unittest.TestCase):
             self.assertNotIn("@", text)
         self.assertLessEqual(len(x_caption(item)), 280)
         self.assertIn("rbxcodes.online", x_caption(item))
+
+    def test_numeric_roblox_ids_are_not_private_details(self):
+        for roblox_id in ("103976786559083", "10011797171"):
+            self.assertFalse(contains_private_details(roblox_id))
+            self.assertEqual(assert_public_text(roblox_id, label="Roblox ID"), roblox_id)
+
+        item = game(
+            "outfit-ids",
+            ["103976786559083", "10011797171", "SUB2"],
+            name="Outfit IDs",
+        )
+        for text in (x_caption(item), pinterest_caption(item)):
+            self.assertFalse(contains_private_details(text))
+            self.assertEqual(assert_public_text(text), text)
+            self.assertIn("103976786559083", text)
+            self.assertIn("10011797171", text)
+
+        newline_ids = "Outfit 103976786559083\nSound 10011797171"
+        self.assertFalse(contains_private_details(newline_ids))
+        self.assertEqual(assert_public_text(newline_ids), newline_ids)
+
+    def test_emails_and_phone_numbers_are_blocked(self):
+        blocked = (
+            "kontakt@example.com",
+            "+49 170 1234567",
+            "0176 12345678",
+            "06172-123456",
+            "(555) 123-4567",
+        )
+        for value in blocked:
+            self.assertTrue(contains_private_details(value), value)
+            with self.assertRaises(ValueError):
+                assert_public_text(value, label="caption")
+
+        item = game("blox-fruits", ["EASTEREXP", "KITT_RESET", "SUB2"], name="Blox Fruits")
+        for secret in blocked:
+            dirty_item = dict(item)
+            dirty_item["name"] = f"{item['name']} {secret}"
+            with self.assertRaises(ValueError):
+                x_caption(dirty_item)
+            with self.assertRaises(ValueError):
+                pinterest_caption(dirty_item)

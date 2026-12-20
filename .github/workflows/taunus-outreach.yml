@@ -1,0 +1,56 @@
+name: Taunus Webdesign Daily Outreach
+
+on:
+  schedule:
+    - cron: "0,30 4-10 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Render and validate only; do not send or commit"
+        type: boolean
+        default: false
+
+concurrency:
+  group: taunus-outreach
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  outreach:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Send Taunus outreach
+        env:
+          TAUNUS_GMAIL_USER: ${{ secrets.TAUNUS_GMAIL_USER }}
+          TAUNUS_GMAIL_APP_PASSWORD: ${{ secrets.TAUNUS_GMAIL_APP_PASSWORD }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 taunus-webdesign/scripts/send_outreach.py --dry-run --force-time
+          else
+            python3 taunus-webdesign/scripts/send_outreach.py
+          fi
+
+      - name: Commit outreach state
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- taunus-webdesign/data/queue.json taunus-webdesign/state/sent.json
+          if git diff --cached --quiet; then
+            echo "No outreach state changes to commit."
+          else
+            git commit -m "chore(data): update Taunus outreach queue [skip ci]"
+            git pull --rebase
+            git push
+          fi

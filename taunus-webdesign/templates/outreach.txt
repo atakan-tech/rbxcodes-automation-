@@ -1,0 +1,18 @@
+Subject: Kostenlose Vorschau für Ihre neue Website – {company}
+
+{greeting}
+
+{paragraph1}
+
+Deshalb haben wir uns erlaubt, ganz unverbindlich und kostenlos eine Vorschau-Website für Sie zu erstellen:
+
+{preview_url}
+
+Die Seite ist auch auf dem Smartphone gut lesbar und lässt sich nach Ihren Wünschen anpassen, zum Beispiel bei Leistungen, Referenzen, Öffnungszeiten oder einem Kontaktformular. Die Vorschau verpflichtet zu nichts. Falls der Stil nicht zusagt, erstellen wir gerne eine alternative Variante.
+
+Wenn Sie Interesse haben oder Fragen offenbleiben, antworten Sie einfach auf diese E-Mail. Wir freuen uns über Ihre Rückmeldung.
+
+Mit freundlichen Grüßen
+
+Webdesign Team
+kontakt.taunuswebdesign@gmail.com

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "elektro-funk-wandinger",
+    "company": "Elektro Funk-Wandinger GmbH",
+    "owner_surname": "",
+    "trade_prefix": "Elektro",
+    "city": "Bad Homburg",
+    "email": "info@elektro-fuwa.de",
+    "preview_url": "https://elektro-funk-wandinger-demo.pages.dev",
+    "google_rating": "4,5",
+    "website_problem": "Uns ist aufgefallen, dass Ihre Website derzeit nur einen Platzhalter zeigt.",
+    "status": "queued"
+  },
+  {
+    "id": "sj-autoservice",
+    "company": "SJ-Auto-Service GbR",
+    "owner_surname": "",
+    "trade_prefix": "Kfz-B",
+    "city": "Friedrichsdorf",
+    "email": "sj-autoservice@t-online.de",
+    "preview_url": "https://sj-autoservice-demo.pages.dev",
+    "google_rating": "4,7",
+    "website_problem": "Uns ist aufgefallen, dass Ihre Website derzeit nicht erreichbar ist.",
+    "status": "queued"
+  },
+  {
+    "id": "weyand-elektrotechnik",
+    "company": "Weyand Oliver Elektrotechnik",
+    "owner_surname": "Weyand",
+    "trade_prefix": "Elektro",
+    "city": "Bad Homburg",
+    "email": "o.weyand@t-online.de",
+    "preview_url": "https://weyand-elektrotechnik-demo.pages.dev",
+    "google_rating": "",
+    "website_problem": "Uns ist aufgefallen, dass Ihr Betrieb bisher keine eigene Website hat.",
+    "status": "queued"
+  },
+  {
+    "id": "kfz-gruening",
+    "company": "Kfz-Meister Michael Grüning",
+    "owner_surname": "Grüning",
+    "trade_prefix": "Kfz-B",
+    "city": "Bad Homburg",
+    "email": "kfz.gruening@t-online.de",
+    "preview_url": "https://kfz-gruening-demo.pages.dev",
+    "google_rating": "",
+    "website_problem": "Uns ist aufgefallen, dass Ihr Betrieb bisher keine eigene Website hat.",
+    "status": "queued"
+  },
+  {
+    "id": "malerwerkstatt-peter-velte",
+    "company": "Malerwerkstatt Peter Velte GmbH",
+    "owner_surname": "",
+    "trade_prefix": "Maler",
+    "city": "Bad Homburg",
+    "email": "velte_malerwerkstatt@t-online.de",
+    "preview_url": "https://malerwerkstatt-peter-velte-demo.pages.dev",
+    "google_rating": "",
+    "website_problem": "Uns ist aufgefallen, dass Ihr Betrieb bisher keine eigene Website hat.",
+    "status": "queued"
+  },
+  {
+    "id": "matthias-mayer-heizung",
+    "company": "Heizung Sanitär Matthias Mayer GmbH",
+    "owner_surname": "",
+    "trade_prefix": "Heizungs- und Sanitär",
+    "city": "Friedrichsdorf",
+    "email": "matthias.mayer.gmbh@arcor.de",
+    "preview_url": "https://matthias-mayer-heizung-demo.pages.dev",
+    "google_rating": "",
+    "website_problem": "Uns ist aufgefallen, dass Ihr Betrieb bisher keine eigene Website hat.",
+    "status": "queued"
+  },
+  {
+    "id": "fritz-sadtler-dach",
+    "company": "Fritz Sadtler GmbH",
+    "owner_surname": "",
+    "trade_prefix": "Dachdecker",
+    "city": "Bad Homburg",
+    "email": "info@fritz-sadtler.de",
+    "preview_url": "https://fritz-sadtler-dach-demo.pages.dev",
+    "google_rating": "",
+    "website_problem": "Uns ist aufgefallen, dass Ihre Website derzeit nur einen Platzhalter zeigt.",
+    "status": "queued"
+  },
+  {
+    "id": "schreinerei-gerecht",
+    "company": "Schreinerei Thomas Gerecht",
+    "owner_surname": "Gerecht",
+    "trade_prefix": "Schreinerei",
+    "city": "Oberursel",
+    "email": "kontakt@schreinerei-gerecht.de",
+    "preview_url": "https://schreinerei-gerecht-demo.pages.dev",
+    "google_rating": "",
+    "website_problem": "Uns ist aufgefallen, dass Ihre Website derzeit nur eine leere Seite zeigt.",
+    "status": "queued"
+  },
+  {
+    "id": "schreinerei-both",
+    "company": "Schreinerei Both",
+    "owner_surname": "",
+    "trade_prefix": "Schreinerei",
+    "city": "Oberursel",
+    "email": "info@schreinerei-both.de",
+    "preview_url": "https://schreinerei-both-demo.pages.dev",
+    "google_rating": "",
+    "website_problem": "Uns ist aufgefallen, dass Ihre Website schon etwas älter ist und sich auf dem Smartphone nur schwer lesen lässt.",
+    "status": "queued"
+  },
+  {
+    "id": "schreinerei-henrich",
+    "company": "Schreinerei Andreas Henrich",
+    "owner_surname": "Henrich",
+    "trade_prefix": "Schreinerei",
+    "city": "Kronberg im Taunus",
+    "email": "schreinerhenrich@aol.com",
+    "preview_url": "https://schreinerei-henrich-demo.pages.dev",
+    "google_rating": "",
+    "website_problem": "Uns ist aufgefallen, dass Ihr Betrieb bisher keine eigene Website hat.",
+    "status": "queued"
+  }
+]
