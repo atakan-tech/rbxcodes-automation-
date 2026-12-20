@@ -9,13 +9,13 @@ permissions:
   contents: write
 
 concurrency:
-  group: trending-scanner
+  group: trending-game-discovery
   cancel-in-progress: false
 
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
 
     steps:
       - name: Repository auschecken
@@ -26,6 +26,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
       - name: Trending-Spiele suchen
         run: python scripts/trending_scanner.py
 
@@ -33,9 +36,16 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/trending-candidates.json
+          git add -- \
+            config/games-catalog.json \
+            data/registry-slugs.json \
+            data/games-slugs.json \
+            data/codes.json \
+            data/codes-changelog.json \
+            data/trending-candidates.json \
+            reports/game-discovery-latest.json
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update Roblox trending candidates"
+            git commit -m "chore(data): discover trending Roblox games with active codes"
             git push
           else
             echo "Keine Änderungen gefunden."

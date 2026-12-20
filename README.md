@@ -11,6 +11,7 @@ Die Spielliste steht in `config/games-catalog.json` (31 kuratierte Spiele, 3.207
 | Roblox Codes Checker | `.github/workflows/codes-check.yml` | `17 */3 * * *` (alle 3 Stunden, Minute 17) | `scripts/check_codes.py` | `data/codes.json`, `data/codes-changelog.json` |
 | Spielupdates und Live-Events | `.github/workflows/updates-and-events.yml` | `23 */4 * * *` (alle 4 Stunden, Minute 23) | `scripts/collect_updates_and_events.py` | `data/updates.json`, `data/live-events.json` |
 | Monatliches Top-Ranking | `.github/workflows/monthly-ranking.yml` | `17 4 * * *` (täglich 04:17 UTC) | `scripts/collect_monthly_ranking.py` | `data/snapshots.json`, `data/monthly-top.json` |
+| Trending Game Discovery | `.github/workflows/trending-game-discovery.yml` | `15 */3 * * *` (alle 3 Stunden, Minute 15) | `scripts/discover_trending_games.py` | `config/games-catalog.json`, `data/registry-slugs.json`, `data/games-slugs.json`, `data/codes.json` |
 
 Jeder Workflow hat zusätzlich `workflow_dispatch` und kann in GitHub von Hand gestartet werden. `permissions: contents: write` erlaubt den Commit zurück auf den Branch. Überlappende Läufe desselben Workflows warten nacheinander (`concurrency`), damit sich zwei Schreibvorgänge nicht überschreiben.
 
@@ -88,6 +89,12 @@ Umfang steht in `config/tracking.json` unter `monthlyRanking`.
 
 `{slug}` wird durch den Slug aus dem Katalog ersetzt. Wenn die Spielseiten woanders liegen, reicht diese eine Zeile. Roblox-Links zeigen auf `https://www.roblox.com/games/{placeId}`, Event-Links auf `https://www.roblox.com/events/{eventId}`.
 
+## Trending-Spiele
+
+`scripts/discover_trending_games.py` sucht alle 3 Stunden nach schnell wachsenden Roblox-Spielen. Quellen sind die öffentlichen Endpunkte `explore-api/v1/get-sorts` (Top Trending, Up-and-Coming, Top Playing Now), `search-api/omni-search` und die Games-API für die offizielle Beschreibung. Es werden keine API-Schlüssel und keine bezahlten Dienste verwendet.
+
+Ein Spiel wird nur übernommen, wenn die offizielle Beschreibung mindestens einen aktiven Code nennt und Universe-ID, Place-ID, Slug oder normalisierter Name noch nicht in `config/games-catalog.json`, `data/registry-slugs.json` oder `data/games-slugs.json` stehen. Spam-Namen wie Code-Hubs und UGC-Plätze werden verworfen. Pro Lauf werden bis zu 120 noch unbekannte Kandidaten geprüft, Code-Suchen zuerst, und höchstens 8 neue Spiele übernommen. Neue Einträge stehen direkt hinter den kuratierten Katalogspielen, damit der Codes-Checker sie im nächsten Lauf mitprüft. Schlägt eine Quelle fehl, läuft der Job mit den übrigen Quellen weiter.
+
 ## Lokal ausführen
 
 Python 3.11 oder neuer. Es muss nichts installiert werden.
@@ -97,6 +104,7 @@ python -m unittest discover -s tests -v
 python scripts/check_codes.py
 python scripts/collect_updates_and_events.py
 python scripts/collect_monthly_ranking.py
+python scripts/discover_trending_games.py --dry-run
 ```
 
 `--smoke` prüft nur die ersten zwei kuratierten Spiele gegen die echten APIs:
@@ -124,5 +132,6 @@ HTTP-Fehler, Timeouts und `429` werden mit Abstand wiederholt. Danach wird das b
 - Entfernen von Snapshots, die älter als 45 Tage sind
 - JSON-Schema der Ausgabedateien, inklusive der Abwesenheit von `playing`
 - Wiederholung bei HTTP 429 und Abbruch bei einem einzelnen 404
+- Trending-Discovery: Deduplizierung, Spam-Filter, nur Spiele mit aktiven Codes, Quellenfehler ohne Abbruch
 
 Die Workflows führen dieselben Tests aus, bevor sie Daten schreiben.
