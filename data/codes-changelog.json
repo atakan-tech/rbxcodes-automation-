@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-20T18:45:32Z",
+  "generatedAt": "2026-12-20T18:59:54Z",
   "discovered": [
     {
-      "gameSlug": "drag-an-egg",
-      "gameName": "[❄️] Drag An Egg",
-      "universeId": 10770618194,
-      "code": "JINGLEJAW",
-      "reward": "",
+      "gameSlug": "producer-simulator",
+      "gameName": "Producer Simulator",
+      "universeId": 10783605615,
+      "code": "GOAT",
+      "reward": "free cash",
       "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/129522611302751",
-      "firstSeenAt": "2026-12-20T18:45:32Z",
-      "lastCheckedAt": "2026-12-20T18:45:32Z",
+      "sourceUrl": "https://www.roblox.com/games/120957928632509",
+      "firstSeenAt": "2026-12-20T18:59:54Z",
+      "lastCheckedAt": "2026-12-20T18:59:54Z",
       "source": "roblox-description"
     }
   ],

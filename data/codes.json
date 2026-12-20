@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:45:32Z",
+  "generatedAt": "2026-12-20T18:59:54Z",
   "checkedGames": {
     "1-assassin-leveling": "2026-12-20T17:49:59Z",
     "1-crush-the-floor": "2026-12-20T17:49:59Z",
@@ -191,6 +191,7 @@
     "plane-crazy-update": "2026-12-20T18:45:32Z",
     "prison-life": "2026-12-20T18:45:32Z",
     "prison-pump": "2026-12-20T18:45:32Z",
+    "producer-simulator": "2026-12-20T18:59:54Z",
     "project-lazarus-zombies": "2026-12-20T18:45:32Z",
     "pulse-rp-contentmania-highlife": "2026-12-20T18:45:32Z",
     "raft-tycoon": "2026-12-20T18:45:32Z",
@@ -1632,6 +1633,18 @@
       "sourceUrl": "https://www.roblox.com/games/80279663815725",
       "firstSeenAt": "2026-12-19T05:10:12Z",
       "lastCheckedAt": "2026-12-19T05:10:12Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "producer-simulator",
+      "gameName": "Producer Simulator",
+      "universeId": 10783605615,
+      "code": "GOAT",
+      "reward": "free cash",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/120957928632509",
+      "firstSeenAt": "2026-12-20T18:59:54Z",
+      "lastCheckedAt": "2026-12-20T18:59:54Z",
       "source": "roblox-description"
     },
     {
