@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:54:32Z",
+  "generatedAt": "2026-12-20T01:22:42Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -275,19 +275,6 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/red-vs-blue-plane-wars"
     },
     {
-      "eventId": "3876122601380250161",
-      "universeId": 10776692342,
-      "slug": "snipe-for-animals",
-      "gameName": "Snipe For Animals",
-      "title": "XMAS Part 2 + New Zone!",
-      "description": "",
-      "startTime": "2026-12-19T13:00:26.137+00:00",
-      "endTime": "2026-12-19T23:55:26.137+00:00",
-      "eventStatus": "active",
-      "eventUrl": "https://www.roblox.com/events/3876122601380250161",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/snipe-for-animals"
-    },
-    {
       "eventId": "4051775484665659973",
       "universeId": 10775691788,
       "slug": "throw-an-egg-into-space",
@@ -436,12 +423,25 @@
       "slug": "road-to-area-51",
       "gameName": "Road to Area 51",
       "title": "Road to Area 51 Christmas",
-      "description": "More details soon!",
+      "description": "Wowowow! Thank you to everyone for helping us reach 100 million visits already! ❤️ \n\nRoad to Christmas is in full swing!🎄 We want everyone to feel the Holiday spirit with special in game decorations! Be sure to check out the NEW daily quests near the garage, and the Christmas tree NPC near the shops to claim FREE rewards!\n\nEVENT: We have a special event where Christmas enemies will drop SNOWFLAKE ❄️ TOKENS that can be used to spin the LIMITED TIME reward wheel in the lobby!\n\nSPECIAL: Tune in at 5PM EST everyday in the lobby for SNOWFLAKE SHOWER❄️ to earn tokens towards the limited wheel!\n\nNEW CHANGES:\nNEW ENDING???\n3 NEW classes (foreman, hotshot, and astronaut)\nDAILY quests to complete for stamp rewards\nAdvent Calendar with FREE rewards - DONT MISS A DAY!\nLIMITED TIME Christmas enemies to gain SNOWFLAKE TOKENS ❄️ for wheel spin\nNEW crewmate to rescue\nNEW giant to defeat\n2 new CHRISTMAS vehicles in the garage, ToyTruck and FrostLine51\nMany bug fixes and QOL improvements\n\n",
       "startTime": "2026-12-19T22:00:37.132+00:00",
       "endTime": "2026-12-26T22:00:37.132+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/6160650757082317473",
       "rbxcodesUrl": "https://rbxcodes.online/codes/road-to-area-51"
+    },
+    {
+      "eventId": "8174015307124048435",
+      "universeId": 6701277882,
+      "slug": "fish-it",
+      "gameName": "Fish It!",
+      "title": "CHRISTMAS - WEEK 2",
+      "description": "NEW FORGOTTEN, +10 CHRISTMAS FISH, EXPANDED ISLAND, NEW QUESTS AND SNOWMAN BUILDING!",
+      "startTime": "2026-12-20T02:00:38.808+00:00",
+      "endTime": "2026-12-24T02:00:38+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/8174015307124048435",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/fish-it"
     },
     {
       "eventId": "2907122218580443699",
@@ -494,6 +494,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/3557359263194153627",
       "rbxcodesUrl": "https://rbxcodes.online/codes/notoriety-a-payday-experience"
+    },
+    {
+      "eventId": "3021728894918197891",
+      "universeId": 245662005,
+      "slug": "jailbreak",
+      "gameName": "Jailbreak",
+      "title": "STARDUST VEHICLE",
+      "description": "It's a Limited unlike any other, with a price unlike any other. A price that drops day by day, with limited bundled items. \n\nSTARDUST Features 3 Seats, Rocket Thrusters, Driver's HUD, and more.\n\n----\n\nPurchase on Day 1 for a FOUNDERS Plated Car with badging. Along with Orbital Drift, Snowdrift Skin, and Zero-G Rims (With Vehicle).\n\nPurchase on Day 1 or 2 for the Orbital Drift (With Vehicle).\n\nPurchase on Days 1 - 4 for the Snowdrift Skin and Zero-G Rims (With Vehicle).\n\nPurchase on Days 1-5 for the Snowdrift Skin only (With Vehicle).\n\nPurchase on Day 6 for the lowest price and the Vehicle only. \n\nThen, STARDUST and its bundled items are officially off-sale and tradable! \n\nReleasing December 22.",
+      "startTime": "2026-12-22T16:55:27.334+00:00",
+      "endTime": "2026-12-28T17:00:27.334+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/3021728894918197891",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/jailbreak"
     },
     {
       "eventId": "3531800201534767727",
@@ -613,6 +626,19 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/update-fnaf-rp-tprr"
     },
     {
+      "eventId": "2455776879616066145",
+      "universeId": 4777817887,
+      "slug": "blade-ball",
+      "gameName": "Blade Ball",
+      "title": "CHRISTMAS EVE SPECIAL",
+      "description": "Join",
+      "startTime": "2026-12-24T05:00:14.099+00:00",
+      "endTime": "2026-12-24T06:00:14.099+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/2455776879616066145",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/blade-ball"
+    },
+    {
       "eventId": "3087064344238883411",
       "universeId": 10773025436,
       "slug": "link-start",
@@ -624,6 +650,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/3087064344238883411",
       "rbxcodesUrl": "https://rbxcodes.online/codes/link-start"
+    },
+    {
+      "eventId": "241846001959305810",
+      "universeId": 10775691788,
+      "slug": "throw-an-egg-into-space",
+      "gameName": "Throw An Egg Into Space",
+      "title": "Christmas Admin Abuse #1",
+      "description": "🎄 CHRISTMAS ADMIN ABUSE: PART 1 🎄\n\n3 days of Christmas, 3 Admin Abuses!\n\n🎅 Part 1: December 24th\n🥚 Part 2: December 25th + a new LIVE EVENT\n⛄ Part 3: December 26th\n\nCrazy luck, Super Lucky Throws, Codes and more. Be in the game when it starts! 🎁",
+      "startTime": "2026-12-24T14:00:30.065+00:00",
+      "endTime": "2026-12-24T15:15:30.065+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/241846001959305810",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/throw-an-egg-into-space"
     },
     {
       "eventId": "5054695509929886348",
@@ -665,6 +704,32 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/steal-a-brainrot"
     },
     {
+      "eventId": "261949649728963346",
+      "universeId": 10776816185,
+      "slug": "road-to-area-51",
+      "gameName": "Road to Area 51",
+      "title": "Road to Area 51 Christmas",
+      "description": "More to come soon!",
+      "startTime": "2026-12-24T22:00:06.602+00:00",
+      "endTime": "2026-12-31T22:00:06.602+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/261949649728963346",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/road-to-area-51"
+    },
+    {
+      "eventId": "6800306861261324883",
+      "universeId": 4777817887,
+      "slug": "blade-ball",
+      "gameName": "Blade Ball",
+      "title": "CHRISTMAS ",
+      "description": "",
+      "startTime": "2026-12-25T05:00:14.099+00:00",
+      "endTime": "2026-12-25T07:00:14.099+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/6800306861261324883",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/blade-ball"
+    },
+    {
       "eventId": "6742175503259664993",
       "universeId": 10776692342,
       "slug": "snipe-for-animals",
@@ -689,6 +754,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/3022711051530666597",
       "rbxcodesUrl": "https://rbxcodes.online/codes/chop-a-tree-and-grow-an-egg"
+    },
+    {
+      "eventId": "7712504572108997375",
+      "universeId": 10775691788,
+      "slug": "throw-an-egg-into-space",
+      "gameName": "Throw An Egg Into Space",
+      "title": "❄️ CHRISTMAS DAY!",
+      "description": "Be there on December 25th to see what comes out, LIVE with everyone in your server!\n\n🎁 Christmas Admin Abuse #2 starts right after, with crazy luck and codes.",
+      "startTime": "2026-12-25T14:00:57.116+00:00",
+      "endTime": "2027-01-01T10:00:57.116+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/7712504572108997375",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/throw-an-egg-into-space"
     },
     {
       "eventId": "7039678073853313655",
@@ -728,19 +806,6 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/3199380767316771378",
       "rbxcodesUrl": "https://rbxcodes.online/codes/sol-s-rng-x-ado"
-    },
-    {
-      "eventId": "7712504572108997375",
-      "universeId": 10775691788,
-      "slug": "throw-an-egg-into-space",
-      "gameName": "Throw An Egg Into Space",
-      "title": "???",
-      "description": "",
-      "startTime": "2026-12-26T14:00:57.116+00:00",
-      "endTime": "2027-01-01T21:55:57.116+00:00",
-      "eventStatus": "upcoming",
-      "eventUrl": "https://www.roblox.com/events/7712504572108997375",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/throw-an-egg-into-space"
     },
     {
       "eventId": "1527573155619668529",
