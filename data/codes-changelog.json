@@ -1,18 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:53:29Z",
-  "discovered": [
-    {
-      "gameSlug": "w15-throw-a-coin",
-      "gameName": "[🎅W16] Throw a Coin",
-      "universeId": 10131390815,
-      "code": "WORLD16",
-      "reward": "",
-      "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/115681808123944",
-      "firstSeenAt": "2026-12-20T16:53:29Z",
-      "lastCheckedAt": "2026-12-20T16:53:29Z",
-      "source": "roblox-description"
-    }
-  ],
+  "generatedAt": "2026-12-20T17:49:59Z",
+  "discovered": [],
   "removed": []
 }
