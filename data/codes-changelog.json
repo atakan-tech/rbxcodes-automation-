@@ -1,18 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:39:35Z",
-  "discovered": [
-    {
-      "gameSlug": "upd-6-anime-nexus-rng-jojo-update",
-      "gameName": "[🎄UPD 7] Anime Nexus RNG : XMAS UPDATE",
-      "universeId": 10774333764,
-      "code": "XMASUPDATE",
-      "reward": "",
-      "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/85829558919037",
-      "firstSeenAt": "2026-12-20T19:39:35Z",
-      "lastCheckedAt": "2026-12-20T19:39:35Z",
-      "source": "roblox-description"
-    }
-  ],
+  "generatedAt": "2026-12-20T20:49:44Z",
+  "discovered": [],
   "removed": []
 }
