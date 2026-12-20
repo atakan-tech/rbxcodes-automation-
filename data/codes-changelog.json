@@ -1,5 +1,54 @@
 {
-  "generatedAt": "2026-12-20T01:45:46Z",
-  "discovered": [],
+  "generatedAt": "2026-12-20T04:38:36Z",
+  "discovered": [
+    {
+      "gameSlug": "bungee-for-fossils",
+      "gameName": "🪂❄️ Bungee For Fossils",
+      "universeId": 10779726640,
+      "code": "300KVISITS",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/123055984641165",
+      "firstSeenAt": "2026-12-20T04:38:36Z",
+      "lastCheckedAt": "2026-12-20T04:38:36Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "events-bus-master-2",
+      "gameName": "[ POLICE 🚓] BUS MASTER 2",
+      "universeId": 10589601042,
+      "code": "POLICE1POINT6MILLION",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/110513527118011",
+      "firstSeenAt": "2026-12-20T04:38:36Z",
+      "lastCheckedAt": "2026-12-20T04:38:36Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "rotary-build-an-engine",
+      "gameName": "[JET ENGINES] Build an engine",
+      "universeId": 10780060534,
+      "code": "500KVISITS",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/134447305906678",
+      "firstSeenAt": "2026-12-20T04:38:36Z",
+      "lastCheckedAt": "2026-12-20T04:38:36Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "upd-15-anime-fighting-simulator",
+      "gameName": "[🎄UPD 16🎄] Anime Fighting Simulator",
+      "universeId": 10321202755,
+      "code": "Christmas2026",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/100429474155186",
+      "firstSeenAt": "2026-12-20T04:38:36Z",
+      "lastCheckedAt": "2026-12-20T04:38:36Z",
+      "source": "roblox-description"
+    }
+  ],
   "removed": []
 }
