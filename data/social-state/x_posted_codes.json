@@ -826,9 +826,11 @@
     "35a45327238910b8",
     "641d269288611da4",
     "21fc2903e4b12f5d",
-    "baac4a585099e193"
+    "baac4a585099e193",
+    "893abb170fd21533",
+    "57ccf7b03e6c246c"
   ],
-  "_last_x_template": 3,
+  "_last_x_template": 2,
   "_instant_post_timestamps": [
     "2026-12-21T17:46:06.521827+00:00",
     "2026-12-21T17:46:06.521827+00:00",
@@ -870,7 +872,9 @@
     "WINTERUPDATE"
   ],
   "sailor-piece": [
-    "LUFFYUPDATE"
+    "LUFFYUPDATE",
+    "GEAR5UPDATE",
+    "THANKYOUFORWAITING"
   ],
   "corsa-legends": [
     "140K"
