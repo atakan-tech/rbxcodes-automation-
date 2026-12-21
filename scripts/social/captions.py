@@ -222,21 +222,43 @@ def pinterest_caption(game: dict, now: datetime | None = None) -> str:
     return assert_public_text(text, label="Pinterest caption")
 
 
+def _rotating_caption(game: dict, now: datetime | None, salt: str) -> str | None:
+    """Rotating caption from ai-templates.json; None means use the old fixed text."""
+    try:
+        from templates import pick_caption
+
+        day = (now or datetime.now(timezone.utc)).strftime("%Y-%m-%d")
+        count = len([c for c in (game.get("codes") or []) if c.get("code")]) or None
+        text = pick_caption(game["name"], month_year(now), count, f"{salt}:{game.get('slug', '')}:{day}")
+        return text.strip() or None
+    except Exception:
+        return None
+
+
 def tiktok_caption(game: dict, now: datetime | None = None) -> str:
-    text = (
-        f"NEW {game['name']} codes ({month_year(now)})! "
-        f"All working codes on rbxcodes.online "
-        f"#RobloxCodes {game_tag(game)} #Roblox #RobloxTikTok"
-    )
+    rotating = _rotating_caption(game, now, "tiktok")
+    if rotating:
+        text = f"{rotating}\nAll working codes on rbxcodes.online"
+    else:
+        text = (
+            f"NEW {game['name']} codes ({month_year(now)})! "
+            f"All working codes on rbxcodes.online "
+            f"#RobloxCodes {game_tag(game)} #Roblox #RobloxTikTok"
+        )
     return assert_public_text(text, label="TikTok caption")
 
 
 def instagram_reel_caption(game: dict, now: datetime | None = None) -> str:
-    text = (
-        f"NEW {game['name']} codes ({month_year(now)})!\n"
-        f"All working codes: {SITE}/codes/{canonical_slug(game['slug'], game.get('name'))}\n"
-        f"#RobloxCodes {game_tag(game)} #Roblox #RobloxReels"
-    )
+    link = f"{SITE}/codes/{canonical_slug(game['slug'], game.get('name'))}"
+    rotating = _rotating_caption(game, now, "instagram")
+    if rotating:
+        text = f"{rotating}\nAll working codes: {link}"
+    else:
+        text = (
+            f"NEW {game['name']} codes ({month_year(now)})!\n"
+            f"All working codes: {link}\n"
+            f"#RobloxCodes {game_tag(game)} #Roblox #RobloxReels"
+        )
     return assert_public_text(text, label="Instagram Reel caption")
 
 
