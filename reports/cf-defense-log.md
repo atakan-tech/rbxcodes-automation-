@@ -17,3 +17,4 @@ Automated 10-minute Cloudflare Worker & WAF anomaly monitor.
 | 2026-12-21 17:55:20 UTC | 3,526 | 1,479,453 | 1,981,141 | mitigate_activated | Top countries: US:13395, RU:76, DE:26; expr_len=956 |
 | 2026-12-21 18:11:00 UTC | 57 | 1,479,515 | 1,952,769 | noop | sec=under_attack, shield=True |
 | 2026-12-21 18:26:20 UTC | 35 | 1,479,556 | 1,925,766 | noop | sec=under_attack, shield=True |
+| 2026-12-21 18:39:51 UTC | 5,504 | 1,485,057 | 1,909,608 | mitigate_activated | Top countries: DE:16776, US:5341, RU:88; expr_len=1204 |
