@@ -2,6 +2,22 @@
   "channel": "tiktok @rbxcodes8",
   "posts": [
     {
+      "id": "6b298811863ca9cf1dde0d6c",
+      "status": "scheduled",
+      "game": "[UPD] Valet Tycoon 🚗[WINTER❄️]",
+      "slug": "valet-tycoon",
+      "codes": [
+        "GRANDOPENING",
+        "HOTEL",
+        "PARKITRIGHT",
+        "THANKYOU",
+        "VALET",
+        "VALETBOSS",
+        "WINTERUPDATE"
+      ],
+      "postedAt": "2026-12-21T20:12:01Z"
+    },
+    {
       "id": "6b298234863ca9cf1ddbab38",
       "status": "scheduled",
       "game": "[1 DAY] DUMMY COUNTER YOUR FRIENDS",
@@ -1382,6 +1398,18 @@
         "NOBLOOD"
       ],
       "postedAt": "2026-12-21T19:47:00Z"
+    },
+    "valet-tycoon": {
+      "codes": [
+        "GRANDOPENING",
+        "HOTEL",
+        "PARKITRIGHT",
+        "THANKYOU",
+        "VALET",
+        "VALETBOSS",
+        "WINTERUPDATE"
+      ],
+      "postedAt": "2026-12-21T20:12:01Z"
     }
   }
 }
