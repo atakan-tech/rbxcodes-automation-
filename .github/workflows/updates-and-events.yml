@@ -39,5 +39,9 @@ jobs:
             echo "No data changes to commit."
           else
             git commit -m "chore(data): update game updates and live events"
-            git push
+            for i in 1 2 3 4 5; do
+              git pull --rebase --autostash origin main && git push origin HEAD:main && break
+              if [ "$i" -eq 5 ]; then exit 1; fi
+              sleep $((i * 2))
+            done
           fi

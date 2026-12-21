@@ -164,10 +164,10 @@ jobs:
 
           # 3. Live smoke check (home + IndexNow route)
           sleep 2
-          HOME_CODE=$(curl -sS -o /dev/null -w "%{http_code}" "https://rbxcodes.online/")
+          HOME_CODE=$(curl -sS -o /dev/null -w "%{http_code}" -A "RBXCodesHealthCheck/1.0" "https://rbxcodes.online/")
           echo "Smoke check GET https://rbxcodes.online/ -> HTTP ${HOME_CODE}"
           test "${HOME_CODE}" = "200"
-          IDX_CODE=$(curl -sS -o /tmp/idx.txt -w "%{http_code}" "https://rbxcodes.online/1247bdbfe281b2ac2064f2941831c505.txt")
+          IDX_CODE=$(curl -sS -o /tmp/idx.txt -w "%{http_code}" -A "RBXCodesHealthCheck/1.0" "https://rbxcodes.online/1247bdbfe281b2ac2064f2941831c505.txt")
           echo "Smoke check GET IndexNow key -> HTTP ${IDX_CODE}"
           test "${IDX_CODE}" = "200"
           grep -q "1247bdbfe281b2ac2064f2941831c505" /tmp/idx.txt

@@ -18,7 +18,7 @@ DOMAIN = os.getenv("SITE_URL", "https://rbxcodes.online").rstrip("/")
 REPORT_FILE = ROOT / "data/seo-audit.md"
 
 LANGUAGES = ("en", "de", "es", "pt", "fr", "tr")
-USER_AGENT = "RBXCodes-SEO-Audit/1.0"
+USER_AGENT = "RBXCodesHealthCheck/1.0 (SEO-Audit)"
 TIMEOUT = 15
 MAX_PAGES = int(os.getenv("SEO_MAX_PAGES", "250"))
 MAX_INTERNAL_LINKS = int(os.getenv("SEO_MAX_INTERNAL_LINKS", "150"))
