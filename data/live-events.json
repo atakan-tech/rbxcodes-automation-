@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:16:36Z",
+  "generatedAt": "2026-12-21T01:52:22Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -46,7 +46,7 @@
       "slug": "sol-s-rng-x-ado",
       "gameName": "Sol's RNG x Ado",
       "title": "「Ado’s TAKEOVER」",
-      "description": "Upcoming Shows!\n🗓️ December 26, 2026\n🗓️ January 9, 2027\n\n🎙️ Discover Ado’s music in the world of Sol’s RNG\n🎸 Enjoy the concert created exclusively for 「Ado’s TAKEOVER」 in Sol’s RNG\n🎵 Get five limited-edition Auras inspired by Ado’s music: Usseewa, Odo, Show, Monstruo, and Vivarium",
+      "description": "Upcoming Shows!\n🗓️ December 26, 2026 — 2:00 PM JST / 12:00 AM EST (Dec 26) / 9:00 PM PST (Dec 25)\n🗓️ January 9, 2027 — 2:00 PM JST / 12:00 AM EST (Jan 9) / 9:00 PM PST (Jan 8)\n\n🎙️ Discover Ado’s music in the world of Sol’s RNG\n🎸 Enjoy the concert created exclusively for 「Ado’s TAKEOVER」 in Sol’s RNG\n🎵 Get five limited-edition Auras inspired by Ado’s music: Usseewa, Odo, Show, Monstruo, and Vivarium",
       "startTime": "2026-11-28T08:00:10.358+00:00",
       "endTime": "2027-01-23T07:59:10.358+00:00",
       "eventStatus": "active",
@@ -418,19 +418,6 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/fish-it"
     },
     {
-      "eventId": "6005772570427785874",
-      "universeId": 98929893,
-      "slug": "dragon-ball-rage",
-      "gameName": "Dragon Ball Rage",
-      "title": "The Winter Solstice",
-      "description": "A primordial force has awoken from its slumber, sending an ominous chill throughout the islands of Dragon Ball Rage. Watch the skies, traveler.\n\n- Everwinter Island has surfaced once more, harboring an ancient secret 💫 \n- Event enemies appear for a limited time! Defeat them to earn seasonal rewards! 🐅 \n- Battle Garuri to acquire his skills; a new ability awaits those looking to push their limits... ❄️\n- Limited-time bundle \"Gift of Polaris\", featuring a remastered event form and Winter-themed cosmetics 🎁\n- More balance changes 📜",
-      "startTime": "2026-12-21T12:32:42.869+00:00",
-      "endTime": "2027-01-31T20:32:42.869+00:00",
-      "eventStatus": "upcoming",
-      "eventUrl": "https://www.roblox.com/events/6005772570427785874",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/dragon-ball-rage"
-    },
-    {
       "eventId": "7459789059337093754",
       "universeId": 88070565,
       "slug": "welcome-to-bloxburg",
@@ -507,6 +494,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/2841170468698980947",
       "rbxcodesUrl": "https://rbxcodes.online/codes/99-nights-in-the-forest"
+    },
+    {
+      "eventId": "6005772570427785874",
+      "universeId": 98929893,
+      "slug": "dragon-ball-rage",
+      "gameName": "Dragon Ball Rage",
+      "title": "The Winter Solstice",
+      "description": "A primordial force has awoken from its slumber, sending an ominous chill throughout the islands of Dragon Ball Rage. Watch the skies, traveler.\n\n- Everwinter Island has surfaced once more, harboring an ancient secret 💫 \n- Event enemies appear for a limited time! Defeat them to earn seasonal rewards! 🐅 \n- Battle Garuri to acquire his skills; a new ability awaits those looking to push their limits... ❄️\n- Limited-time bundle \"Gift of Polaris\", featuring a remastered event form and Winter-themed cosmetics 🎁\n- More balance changes 📜",
+      "startTime": "2026-12-22T23:32:42.869+00:00",
+      "endTime": "2027-01-31T20:32:42.869+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/6005772570427785874",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/dragon-ball-rage"
     },
     {
       "eventId": "3171044226056192561",
@@ -631,7 +631,7 @@
       "slug": "throw-an-egg-into-space",
       "gameName": "Throw An Egg Into Space",
       "title": "Christmas Admin Abuse #1",
-      "description": "🎄 CHRISTMAS ADMIN ABUSE: PART 1 🎄\n\n3 days of Christmas, 3 Admin Abuses!\n\n🎅 Part 1: December 24th\n🥚 Part 2: December 25th + a new LIVE EVENT\n⛄ Part 3: December 26th\n\nCrazy luck, Super Lucky Throws, Codes and more. Be in the game when it starts! 🎁",
+      "description": "🎄 CHRISTMAS ADMIN ABUSE: PART 1 🎄\n\n2 days of Christmas, 3 Admin Abuses!\n\n🎅 Part 1: December 24th\n🥚 Part 2: December 25th + a new LIVE EVENT (2 ADMIN ABUSES)\n\nCrazy luck, Super Lucky Throws, Codes and more. Be in the game when it starts! 🎁",
       "startTime": "2026-12-24T14:00:30.065+00:00",
       "endTime": "2026-12-24T15:15:30.065+00:00",
       "eventStatus": "upcoming",
@@ -735,7 +735,7 @@
       "slug": "throw-an-egg-into-space",
       "gameName": "Throw An Egg Into Space",
       "title": "❄️ CHRISTMAS DAY!",
-      "description": "Be there on December 25th to see what comes out, LIVE with everyone in your server!\n\n🎁 Christmas Admin Abuse #2 starts right after, with crazy luck and codes.",
+      "description": "Be there on December 25th to see what comes out, LIVE with everyone in your server!\n\n🎁 Christmas Admin Abuse #3 starts right after, with crazy luck and codes.\n\nThere will be 2 admin abuses, one before and one after!",
       "startTime": "2026-12-25T14:00:57.116+00:00",
       "endTime": "2027-01-01T10:00:57.116+00:00",
       "eventStatus": "upcoming",
