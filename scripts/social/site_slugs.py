@@ -74,8 +74,8 @@ def known_slugs() -> set[str]:
             else:
                 reg = json.loads(_fetch(REGISTRY_URL))
             for uid, sl in (reg.items() if isinstance(reg, dict) else []):
-                if isinstance(sl, str) and re.fullmatch(r"[a-z0-9-]+", sl):
-                    found.add(sl)
+                # only slugs the live sitemap serves (registry also has hidden games)
+                if isinstance(sl, str) and sl in found:
                     _by_uid[str(uid)] = sl
         except Exception:
             pass
