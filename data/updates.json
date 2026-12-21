@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-21T19:11:57Z",
+  "generatedAt": "2026-12-21T19:31:23Z",
   "updates": [
+    {
+      "universeId": 7436755782,
+      "placeId": 126884695634066,
+      "slug": "grow-a-garden",
+      "name": "Grow a Garden",
+      "updatedAt": "2026-12-21T19:24:58.627Z",
+      "previousUpdatedAt": "2026-12-21T01:38:38.853Z",
+      "summary": "🍅Welcome to Grow a Garden🍅\nAre you ready to grow your very own garden? Buy seeds from the shop when they restock, plant them, wait for them to grow, and collect the profits! Flex fruits and finds on friends, and have fun!\n[How To Plant]\n• Equip your seed you want to plant!\n• Click in your farm on the brown plots to plant!\n• Wait to see it start growing!\n• After its fully grown, it is time to harvest the goods!\nRemember, your garden literally grows while you are offline⭐",
+      "iconUrl": "https://tr.rbxcdn.com/180DAY-66d56c9c5e7dcd977e180fea3974781d/256/256/Image/Png/noFilter",
+      "robloxUrl": "https://www.roblox.com/games/126884695634066",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/grow-a-garden"
+    },
+    {
+      "universeId": 115797356,
+      "placeId": 301549746,
+      "slug": "upd-counter-blox",
+      "name": "[UPD!] Counter Blox",
+      "updatedAt": "2026-12-21T19:16:17.936Z",
+      "previousUpdatedAt": "2026-12-21T00:09:04.337Z",
+      "summary": "Take part in a 5v5 team based fire fight across a variety of maps spanning across the globe.\nEarn in-match money by eliminating enemies and playing objectives, which you can use to buy new weapons, gear and grenades at the start of each round.",
+      "iconUrl": "https://tr.rbxcdn.com/180DAY-a23294d0f439c6e97346435009449fe7/256/256/Image/Png/noFilter",
+      "robloxUrl": "https://www.roblox.com/games/301549746",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/upd-counter-blox"
+    },
     {
       "universeId": 83858907,
       "placeId": 183364845,
@@ -324,30 +348,6 @@
       "iconUrl": "https://tr.rbxcdn.com/180DAY-06fe5bdbfda700a28e5f9b00983b2249/256/256/Image/Png/noFilter",
       "robloxUrl": "https://www.roblox.com/games/109983668079237",
       "rbxcodesUrl": "https://rbxcodes.online/codes/steal-a-brainrot"
-    },
-    {
-      "universeId": 7436755782,
-      "placeId": 126884695634066,
-      "slug": "grow-a-garden",
-      "name": "Grow a Garden",
-      "updatedAt": "2026-12-21T01:38:38.853Z",
-      "previousUpdatedAt": "2026-12-20T02:37:19.612Z",
-      "summary": "🍅Welcome to Grow a Garden🍅\nAre you ready to grow your very own garden? Buy seeds from the shop when they restock, plant them, wait for them to grow, and collect the profits! Flex fruits and finds on friends, and have fun!\n[How To Plant]\n• Equip your seed you want to plant!\n• Click in your farm on the brown plots to plant!\n• Wait to see it start growing!\n• After its fully grown, it is time to harvest the goods!\nRemember, your garden literally grows while you are offline⭐",
-      "iconUrl": "https://tr.rbxcdn.com/180DAY-66d56c9c5e7dcd977e180fea3974781d/256/256/Image/Png/noFilter",
-      "robloxUrl": "https://www.roblox.com/games/126884695634066",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/grow-a-garden"
-    },
-    {
-      "universeId": 115797356,
-      "placeId": 301549746,
-      "slug": "upd-counter-blox",
-      "name": "[UPD!] Counter Blox",
-      "updatedAt": "2026-12-21T00:09:04.337Z",
-      "previousUpdatedAt": "2026-12-20T20:46:06.087Z",
-      "summary": "Take part in a 5v5 team based fire fight across a variety of maps spanning across the globe.\nEarn in-match money by eliminating enemies and playing objectives, which you can use to buy new weapons, gear and grenades at the start of each round.",
-      "iconUrl": "https://tr.rbxcdn.com/180DAY-a23294d0f439c6e97346435009449fe7/256/256/Image/Png/noFilter",
-      "robloxUrl": "https://www.roblox.com/games/301549746",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/upd-counter-blox"
     },
     {
       "universeId": 73754455,
