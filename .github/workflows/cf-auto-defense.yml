@@ -44,8 +44,11 @@ jobs:
             [ -f reports/cf-defense-log.md ] && git add reports/cf-defense-log.md
             [ -f reports/cf-defense-state.json ] && git add reports/cf-defense-state.json
             git commit -m "chore(defense): update Cloudflare auto-defense log"
-            git pull --rebase origin main || true
-            git push origin HEAD:main
+            for i in 1 2 3 4 5; do
+              git pull --rebase origin main && git push origin HEAD:main && exit 0
+              sleep $((i*3))
+            done
+            exit 1
           else
             echo "No defense state changes to commit."
           fi
