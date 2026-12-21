@@ -2,7 +2,7 @@ name: Scanner 6 - Auto Game Discovery (0-EUR)
 
 on:
   schedule:
-    - cron: "15 */3 * * *"
+    - cron: "0,15,30,45 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:

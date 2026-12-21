@@ -2,7 +2,7 @@ name: Trending Game Discovery
 
 on:
   schedule:
-    - cron: "15 */3 * * *"
+    - cron: "0,15,30,45 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -63,5 +63,9 @@ jobs:
             echo "No discovery changes to commit."
           else
             git commit -m "chore(data): discover trending Roblox games with active codes"
-            git push
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+              sleep $((attempt * 5))
+            done
+            exit 1
           fi
