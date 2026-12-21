@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:38:04Z",
+  "generatedAt": "2026-12-21T09:53:31Z",
   "count": 49,
   "autoPromotedCount": 0,
   "candidates": [
@@ -13,8 +13,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/131378148336503",
       "snippet": "...al world. You can drive, play, and roleplay with friends in a fun way !! 😄 ❤️ NEW CODE : DRAGDRIVESIMULATORV1.2.0 +4 MORE CODES Next Code releasing at 225000 Likes❓❓ ⭐️ BETA V1.2.0 [TOWING x LIMITED...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 7650,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 7429,
       "gameUpdated": "2026-12-20T16:52:07.19Z"
     },
     {
@@ -27,8 +27,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/79899177267858",
       "snippet": "...find everyone before time runs out? Good luck and thanks for playing [VR] SUPPORTED! 🎄 CHRISTMAS UPDATE P2! (13.12.26) - Added Christmas Event P2! - Added New Map! - Added New Pack! - Ad...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 3850,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 3968,
       "gameUpdated": "2026-12-15T10:09:01.661Z"
     },
     {
@@ -41,23 +41,9 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/11782774748",
       "snippet": "...👍 and ⭐Join the Group⭐ for a free skip and if you want to see more updates! [Floor Code: 5072]",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 2657,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 3069,
       "gameUpdated": "2026-12-03T23:03:53.484Z"
-    },
-    {
-      "game": "[❄️] Dragon Arena",
-      "slug": "dragon-arena",
-      "universeId": 10771238997,
-      "code": "Christmas",
-      "status": "active",
-      "reward": "",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/83694443310872",
-      "snippet": "Use code \"Christmas\" for FREE CANES! 🎁 Join the Group for FREE DRAGON! 🥚 Hatch eggs to discover ELEMENTALS...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 2410,
-      "gameUpdated": "2026-12-18T17:13:16.499Z"
     },
     {
       "game": "[REWORK] COUNTER YOUR FRIENDS",
@@ -69,8 +55,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/128662368175518",
       "snippet": "...fighting animations on Roblox. CODES: NOBLOOD, BESTDEV, HATCH, MELON, FRAMES, MEH, GOAT, DEATH, KAGE COUNTER ANYONE UPDATES EVERY OTHER SUNDAY AT 3:30 CST! Swing: PC - Click Mobile...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 2351,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 2629,
       "gameUpdated": "2026-12-21T04:23:00.397Z"
     },
     {
@@ -83,23 +69,23 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/128662368175518",
       "snippet": "...g animations on Roblox. CODES: NOBLOOD, BESTDEV, HATCH, MELON, FRAMES, MEH, GOAT, DEATH, KAGE COUNTER ANYONE UPDATES EVERY OTHER SUNDAY AT 3:30 CST! Swing: PC - Click Mobile - Tap...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 2351,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 2629,
       "gameUpdated": "2026-12-21T04:23:00.397Z"
     },
     {
-      "game": "[❄️] Survive Dr Doom",
-      "slug": "survive-dr-doom",
-      "universeId": 10774961084,
-      "code": "UPDATE5",
+      "game": "[❄️] Dragon Arena",
+      "slug": "dragon-arena",
+      "universeId": 10771238997,
+      "code": "Christmas",
       "status": "active",
-      "reward": "15MIN, 2.5KLIKES",
+      "reward": "",
       "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/96834120797459",
-      "snippet": "...W MAP, EXCLUSIVE SKINS, and Fixed Bugs CODES: DOOMSMAS, HAPPYHOLIDAYS, KRAMPUS, LATVERIA, UPDATE5!, UPDATE5-15MIN, 2.5KLIKES ❗ NEW HEROES, SKINS & SCENARIOS COMING SOON ❗ 🎭 Become Dr. D...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 2138,
-      "gameUpdated": "2026-12-21T05:53:01.937Z"
+      "sourceUrl": "https://www.roblox.com/games/83694443310872",
+      "snippet": "Use code \"Christmas\" for FREE CANES! 🎁 Join the Group for FREE DRAGON! 🥚 Hatch eggs to discover ELEMENTALS...",
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 2468,
+      "gameUpdated": "2026-12-18T17:13:16.499Z"
     },
     {
       "game": "[🎅UPD] Roll A Stickman!",
@@ -111,9 +97,23 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/115068315659966",
       "snippet": "...RELEASE: 300 rolls, 2 luck potions, 1 haste potion, 1 crate, 5 tomes and 2 trait rerolls. BREW: 3 luck potions, 2 haste potions, 1 gilded potion and 50 rolls. RANKED: 400 rolls, 2 Crat...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 2023,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 2073,
       "gameUpdated": "2026-12-19T21:19:37.38Z"
+    },
+    {
+      "game": "[❄️] Survive Dr Doom",
+      "slug": "survive-dr-doom",
+      "universeId": 10774961084,
+      "code": "UPDATE5",
+      "status": "active",
+      "reward": "15MIN, 2.5KLIKES",
+      "sourceType": "roblox_description",
+      "sourceUrl": "https://www.roblox.com/games/96834120797459",
+      "snippet": "...W MAP, EXCLUSIVE SKINS, and Fixed Bugs CODES: DOOMSMAS, HAPPYHOLIDAYS, KRAMPUS, LATVERIA, UPDATE5!, UPDATE5-15MIN, 2.5KLIKES ❗ NEW HEROES, SKINS & SCENARIOS COMING SOON ❗ 🎭 Become Dr. D...",
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 2014,
+      "gameUpdated": "2026-12-21T05:53:01.937Z"
     },
     {
       "game": "[🎄] Steal A Sanrio Egg",
@@ -125,8 +125,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/104345297504500",
       "snippet": "...away with 🏏 Hit other players with your bat to steal their egg -CODES- SANRIO CHRISTMAS 6MILVISITS 👍 Like the game for more updates! Fan made game. All characters belong to their respect...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 1838,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 1870,
       "gameUpdated": "2026-12-20T15:33:59.289Z"
     },
     {
@@ -139,23 +139,9 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/104345297504500",
       "snippet": "...der to get away with 🏏 Hit other players with your bat to steal their egg -CODES- SANRIO CHRISTMAS 6MILVISITS 👍 Like the game for more updates! Fan made game. All characters belong to th...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 1838,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 1870,
       "gameUpdated": "2026-12-20T15:33:59.289Z"
-    },
-    {
-      "game": "Evomon[🎄S5 MerryMon]",
-      "slug": "evomon-s5-merrymon",
-      "universeId": 9826885587,
-      "code": "2K-LIKES",
-      "status": "active",
-      "reward": "",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/134381727982611",
-      "snippet": "...conquer dungeons 📢 Join our community for updates and exclusive codes! 🎁Previous Codes: 2K-LIKES, THXFOR5K, 12klikes, 20000LIKES, 30K-LIKES, EVO60SPARK, EVO120HYPE, 240evoRISE 👍Next code...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 1622,
-      "gameUpdated": "2026-12-21T03:25:09.119Z"
     },
     {
       "game": "[2X XMAS🎄] Kick for Footballers",
@@ -167,9 +153,23 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/79072968750870",
       "snippet": "⚽ Welcome to Kick for Footballers! How to Play: ⚽ Kick the ball as far as you can 🌟 Catch Footballers from different st...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 1580,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 1833,
       "gameUpdated": "2026-12-19T19:10:52.06Z"
+    },
+    {
+      "game": "Evomon[🎄S5 MerryMon]",
+      "slug": "evomon-s5-merrymon",
+      "universeId": 9826885587,
+      "code": "2K-LIKES",
+      "status": "active",
+      "reward": "",
+      "sourceType": "roblox_description",
+      "sourceUrl": "https://www.roblox.com/games/134381727982611",
+      "snippet": "...conquer dungeons 📢 Join our community for updates and exclusive codes! 🎁Previous Codes: 2K-LIKES, THXFOR5K, 12klikes, 20000LIKES, 30K-LIKES, EVO60SPARK, EVO120HYPE, 240evoRISE 👍Next code...",
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 1776,
+      "gameUpdated": "2026-12-21T03:25:09.119Z"
     },
     {
       "game": "SQUARE UP ",
@@ -181,8 +181,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/131553473495083",
       "snippet": "...from your HUD. ADVENT CALENDAR - a present under the tree every day until Dec 31. CODES SQUAREUP THEPIT STREETTEAM (group members) Like and favorite the game for more in game content!...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 1547,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 1248,
       "gameUpdated": "2026-12-21T05:55:30.912Z"
     },
     {
@@ -195,8 +195,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/131553473495083",
       "snippet": "...ADVENT CALENDAR - a present under the tree every day until Dec 31. CODES SQUAREUP THEPIT STREETTEAM (group members) Like and favorite the game for more in game content! Game supports: PC,...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 1547,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 1248,
       "gameUpdated": "2026-12-21T05:55:30.912Z"
     },
     {
@@ -209,9 +209,23 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/131553473495083",
       "snippet": "...r HUD. ADVENT CALENDAR - a present under the tree every day until Dec 31. CODES SQUAREUP THEPIT STREETTEAM (group members) Like and favorite the game for more in game content! Game su...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 1547,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 1248,
       "gameUpdated": "2026-12-21T05:55:30.912Z"
+    },
+    {
+      "game": "[🎅] SCASE - Case Opening & Battles",
+      "slug": "scase-case-opening-battles",
+      "universeId": 10775123174,
+      "code": "CHRISTMAS",
+      "status": "active",
+      "reward": "",
+      "sourceType": "roblox_description",
+      "sourceUrl": "https://www.roblox.com/games/88561772838655",
+      "snippet": "🎄 CHRISTMAS EVENT IS LIVE! 🎄 🎁 Code CHRISTMAS: 100K coins, 2 Christmas keys + 2 free cases (limited time)! 🎅 New Christmas Case full of...",
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 1063,
+      "gameUpdated": "2026-12-21T08:36:11.545Z"
     },
     {
       "game": "✨Dead Spells✨ [🎄 CHRISTMAS PART 4 🎄]",
@@ -223,8 +237,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/104770044244450",
       "snippet": "...beast (Random Encounter) ***Active Codes*** 34MVISITS | 75 Burgers 72KLIKES | 75 Burgers 118KFAVORITES | 100 Burgers 131KMEMBERS | 200 Burgers CHRISTMAS PART 4 | 250 Burgers and Gingies This...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 914,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 929,
       "gameUpdated": "2026-12-20T23:59:25.124Z"
     },
     {
@@ -237,8 +251,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/104770044244450",
       "snippet": "...*Active Codes*** 34MVISITS | 75 Burgers 72KLIKES | 75 Burgers 118KFAVORITES | 100 Burgers 131KMEMBERS | 200 Burgers CHRISTMAS PART 4 | 250 Burgers and Gingies This is Dead Rails inspired gam...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 914,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 929,
       "gameUpdated": "2026-12-20T23:59:25.124Z"
     },
     {
@@ -251,8 +265,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/104770044244450",
       "snippet": "...t: Touch of Midas - New Boss: Abominable Snowbeast (Random Encounter) ***Active Codes*** 34MVISITS | 75 Burgers 72KLIKES | 75 Burgers 118KFAVORITES | 100 Burgers 131KMEMBERS | 200 Burgers...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 914,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 929,
       "gameUpdated": "2026-12-20T23:59:25.124Z"
     },
     {
@@ -265,37 +279,9 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/104770044244450",
       "snippet": "...Boss: Abominable Snowbeast (Random Encounter) ***Active Codes*** 34MVISITS | 75 Burgers 72KLIKES | 75 Burgers 118KFAVORITES | 100 Burgers 131KMEMBERS | 200 Burgers CHRISTMAS PART 4 | 250...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 914,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 929,
       "gameUpdated": "2026-12-20T23:59:25.124Z"
-    },
-    {
-      "game": "[🎅] SCASE - Case Opening & Battles",
-      "slug": "scase-case-opening-battles",
-      "universeId": 10775123174,
-      "code": "CHRISTMAS",
-      "status": "active",
-      "reward": "",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/88561772838655",
-      "snippet": "🎄 CHRISTMAS EVENT IS LIVE! 🎄 🎁 Code CHRISTMAS: 100K coins, 2 Christmas keys + 2 free cases (limited time)! 🎅 New Christmas Case full of...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 898,
-      "gameUpdated": "2026-12-21T08:36:11.545Z"
-    },
-    {
-      "game": "Supermarket Together",
-      "slug": "supermarket-together",
-      "universeId": 7843413523,
-      "code": "Thanksgiving2026",
-      "status": "active",
-      "reward": "",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/117868278782684",
-      "snippet": "...! 👍 NEW CODE releases once the game gets 200K LIKES!!! 🧺 TThanksgiving Limited-Time Code \"Thanksgiving2026\" – Valid until December 2. [2026.11.24] 1.、Added Limited-Time Thanksgiving Items. 2、L...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 871,
-      "gameUpdated": "2026-11-24T09:41:49.843Z"
     },
     {
       "game": "Steal A Balut",
@@ -307,9 +293,107 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/90773083590844",
       "snippet": "Steal, hatch and collect in a game inspired by the Philippines! 🇵🇭 Welcome to Steal A Balut 🥚 Balut is a famous Filipino egg, and here every one hides a rare duck! 🎮 How to Play: ⛏...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 774,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 760,
       "gameUpdated": "2026-12-21T06:18:29.838Z"
+    },
+    {
+      "game": "Supermarket Together",
+      "slug": "supermarket-together",
+      "universeId": 7843413523,
+      "code": "Thanksgiving2026",
+      "status": "active",
+      "reward": "",
+      "sourceType": "roblox_description",
+      "sourceUrl": "https://www.roblox.com/games/117868278782684",
+      "snippet": "...! 👍 NEW CODE releases once the game gets 200K LIKES!!! 🧺 TThanksgiving Limited-Time Code \"Thanksgiving2026\" – Valid until December 2. [2026.11.24] 1.、Added Limited-Time Thanksgiving Items. 2、L...",
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 760,
+      "gameUpdated": "2026-11-24T09:41:49.843Z"
+    },
+    {
+      "game": "[❄️] Highway Rush 🏎️ [TESTING]",
+      "slug": "highway-rush-testing",
+      "universeId": 10774784846,
+      "code": "CHRISTMAS",
+      "status": "active",
+      "reward": "",
+      "sourceType": "roblox_description",
+      "sourceUrl": "https://www.roblox.com/games/125136093032515",
+      "snippet": "...ly rewards with a FREE secret car on day 2 📱 Made for phone, PC and controller 🎟️ CODES: CHRISTMAS = $15,000 + 1 FREE Lucky Spin SNOWDAY = $7,500 🎮 CONTROLS: W, A, S, D or Arrow Keys to D...",
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 720,
+      "gameUpdated": "2026-12-21T05:40:11.576Z"
+    },
+    {
+      "game": "[UPD] Valet Tycoon 🚗[WINTER❄️]",
+      "slug": "upd-valet-tycoon-winter",
+      "universeId": 10778001259,
+      "code": "WINTERUPDATE",
+      "status": "active",
+      "reward": "",
+      "sourceType": "roblox_description",
+      "sourceUrl": "https://www.roblox.com/games/73620056371740",
+      "snippet": "...for updates! Codes: VALET, GRANDOPENING, KEYS, HOTEL, THANKYOU, VALETBOSS, PARKITRIGHT, WINTERUPDATE",
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 695,
+      "gameUpdated": "2026-12-16T05:26:04.849Z"
+    },
+    {
+      "game": "Climb Keyboard Gummy Bear ASMR Tower",
+      "slug": "climb-keyboard-gummy-bear-asmr-tower",
+      "universeId": 10780657985,
+      "code": "GUMMY",
+      "status": "active",
+      "reward": "1 Skip",
+      "sourceType": "roblox_description",
+      "sourceUrl": "https://www.roblox.com/games/102499450073191",
+      "snippet": "...mended for the best ASMR experience! ❤️ Like and favorite the game for more updates, new Gummy Bears and exclusive codes!",
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 693,
+      "gameUpdated": "2026-12-21T09:52:56.067Z"
+    },
+    {
+      "game": "Climb Keyboard Gummy Bear ASMR Tower",
+      "slug": "climb-keyboard-gummy-bear-asmr-tower",
+      "universeId": 10780657985,
+      "code": "GUMMYBEAR",
+      "status": "active",
+      "reward": "750 Stars",
+      "sourceType": "roblox_description",
+      "sourceUrl": "https://www.roblox.com/games/102499450073191",
+      "snippet": "...ourney 🏆 Reach the top of the tower and win! 🎁 WORKING CODES • SUPERSTAR - 1,500 Stars • GUMMYBEAR - 750 Stars • RELEASE - 500 Stars • KEYBOARD - 300 Stars + 1 Skip • GUMMY - 1 Skip 🍬 A s...",
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 693,
+      "gameUpdated": "2026-12-21T09:52:56.067Z"
+    },
+    {
+      "game": "Climb Keyboard Gummy Bear ASMR Tower",
+      "slug": "climb-keyboard-gummy-bear-asmr-tower",
+      "universeId": 10780657985,
+      "code": "KEYBOARD",
+      "status": "active",
+      "reward": "300 Stars + 1 Skip",
+      "sourceType": "roblox_description",
+      "sourceUrl": "https://www.roblox.com/games/102499450073191",
+      "snippet": "🧸 Welcome to Climb Keyboard Gummy Bear ASMR Tower! Can you reach the top without getting caught? Climb through a col...",
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 693,
+      "gameUpdated": "2026-12-21T09:52:56.067Z"
+    },
+    {
+      "game": "Climb Keyboard Gummy Bear ASMR Tower",
+      "slug": "climb-keyboard-gummy-bear-asmr-tower",
+      "universeId": 10780657985,
+      "code": "SUPERSTAR",
+      "status": "active",
+      "reward": "1,500 Stars",
+      "sourceType": "roblox_description",
+      "sourceUrl": "https://www.roblox.com/games/102499450073191",
+      "snippet": "...Collect stars along your journey 🏆 Reach the top of the tower and win! 🎁 WORKING CODES • SUPERSTAR - 1,500 Stars • GUMMYBEAR - 750 Stars • RELEASE - 500 Stars • KEYBOARD - 300 Stars + 1 Sk...",
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 693,
+      "gameUpdated": "2026-12-21T09:52:56.067Z"
     },
     {
       "game": "(UPDATE!) West Malaysia Driving",
@@ -321,8 +405,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/80345480120619",
       "snippet": "...won't move? Release your handbrake No cheating or exploiting CODES: F1SH1NG DA1LYR3WARD 7000LIKES New milestone code at 8,000 likes! Server shut down? It's probably an update or a bug fi...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 723,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 654,
       "gameUpdated": "2026-12-16T07:18:52.897Z"
     },
     {
@@ -335,65 +419,9 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/80345480120619",
       "snippet": "...ome bugs Car won't move? Release your handbrake No cheating or exploiting CODES: F1SH1NG DA1LYR3WARD 7000LIKES New milestone code at 8,000 likes! Server shut down? It's probably an update o...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 723,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 654,
       "gameUpdated": "2026-12-16T07:18:52.897Z"
-    },
-    {
-      "game": "Climb Keyboard Gummy Bear ASMR Tower",
-      "slug": "climb-keyboard-gummy-bear-asmr-tower",
-      "universeId": 10780657985,
-      "code": "GUMMY",
-      "status": "active",
-      "reward": "1 Skip",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/102499450073191",
-      "snippet": "...mended for the best ASMR experience! ❤️ Like and favorite the game for more updates, new Gummy Bears and exclusive codes!",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 624,
-      "gameUpdated": "2026-12-20T10:30:37.036Z"
-    },
-    {
-      "game": "Climb Keyboard Gummy Bear ASMR Tower",
-      "slug": "climb-keyboard-gummy-bear-asmr-tower",
-      "universeId": 10780657985,
-      "code": "GUMMYBEAR",
-      "status": "active",
-      "reward": "750 Stars",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/102499450073191",
-      "snippet": "...ourney 🏆 Reach the top of the tower and win! 🎁 WORKING CODES • SUPERSTAR - 1,500 Stars • GUMMYBEAR - 750 Stars • RELEASE - 500 Stars • KEYBOARD - 300 Stars + 1 Skip • GUMMY - 1 Skip 🍬 A s...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 624,
-      "gameUpdated": "2026-12-20T10:30:37.036Z"
-    },
-    {
-      "game": "Climb Keyboard Gummy Bear ASMR Tower",
-      "slug": "climb-keyboard-gummy-bear-asmr-tower",
-      "universeId": 10780657985,
-      "code": "KEYBOARD",
-      "status": "active",
-      "reward": "300 Stars + 1 Skip",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/102499450073191",
-      "snippet": "🧸 Welcome to Climb Keyboard Gummy Bear ASMR Tower! Can you reach the top without getting caught? Climb through a col...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 624,
-      "gameUpdated": "2026-12-20T10:30:37.036Z"
-    },
-    {
-      "game": "Climb Keyboard Gummy Bear ASMR Tower",
-      "slug": "climb-keyboard-gummy-bear-asmr-tower",
-      "universeId": 10780657985,
-      "code": "SUPERSTAR",
-      "status": "active",
-      "reward": "1,500 Stars",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/102499450073191",
-      "snippet": "...Collect stars along your journey 🏆 Reach the top of the tower and win! 🎁 WORKING CODES • SUPERSTAR - 1,500 Stars • GUMMYBEAR - 750 Stars • RELEASE - 500 Stars • KEYBOARD - 300 Stars + 1 Sk...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 624,
-      "gameUpdated": "2026-12-20T10:30:37.036Z"
     },
     {
       "game": "Train to Fight",
@@ -405,8 +433,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/129163919591388",
       "snippet": "...! 🎁 Code: NEW, 100likes, 1KLIKES, 5KLiKEs, 12kliKES, 25KLIkES, 50Klikes Next Code: 120K likes 🤩Join Our Group for Extra code! ❤️ Your support fuels our updates! Like, f...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 588,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 651,
       "gameUpdated": "2026-02-26T06:12:27.548Z"
     },
     {
@@ -419,37 +447,9 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/129163919591388",
       "snippet": "...our own! 🔥 Master Unique Fighting Styles – Unlock them with hard-earned Respect! 🎁 Code: NEW, 100likes, 1KLIKES, 5KLiKEs, 12kliKES, 25KLIkES, 50Klikes Next Code: 120K likes 🤩J...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 588,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 651,
       "gameUpdated": "2026-02-26T06:12:27.548Z"
-    },
-    {
-      "game": "[UPD] Valet Tycoon 🚗[WINTER❄️]",
-      "slug": "upd-valet-tycoon-winter",
-      "universeId": 10778001259,
-      "code": "WINTERUPDATE",
-      "status": "active",
-      "reward": "",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/73620056371740",
-      "snippet": "...for updates! Codes: VALET, GRANDOPENING, KEYS, HOTEL, THANKYOU, VALETBOSS, PARKITRIGHT, WINTERUPDATE",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 554,
-      "gameUpdated": "2026-12-16T05:26:04.849Z"
-    },
-    {
-      "game": "[❄️] Highway Rush 🏎️ [TESTING]",
-      "slug": "highway-rush-testing",
-      "universeId": 10774784846,
-      "code": "CHRISTMAS",
-      "status": "active",
-      "reward": "",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/125136093032515",
-      "snippet": "...ly rewards with a FREE secret car on day 2 📱 Made for phone, PC and controller 🎟️ CODES: CHRISTMAS = $15,000 + 1 FREE Lucky Spin SNOWDAY = $7,500 🎮 CONTROLS: W, A, S, D or Arrow Keys to D...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 535,
-      "gameUpdated": "2026-12-21T05:40:11.576Z"
     },
     {
       "game": "🌳 Tree Mansion Tycoon",
@@ -461,37 +461,9 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/85872530241262",
       "snippet": "...ion Tycoon! 🌴 Earn cash, unlock upgrades, and turn a tiny wooden deck high in the jungle canopy into a giant treetop mansion! Build your income, expand across the trees, and unlock heli...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 519,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 557,
       "gameUpdated": "2026-12-12T08:12:04.502Z"
-    },
-    {
-      "game": "[🎄] Kaiju Battles",
-      "slug": "kaiju-battles",
-      "universeId": 10777938139,
-      "code": "KAIJU",
-      "status": "active",
-      "reward": "",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/80344930760662",
-      "snippet": "🤖 Kaiju Battles 🦖 Giant monsters are tearing the city apart, and you’re the only one with a 50-f...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 405,
-      "gameUpdated": "2026-12-18T00:41:54.319Z"
-    },
-    {
-      "game": "+1 Leviathan Evolution",
-      "slug": "monarch-1-leviathan-evolution",
-      "universeId": 10774223573,
-      "code": "LEVIATHAN",
-      "status": "active",
-      "reward": "",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/73435402573922",
-      "snippet": "...as a tiny fish and evolve into 20+ creatures! There are fish, sharks, squids, and giant leviathans! 🐟 Hatch as a fish 🍖 Eat food to grow bigger and stronger 🧬 Evolve into new creatures on...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 401,
-      "gameUpdated": "2026-12-18T02:32:48.6Z"
     },
     {
       "game": "Heist",
@@ -503,9 +475,23 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/18758287008",
       "snippet": "...ts, daily Exotic Export car jobs, heist matchmaking & new map icons! 🚗 🎁 1.6K LIKES CODE \"THX1600\": $20K CASH & 50% CARGO PLANE BOOST (2h)! 👍 NEXT AT 1,700 LIKES! 🏦 Rob ATMs, the Jewelry...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 391,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 521,
       "gameUpdated": "2026-12-21T03:27:54.889Z"
+    },
+    {
+      "game": "[🎄] Kaiju Battles",
+      "slug": "kaiju-battles",
+      "universeId": 10777938139,
+      "code": "KAIJU",
+      "status": "active",
+      "reward": "",
+      "sourceType": "roblox_description",
+      "sourceUrl": "https://www.roblox.com/games/80344930760662",
+      "snippet": "🤖 Kaiju Battles 🦖 Giant monsters are tearing the city apart, and you’re the only one with a 50-f...",
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 483,
+      "gameUpdated": "2026-12-18T00:41:54.319Z"
     },
     {
       "game": "[🎄] HOOP JAM! 🏀",
@@ -517,8 +503,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/79970262052360",
       "snippet": "..., light the hall's tree with every server for GIFTS, and the new ICE ARENA! 🎁 FREE CODES: CHRISTMAS for a premium card pack, SNOWFLAKE for an All-Star ticket! 💥 Pull off insane dunks & VFX...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 388,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 447,
       "gameUpdated": "2026-12-15T09:11:21.833Z"
     },
     {
@@ -531,8 +517,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/135977475520194",
       "snippet": "...ck to life. 💧 The next boat is coming. Do you have enough clean water? Codes: WELCOME LIKES100 LIKES500 LIKES1000",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 388,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 410,
       "gameUpdated": "2026-12-15T08:53:58.21Z"
     },
     {
@@ -545,8 +531,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/135977475520194",
       "snippet": "...next boat is coming. Do you have enough clean water? Codes: WELCOME LIKES100 LIKES500 LIKES1000",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 388,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 410,
       "gameUpdated": "2026-12-15T08:53:58.21Z"
     },
     {
@@ -559,8 +545,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/135977475520194",
       "snippet": "...e. 💧 The next boat is coming. Do you have enough clean water? Codes: WELCOME LIKES100 LIKES500 LIKES1000",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 388,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 410,
       "gameUpdated": "2026-12-15T08:53:58.21Z"
     },
     {
@@ -573,9 +559,23 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/5116869569",
       "snippet": "...t Joyful & Frigid have been readded! 🌋 AMBASA PART 1 HAS BEEN ADDED... 🎁 Previous Codes: BungoPizza, 225KLikes, 225KLikes1, YippeeGems 👍 New code at 250K Likes! 💎 Roblox Plus users get ext...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 385,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 397,
       "gameUpdated": "2026-12-21T04:22:11.048Z"
+    },
+    {
+      "game": "+1 Leviathan Evolution",
+      "slug": "monarch-1-leviathan-evolution",
+      "universeId": 10774223573,
+      "code": "LEVIATHAN",
+      "status": "active",
+      "reward": "",
+      "sourceType": "roblox_description",
+      "sourceUrl": "https://www.roblox.com/games/73435402573922",
+      "snippet": "...as a tiny fish and evolve into 20+ creatures! There are fish, sharks, squids, and giant leviathans! 🐟 Hatch as a fish 🍖 Eat food to grow bigger and stronger 🧬 Evolve into new creatures on...",
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 359,
+      "gameUpdated": "2026-12-18T02:32:48.6Z"
     },
     {
       "game": "[📖COPY] Clover Adventure",
@@ -587,8 +587,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/92745266343715",
       "snippet": "...h other players 👥 Join a Magic Squad and follow the story 🎁 CODES: GRIMOIRE1 SPINS1 COPY FAMILIAR 👍 Like & Favorite to support the game!",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 312,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 346,
       "gameUpdated": "2026-12-20T15:04:38.027Z"
     },
     {
@@ -601,8 +601,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/92745266343715",
       "snippet": "...b: trade with other players 👥 Join a Magic Squad and follow the story 🎁 CODES: GRIMOIRE1 SPINS1 COPY FAMILIAR 👍 Like & Favorite to support the game!",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 312,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 346,
       "gameUpdated": "2026-12-20T15:04:38.027Z"
     },
     {
@@ -615,8 +615,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/89737440577335",
       "snippet": "...heir own [🏆] Daily rewards, missions, streaks and seasons Codes: NATIONS (free tokens) COUNTRYBALLS (free capsule) 👍 Like and ⭐ favorite and 💌 join group for a free reward! Warning: This...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 248,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 312,
       "gameUpdated": "2026-12-19T18:52:09.215Z"
     },
     {
@@ -629,9 +629,23 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/89737440577335",
       "snippet": "...War [📜] Historical mode: real wars and puppet states on their real dates [🤖] Living AI nations that fight, ally, bomb and break apart on their own [🏆] Daily rewards, missions, streaks...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 248,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 312,
       "gameUpdated": "2026-12-19T18:52:09.215Z"
+    },
+    {
+      "game": "[🦖DINO] Reptile Evolution!",
+      "slug": "dino-reptile-evolution",
+      "universeId": 10778106109,
+      "code": "CHRISTMAS",
+      "status": "active",
+      "reward": "",
+      "sourceType": "roblox_description",
+      "sourceUrl": "https://www.roblox.com/games/80037559264935",
+      "snippet": "CHRISTMAS EVENT! Use code CHRISTMAS! Start as a tiny gecko and evolve into 50+ reptiles! There are lizards, crocodiles, t...",
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 224,
+      "gameUpdated": "2026-12-18T19:04:36.862Z"
     },
     {
       "game": "⛳Golf Frenzy! ",
@@ -643,8 +657,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/8755324823",
       "snippet": "..., climb the leaderboard, and have fun with friends! 🎟️ NEW CODE AT 35K Likes! 🚀 💰 Code \"30KLIKES\" for 5,000 Coins! 🎁 Code \"CHRISTMAS26\" for a FREE Limited Christmas Pack 🎄 Code \"MERRYGOL...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 208,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 189,
       "gameUpdated": "2026-12-05T12:39:47.262Z"
     },
     {
@@ -657,8 +671,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/8755324823",
       "snippet": "...un with friends! 🎟️ NEW CODE AT 35K Likes! 🚀 💰 Code \"30KLIKES\" for 5,000 Coins! 🎁 Code \"CHRISTMAS26\" for a FREE Limited Christmas Pack 🎄 Code \"MERRYGOLF\" for a FREE Christmas Gift! 🗺️ Play...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 208,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 189,
       "gameUpdated": "2026-12-05T12:39:47.262Z"
     },
     {
@@ -671,23 +685,9 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/8755324823",
       "snippet": "...30KLIKES\" for 5,000 Coins! 🎁 Code \"CHRISTMAS26\" for a FREE Limited Christmas Pack 🎄 Code \"MERRYGOLF\" for a FREE Christmas Gift! 🗺️ Play tons of courses 💰 Earn coins & open chests 🎨 Collect...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 208,
+      "detectedAt": "2026-12-21T09:53:31Z",
+      "playing": 189,
       "gameUpdated": "2026-12-05T12:39:47.262Z"
-    },
-    {
-      "game": "[🦖DINO] Reptile Evolution!",
-      "slug": "dino-reptile-evolution",
-      "universeId": 10778106109,
-      "code": "CHRISTMAS",
-      "status": "active",
-      "reward": "",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/80037559264935",
-      "snippet": "CHRISTMAS EVENT! Use code CHRISTMAS! Start as a tiny gecko and evolve into 50+ reptiles! There are lizards, crocodiles, t...",
-      "detectedAt": "2026-12-21T08:38:04Z",
-      "playing": 186,
-      "gameUpdated": "2026-12-18T19:04:36.862Z"
     }
   ]
 }
