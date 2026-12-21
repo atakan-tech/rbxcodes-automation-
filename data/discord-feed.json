@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T00:33:14Z",
+  "updatedAt": "2026-12-21T07:04:55Z",
   "channelId": "1583222903275659356",
-  "lastMessageId": "1583976936479400019",
+  "lastMessageId": "1584448226516275305",
   "followedChannels": [
     {
       "messageId": "1583225988115075165",
@@ -209,6 +209,26 @@
           "title": "Dandy's World Yule Log 🪵🔥🎄 2026 | It's Christmas LoFi",
           "description": "Curl up with Coal this holiday season with an hour of It's Christmas, LoFi edition. Also coming to your favorite music streaming service soon.\n\nGet Official Dandy's World merch at: https://dandysworld.gg/\n\nMusic by Tin Man Music\nRemixed by Nicolas Sadzot @nicolassadzot4415 \nAnimation by Dylan P.\n\n💗 Follow for more Official Dandy's World:\nTikT...",
           "url": "https://www.youtube.com/watch?v=fgCbeWuHcqQ",
+          "author": "BlushCrunch Studio",
+          "fields": []
+        }
+      ],
+      "attachments": [],
+      "candidateCodes": [],
+      "sourceGuildId": "969934252844138496"
+    },
+    {
+      "id": "1584448226516275305",
+      "timestamp": "2026-12-21T05:51:34Z",
+      "editedAt": null,
+      "source": "BlushCrunch Studio #📢-announcement",
+      "webhookId": "1583225986437091488",
+      "content": "# 20 minutes until the *It’s Christmas* music video!\n\nCome join us to spread some holiday cheer in the chat and watch it live [here](https://youtu.be/wLyean20ZFg)! <:DWRudie:1573043731127607468>",
+      "embeds": [
+        {
+          "title": "It's Christmas! 🎄 | Official Dandy's World Music Video",
+          "description": "Pre-Save the Official Dandy's World song \"It's Christmas (Video Version)\" on Spotify: \nhttps://distrokid.com/hyperfollow/blushcrunchstudio/its-christmas-feat-tin-man-music-video-version\n\nStream the Official Dandy's World song \"It's Christmas\" on Spotify now: https://open.spotify.com/track/23qVkx6jK4B0r9n3bF1w3s\n\nOfficial Dandy's World Merch at h...",
+          "url": "https://www.youtube.com/watch?v=wLyean20ZFg",
           "author": "BlushCrunch Studio",
           "fields": []
         }
