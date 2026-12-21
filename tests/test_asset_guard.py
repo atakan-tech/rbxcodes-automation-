@@ -7,7 +7,10 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts" / "social"))
 
 import asset_guard  # noqa: E402
-import render_tiktok  # noqa: E402
+try:
+    import render_tiktok  # noqa: E402
+except ModuleNotFoundError as exc:  # Pillow missing in lightweight CI jobs
+    raise unittest.SkipTest(f"render_tiktok unavailable: {exc}")
 
 
 class AssetGuardTests(unittest.TestCase):
