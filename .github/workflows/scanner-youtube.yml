@@ -2,7 +2,7 @@ name: Scanner 3 - YouTube RSS & Transcripts
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch: {}
 
 permissions:

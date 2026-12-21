@@ -2,7 +2,7 @@ name: Weekly SEO Audit
 
 on:
   schedule:
-    - cron: "30 5 * * 1"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
 
 permissions:

@@ -66,7 +66,7 @@ class PipelineTests(unittest.TestCase):
             state_path = state_dir / "x_posted_codes.json"
             state_path.write_text("{}\n", encoding="utf-8")
             result = run_x_pinterest.run(self._args(root, dry_run=True), games=games)
-            self.assertEqual(result["selected"], ["fisch", "rivals"])
+            self.assertEqual(result["selected"], ["fisch"])
             self.assertTrue(result["dryRun"])
             self.assertEqual(json.loads(state_path.read_text()), {})
 

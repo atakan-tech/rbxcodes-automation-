@@ -233,12 +233,13 @@ class BufferClient:
         text: str,
         assets: list[dict] | None = None,
         metadata: dict | None = None,
+        mode: str = "addToQueue",
     ) -> dict:
         payload = {
             "channelId": channel_id,
             "text": text,
             "schedulingType": "automatic",
-            "mode": "addToQueue",
+            "mode": mode,
             "assets": assets or [],
         }
         if metadata:

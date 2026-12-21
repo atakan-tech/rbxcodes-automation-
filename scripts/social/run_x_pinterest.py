@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Queue X and Pinterest posts for games with fresh Roblox codes."""
+"""Publish X and Pinterest posts for games with fresh Roblox codes (10 runs/day, 1 game/run)."""
 
 from __future__ import annotations
 
 import argparse
+import hashlib
 import sys
 from pathlib import Path
 
@@ -36,17 +37,24 @@ from runtime import (  # noqa: E402
     save_state,
 )
 
-MAX_POSTS = 5
+MAX_POSTS = 1
+MAX_TEXT_HASHES = 500
+
+
+def _text_hash(text: str) -> str:
+    return hashlib.sha256(text.strip().encode("utf-8")).hexdigest()[:16]
 
 
 def render_thumbnail(game: dict, out_jpg: Path) -> Path:
     import thumbnail as thumb_mod
 
+    if not game.get("universeId"):
+        raise ValueError(f"Refusing to render thumbnail without universeId for {game.get('slug')}")
     out_jpg.parent.mkdir(parents=True, exist_ok=True)
     thumb_mod.generate_thumbnail(
         game_name=game["name"],
         out_jpg=out_jpg,
-        universe_id=int(game["universeId"]) if game.get("universeId") else None,
+        universe_id=int(game["universeId"]),
         best_code=(game.get("codes") or [{"code": "NEWCODE"}])[0]["code"],
     )
     return out_jpg
@@ -58,9 +66,14 @@ def run(args, *, client: BufferClient | None = None, games=None, renderer=None) 
     if not state_path.exists():
         state_path = X_STATE
     state = load_state(state_path, {})
+    seen_hashes: list[str] = list(state.get("_text_hashes") or [])
+    seen_hash_set = set(seen_hashes)
+
     catalog = games if games is not None else load_games(root, live=not args.offline)
+    # Require universeId so every rendered image strictly shows its own game
+    eligible_catalog = [g for g in catalog if g.get("universeId")]
     selected = select_games(
-        catalog,
+        eligible_catalog,
         posted_codes_from_x_state(state),
         min_codes=3,
         require_new=True,
@@ -108,6 +121,8 @@ def run(args, *, client: BufferClient | None = None, games=None, renderer=None) 
         x_text = x_caption(game)
         pin_text = pinterest_caption(game)
         pin_title = pinterest_title(game)
+        x_h = _text_hash(x_text)
+        pin_h = _text_hash(pin_text)
         print(f"Selected {game['slug']} ({len(game['codes'])} codes, {len(game.get('newCodes') or [])} new)")
 
         if args.dry_run:
@@ -122,33 +137,48 @@ def run(args, *, client: BufferClient | None = None, games=None, renderer=None) 
         assets = [image_asset(asset_id)] if asset_id else []
 
         posted_channels = []
-        if x_free > 0:
+        if x_free > 0 and x_h not in seen_hash_set:
             try:
-                post = client.create_post(channel_id=X_CHANNEL_ID, text=x_text, assets=assets)
+                post = client.create_post(
+                    channel_id=X_CHANNEL_ID,
+                    text=x_text,
+                    assets=assets,
+                    mode="shareNow",
+                )
                 posted_channels.append({"channel": "x", "id": post.get("id")})
+                seen_hashes.append(x_h)
+                seen_hash_set.add(x_h)
                 x_free -= 1
             except BufferError as exc:
                 print(f"X post skipped for {game['slug']}: {exc}")
+        elif x_h in seen_hash_set:
+            print(f"X post skipped for {game['slug']}: duplicate caption text hash.")
         else:
             print("X queue is full; skipping X for this game.")
 
-        if pin_free > 0:
+        if pin_free > 0 and pin_h not in seen_hash_set:
             try:
                 post = client.create_post(
                     channel_id=PINTEREST_CHANNEL_ID,
                     text=pin_text,
                     assets=assets,
                     metadata=metadata_for("pinterest", game, title=pin_title, url=game.get("url")),
+                    mode="shareNow",
                 )
                 posted_channels.append({"channel": "pinterest", "id": post.get("id")})
+                seen_hashes.append(pin_h)
+                seen_hash_set.add(pin_h)
                 pin_free -= 1
             except BufferError as exc:
                 print(f"Pinterest post skipped for {game['slug']}: {exc}")
+        elif pin_h in seen_hash_set:
+            print(f"Pinterest post skipped for {game['slug']}: duplicate caption text hash.")
         else:
             print("Pinterest queue is full; skipping Pinterest for this game.")
 
         if posted_channels:
             state = mark_x_posted(state, game)
+            state["_text_hashes"] = seen_hashes[-MAX_TEXT_HASHES:]
             posted_any = True
             result["posted"].append({"slug": game["slug"], "channels": posted_channels})
 
@@ -158,7 +188,7 @@ def run(args, *, client: BufferClient | None = None, games=None, renderer=None) 
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Schedule X and Pinterest code posts")
+    parser = argparse.ArgumentParser(description="Publish X and Pinterest code posts")
     add_common_args(parser)
     args = parser.parse_args(argv)
     if not args.dry_run and not env_token("BUFFER_API_KEY_MAIN"):

@@ -19,7 +19,7 @@ on:
   schedule:
     # Stündlich (24 Läufe/Tag x 100 Spiele = ~2.400 Spiele/Tag). ~12 Sek./Spiel -> ~20 Min. pro Lauf.
     # Ist der Katalog durch, beendet sich das Skript in Sekunden ("Nichts zu tun").
-    - cron: "7 * * * *"
+    - cron: "*/5 * * * *"
 
 permissions:
   contents: write

@@ -2,7 +2,7 @@ name: Discord Codes Feed
 
 on:
   schedule:
-    - cron: "0 */2 * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:

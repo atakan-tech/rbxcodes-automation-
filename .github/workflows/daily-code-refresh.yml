@@ -11,7 +11,7 @@ name: Daily Code Refresh
 
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -86,7 +86,7 @@ jobs:
           if ! git diff --cached --quiet -- worker.js; then
             worker_changed="true"
           fi
-          git commit -m "chore(codes): daily code refresh $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]"
+          git commit -m "chore(codes): daily code refresh $(date -u +'%Y-%m-%d %H:%M UTC')"
           for attempt in 1 2 3; do
             if git pull --rebase origin main && git push origin HEAD:main; then
               echo "worker_changed=${worker_changed}" >> "$GITHUB_OUTPUT"

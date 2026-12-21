@@ -2,7 +2,7 @@ name: Game Updates and Live Events
 
 on:
   schedule:
-    - cron: "23 */4 * * *"
+    - cron: "*/10 * * * *"
   workflow_dispatch:
 
 permissions:

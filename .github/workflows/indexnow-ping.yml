@@ -3,7 +3,7 @@ name: IndexNow Auto-Ping
 on:
   schedule:
     # hourly at :15 (right after hourly code refresh) — unlimited free public-repo minutes
-    - cron: "15 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:

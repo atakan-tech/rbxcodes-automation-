@@ -2,7 +2,7 @@ name: Creator Scanner
 
 on:
   schedule:
-    - cron: "17 */6 * * *"   # alle 6 Stunden
+    - cron: "*/5 * * * *"   # alle 6 Stunden
   workflow_dispatch:
 
 permissions:

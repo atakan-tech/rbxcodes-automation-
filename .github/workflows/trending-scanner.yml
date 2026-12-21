@@ -2,7 +2,7 @@ name: Roblox Trending Scanner
 
 on:
   schedule:
-    - cron: "15 4 * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:

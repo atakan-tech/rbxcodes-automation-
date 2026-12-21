@@ -2,7 +2,7 @@ name: Social X and Pinterest
 
 on:
   schedule:
-    - cron: "0 10,17 * * *"
+    - cron: "0 6,8,9,11,13,14,16,18,19,21 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
