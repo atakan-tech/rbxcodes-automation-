@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:52:22Z",
+  "generatedAt": "2026-12-21T09:26:30Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -288,19 +288,6 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/throw-an-egg-into-space"
     },
     {
-      "eventId": "9019336556252627613",
-      "universeId": 10774649708,
-      "slug": "chop-a-tree-and-grow-an-egg",
-      "gameName": "Chop a Tree and Grow an Egg",
-      "title": "???",
-      "description": "",
-      "startTime": "2026-12-19T15:00:23.417+00:00",
-      "endTime": "2026-12-21T06:00:23.417+00:00",
-      "eventStatus": "active",
-      "eventUrl": "https://www.roblox.com/events/9019336556252627613",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/chop-a-tree-and-grow-an-egg"
-    },
-    {
       "eventId": "7933354412345524838",
       "universeId": 10563114921,
       "slug": "steal-an-egg",
@@ -325,19 +312,6 @@
       "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/2831134670052262666",
       "rbxcodesUrl": "https://rbxcodes.online/codes/volleyball-legends"
-    },
-    {
-      "eventId": "4748815754741285456",
-      "universeId": 10776505075,
-      "slug": "build-an-ai",
-      "gameName": "Build an AI",
-      "title": "UPD + The Rocket Program",
-      "description": "Your AI empire is heading for space. Build a rocket from the ground up!\n\n🚀 Buy a launch range behind your desert site\n👷 Hire chief engineer Rhea and a team of engineers\n🤝 Meet suppliers in person and pick who to trust\n🔧 Build the rocket in six sections, careful or rushed\n🔥 Test fire the engines and find the hidden faults before they find you\n📬 Contracts are back: rent out spare compute from your Mail app\n\nHit Notify Me so you're first on the launch pad!\nBuild an AI",
-      "startTime": "2026-12-19T17:00:05.259+00:00",
-      "endTime": "2026-12-21T08:00:05.259+00:00",
-      "eventStatus": "active",
-      "eventUrl": "https://www.roblox.com/events/4748815754741285456",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/build-an-ai"
     },
     {
       "eventId": "5066319148433408787",
@@ -507,6 +481,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/6005772570427785874",
       "rbxcodesUrl": "https://rbxcodes.online/codes/dragon-ball-rage"
+    },
+    {
+      "eventId": "1912932851991577134",
+      "universeId": 16680835,
+      "slug": "notoriety-a-payday-experience",
+      "gameName": "Notoriety: A PAYDAY® Experience",
+      "title": "Shady Contracts - Week 13",
+      "description": "\"Every now and then, we receive anomalous contracts. We don't know who sent them or why. However, the rewards they promise us seem worthwhile. The catch is that we're only given a short duration of time before these contracts expire, and there's no telling when we'll see them again. Bring your crew and get rolling. Time is of the essence.\"",
+      "startTime": "2026-12-23T08:00:00+00:00",
+      "endTime": "2026-12-26T08:00:00+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/1912932851991577134",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/notoriety-a-payday-experience"
     },
     {
       "eventId": "3171044226056192561",
