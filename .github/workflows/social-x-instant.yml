@@ -49,7 +49,7 @@ jobs:
           python scripts/social/run_x_instant.py $FLAGS
 
       - name: Commit posted-code state
-        if: ${{ github.event.inputs.dry_run != true }}
+        if: ${{ inputs.dry_run != true && github.event.inputs.dry_run != 'true' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
