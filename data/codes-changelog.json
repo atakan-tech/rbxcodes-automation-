@@ -1,42 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:11:07Z",
-  "discovered": [
-    {
-      "gameSlug": "huge-winter-update-corsa-legends-alpha",
-      "gameName": "[📱PHONES!] Corsa Legends [ALPHA]",
-      "universeId": 6786784563,
-      "code": "140K",
-      "reward": "",
-      "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/122720857080780",
-      "firstSeenAt": "2026-12-21T19:11:07Z",
-      "lastCheckedAt": "2026-12-21T19:11:07Z",
-      "source": "roblox-description"
-    },
-    {
-      "gameSlug": "now-sailor-piece",
-      "gameName": "[NOW! ] Sailor Piece",
-      "universeId": 9186719164,
-      "code": "LUFFYUPDATE",
-      "reward": "",
-      "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/77747658251236",
-      "firstSeenAt": "2026-12-21T19:11:07Z",
-      "lastCheckedAt": "2026-12-21T19:11:07Z",
-      "source": "roblox-description"
-    },
-    {
-      "gameSlug": "now-sailor-piece",
-      "gameName": "[NOW! ] Sailor Piece",
-      "universeId": 9186719164,
-      "code": "THANKYOUFORWAITING",
-      "reward": "",
-      "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/77747658251236",
-      "firstSeenAt": "2026-12-21T19:11:07Z",
-      "lastCheckedAt": "2026-12-21T19:11:07Z",
-      "source": "roblox-description"
-    }
-  ],
+  "generatedAt": "2026-12-21T19:33:39Z",
+  "discovered": [],
   "removed": []
 }
