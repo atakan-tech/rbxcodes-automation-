@@ -1,14 +1,19 @@
 {
-  "generatedAt": "2026-12-21T19:05:15Z",
+  "generatedAt": "2026-12-21T19:20:29Z",
   "dryRun": false,
   "sources": [
     "https://apis.roblox.com/explore-api/v1/get-sorts",
     "https://apis.roblox.com/search-api/omni-search",
     "https://games.roblox.com/v1/games"
   ],
-  "candidateCount": 553,
-  "unseenCount": 109,
+  "candidateCount": 442,
+  "unseenCount": 80,
   "qualifiedCount": 0,
-  "errors": [],
+  "errors": [
+    "roblox-search 'new codes' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=new+codes&sessionId=7156569e-4687-413c-8f6c-ec6a64d01031&pageType=all",
+    "roblox-search 'anime codes' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=anime+codes&sessionId=7156569e-4687-413c-8f6c-ec6a64d01031&pageType=all",
+    "roblox-search 'obby' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=obby&sessionId=7156569e-4687-413c-8f6c-ec6a64d01031&pageType=all",
+    "roblox-search 'horror' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=horror&sessionId=7156569e-4687-413c-8f6c-ec6a64d01031&pageType=all"
+  ],
   "addedGames": []
 }
