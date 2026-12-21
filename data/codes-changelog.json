@@ -1,18 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:11:21Z",
-  "discovered": [
-    {
-      "gameSlug": "throw-meteor-for-aliens",
-      "gameName": "[👽] Throw Meteor For Aliens",
-      "universeId": 10774884748,
-      "code": "600LIKES",
-      "reward": "",
-      "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/94952637949891",
-      "firstSeenAt": "2026-12-21T18:11:21Z",
-      "lastCheckedAt": "2026-12-21T18:11:21Z",
-      "source": "roblox-description"
-    }
-  ],
+  "generatedAt": "2026-12-21T18:33:52Z",
+  "discovered": [],
   "removed": []
 }
