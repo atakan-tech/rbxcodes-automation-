@@ -13,6 +13,7 @@ import shutil
 import subprocess
 import urllib.request
 from pathlib import Path
+from site_slugs import canonical_slug, fix_url
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
@@ -131,7 +132,7 @@ def active_games(data: dict) -> list[dict]:
             "requirements": [en.get(k, "") for k in g.get("requirementKeys", []) if en.get(k)],
             "codes": codes,
             "redeemSteps": redeem_steps(data, g["slug"]),
-            "url": f"{SITE}/codes/{g['slug']}",
+            "url": f"{SITE}/codes/{canonical_slug(g['slug'], g.get('name'))}",
         })
     return games
 

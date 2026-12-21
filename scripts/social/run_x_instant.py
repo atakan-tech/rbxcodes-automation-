@@ -37,6 +37,7 @@ from games import (
 )
 from run_x_pinterest import render_thumbnail
 from runtime import add_common_args, env_token, load_state, missing_secret_exit, save_state
+from site_slugs import canonical_slug, fix_url
 
 MAX_INSTANT_PER_HOUR = 2
 MAX_INSTANT_PER_DAY = 6
@@ -110,7 +111,7 @@ def load_recent_discoveries(
                     "placeId": cat.get("placeId"),
                     "codes": [{"code": code, "reward": str(row.get("reward") or "").strip(), "addedAt": ts.isoformat()}],
                     "activeCount": 1,
-                    "url": f"https://rbxcodes.online/codes/{slug}",
+                    "url": "https://rbxcodes.online/codes/" + canonical_slug(slug, row.get("gameName") or cat.get("name")),
                 }
             code_item = {"code": code, "reward": str(row.get("reward") or "").strip(), "addedAt": ts.isoformat()}
             candidates.append((ts, game, code_item))

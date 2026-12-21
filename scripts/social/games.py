@@ -9,6 +9,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from paths import CATALOG_JSON, CODES_JSON, LIVE_CODES_URL, REPO_ROOT
+from site_slugs import canonical_slug, fix_url
 
 UA = "Mozilla/5.0 (rbxcodes-social-pipeline; +https://rbxcodes.online)"
 MIN_ACTIVE_CODES = 3
@@ -72,14 +73,16 @@ def _normalize_game(raw: dict, catalog: dict[str, dict]) -> dict | None:
         codes.append({"code": code, "reward": reward, "addedAt": added})
     if not codes:
         return None
+    _name = raw.get("name") or raw.get("gameName") or cat.get("name") or slug.replace("-", " ").title()
+    slug = canonical_slug(slug, _name, universe_id=raw.get("universeId") or cat.get("universeId"))
     return {
         "slug": slug,
-        "name": raw.get("name") or raw.get("gameName") or cat.get("name") or slug.replace("-", " ").title(),
+        "name": _name,
         "universeId": raw.get("universeId") or cat.get("universeId"),
         "placeId": raw.get("placeId") or cat.get("placeId"),
         "codes": codes,
         "activeCount": int(raw.get("activeCount") or len(codes)),
-        "url": raw.get("url") or f"https://rbxcodes.online/codes/{slug}",
+        "url": fix_url(raw.get("url") or f"https://rbxcodes.online/codes/{slug}", _name),
     }
 
 

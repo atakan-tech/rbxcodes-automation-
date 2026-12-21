@@ -24,6 +24,7 @@ from captions import x_expired_caption, x_expired_reply_caption
 from games import load_catalog, load_games, parse_time, utc_now
 from run_x_pinterest import render_thumbnail
 from runtime import add_common_args, env_token, load_state, missing_secret_exit, save_state
+from site_slugs import canonical_slug, fix_url
 
 
 def _text_hash(text: str) -> str:
@@ -126,7 +127,7 @@ def pick_expired_game(
             "placeId": cat.get("placeId"),
             "codes": [{"code": c, "reward": ""} for c in chosen_codes],
             "activeCount": 0,
-            "url": f"https://rbxcodes.online/codes/{best_slug}",
+            "url": "https://rbxcodes.online/codes/" + canonical_slug(best_slug, cat.get("name")),
         }
     return game, chosen_codes
 

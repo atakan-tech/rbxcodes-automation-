@@ -36,6 +36,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from games import load_games, utc_now
 from runtime import add_common_args, env_token
+from site_slugs import canonical_slug, fix_url
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 
@@ -353,14 +354,14 @@ def build_fallback_suggestions(games: list[dict], *, limit: int = 8, rotation: i
         code = active[0]
         name = _clean_game_name(game["name"])
         template_index = (rotation + idx) % len(FALLBACK_REPLY_TEMPLATES)
-        link = f"https://rbxcodes.online/codes/{game['slug']}"
+        link = "https://rbxcodes.online/codes/" + canonical_slug(game['slug'], game.get("name"))
         reply = FALLBACK_REPLY_TEMPLATES[template_index].format(game=name, link=link)
         reward = f" ({code['reward']})" if code.get("reward") else ""
         reply = f"{reply}\n\nLatest active {name} code: {code['code']}{reward}"
         suggestions.append({
             "author": "RBX Codes",
             "text": f"Copy-ready reply for {game['name']}",
-            "url": f"https://rbxcodes.online/codes/{game['slug']}",
+            "url": link,
             "reply": reply,
             "reason": f"Fallback · {game['name']} · {code['code']}",
             "intentUrl": "",

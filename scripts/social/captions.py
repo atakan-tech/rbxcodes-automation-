@@ -7,6 +7,7 @@ import re
 from datetime import datetime, timezone
 
 from privacy import assert_public_text
+from site_slugs import canonical_slug, fix_url
 
 SITE = "https://rbxcodes.online"
 FALLBACK_REWARD = "in-game rewards"
@@ -141,7 +142,7 @@ def x_reply_caption(game: dict) -> str:
     """Self-reply under the X code post carrying the game's link."""
     slug = str(game["slug"]).strip()
     name = str(game["name"]).strip()
-    url = str(game.get("url") or f"{SITE}/codes/{slug}")
+    url = fix_url(str(game.get("url") or f"{SITE}/codes/{slug}"), game.get("name"))
     total = int(game.get("activeCount") or len(game.get("codes") or []) or 1)
     if total > 1:
         text = f"All {total} working {name} codes + rewards (updated daily):\n{url}"
@@ -180,7 +181,7 @@ def x_expired_reply_caption(game: dict) -> str:
     """Self-reply under the expired-codes post linking to still-working codes for that game."""
     slug = str(game["slug"]).strip()
     name = str(game["name"]).strip()
-    url = str(game.get("url") or f"{SITE}/codes/{slug}")
+    url = fix_url(str(game.get("url") or f"{SITE}/codes/{slug}"), game.get("name"))
     text = f"Still-working {name} codes (verified daily):\n{url}"
     if len(text) > 280:
         text = f"Working {name[:60].rstrip()} codes:\n{url}"
@@ -233,7 +234,7 @@ def tiktok_caption(game: dict, now: datetime | None = None) -> str:
 def instagram_reel_caption(game: dict, now: datetime | None = None) -> str:
     text = (
         f"NEW {game['name']} codes ({month_year(now)})!\n"
-        f"All working codes: {SITE}/codes/{game['slug']}\n"
+        f"All working codes: {SITE}/codes/{canonical_slug(game['slug'], game.get('name'))}\n"
         f"#RobloxCodes {game_tag(game)} #Roblox #RobloxReels"
     )
     return assert_public_text(text, label="Instagram Reel caption")

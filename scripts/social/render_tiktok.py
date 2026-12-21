@@ -41,6 +41,7 @@ sys.path.insert(0, str(HERE))
 import asset_guard  # noqa: E402
 import rbxdata  # noqa: E402
 import voice as voice_mod  # noqa: E402
+from site_slugs import canonical_slug, fix_url
 
 SITE = "https://rbxcodes.online"
 CODES_JSON_URL = f"{SITE}/codes.json"
@@ -204,7 +205,7 @@ def load_merged_games(worker_js_override: str | None = None) -> list[dict]:
                 "universeId": loc.get("universeId"),
                 "placeId": loc.get("placeId"),
                 "codes": codes,
-                "url": f"{SITE}/codes/{slug}",
+                "url": f"{SITE}/codes/{canonical_slug(slug)}",
             })
         # Also include local games not in top-150 codes.json if needed
         seen = {g["slug"] for g in merged}
@@ -1401,7 +1402,7 @@ def make_thumbnail(
 def make_metadata(game: dict, featured_codes: list[dict], top_reward: str, month_year: str) -> dict:
     name = game["name"]
     slug = game["slug"]
-    url = f"{SITE}/codes/{slug}"
+    url = f"{SITE}/codes/{canonical_slug(slug, name)}"
     game_tag = "#" + re.sub(r"[^a-z0-9]", "", slug.lower() or name.lower())
     game_upper = name.upper()
     parts = month_year.split()
