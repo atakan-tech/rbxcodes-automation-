@@ -820,9 +820,11 @@
     "c11cd8296daf0936",
     "31e7b2396c573b45",
     "4066d5c3ae4723ee",
-    "adf830ed97f8ad35"
+    "adf830ed97f8ad35",
+    "e66b1222df066bf4",
+    "2176496a73b72072"
   ],
-  "_last_x_template": 1,
+  "_last_x_template": 8,
   "_instant_post_timestamps": [
     "2026-12-21T17:46:06.521827+00:00",
     "2026-12-21T17:46:06.521827+00:00",
@@ -851,5 +853,14 @@
     "MEH",
     "MELON",
     "NOBLOOD"
+  ],
+  "valet-tycoon": [
+    "GRANDOPENING",
+    "HOTEL",
+    "PARKITRIGHT",
+    "THANKYOU",
+    "VALET",
+    "VALETBOSS",
+    "WINTERUPDATE"
   ]
 }
