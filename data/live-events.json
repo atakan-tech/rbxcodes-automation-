@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:21:57Z",
+  "generatedAt": "2026-12-21T18:47:12Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -295,7 +295,7 @@
       "title": "Krampus Is Coming",
       "description": "Krampus has captured Santa and invaded the christmas world.\n\nStorm Krampus Castle, defeat Krampus and free Santa",
       "startTime": "2026-12-19T15:00:31.652+00:00",
-      "endTime": "2026-12-23T19:00:31.652+00:00",
+      "endTime": "2026-12-21T19:00:31.652+00:00",
       "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/7933354412345524838",
       "rbxcodesUrl": "https://rbxcodes.online/codes/steal-an-egg"
@@ -780,6 +780,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/3199380767316771378",
       "rbxcodesUrl": "https://rbxcodes.online/codes/sol-s-rng-x-ado"
+    },
+    {
+      "eventId": "1941541929177186935",
+      "universeId": 10563114921,
+      "slug": "steal-an-egg",
+      "gameName": "Steal An Egg",
+      "title": "Christmas Admin Abuse #3",
+      "description": "🎄 CHRISTMAS ADMIN ABUSE – PART 3🎄\n\nTo celebrate Christmas, we’re hosting 3 Admin Abuse events over 3 consecutive days!\n\n🎅 Part 1 – December 24th  \n🎁 Part 2 – December 25th  \n⛄ Part 3 – December 26th  \n\nCome celebrate Christmas with us in Steal an Egg and get your hands on some awesome gifts! 🎁",
+      "startTime": "2026-12-26T15:00:33.569+00:00",
+      "endTime": "2026-12-26T16:00:33.569+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/1941541929177186935",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/steal-an-egg"
     },
     {
       "eventId": "1527573155619668529",
