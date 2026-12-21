@@ -1182,8 +1182,33 @@ def run_primary_sources_scan(
         key=lambda c: (-int(c.get("playing") or 0), c["sourceType"], c["slug"], c["code"]),
     )
     existing_codes_doc = load_json(data_dir / "codes.json", {"codes": []})
+    review_state_doc = load_json(data_dir / "candidate-review-state.json", {})
+    rejected_keys = set((review_state_doc.get("rejected") or {}).keys()) if isinstance(review_state_doc, dict) else set()
+    prev_cand_doc = load_json(candidates_path, {})
+    prev_cand_meta: dict[tuple[int, str], dict] = {}
+    for prev_c in (prev_cand_doc.get("candidates") or []) if isinstance(prev_cand_doc, dict) else []:
+        if isinstance(prev_c, dict) and prev_c.get("code"):
+            pk = (int(prev_c.get("universeId") or 0), normalize_code_key(str(prev_c["code"])))
+            prev_cand_meta[pk] = prev_c
+
+    filtered_sorted: list[dict] = []
+    for cand in sorted_candidates:
+        uid_i = int(cand.get("universeId") or 0)
+        ck = normalize_code_key(str(cand.get("code") or ""))
+        if f"{uid_i}:{ck}" in rejected_keys:
+            continue
+        prev_c = prev_cand_meta.get((uid_i, ck))
+        if prev_c:
+            cand = dict(cand)
+            cand["firstSeenAt"] = prev_c.get("firstSeenAt") or prev_c.get("detectedAt") or cand.get("detectedAt")
+            if prev_c.get("reviewReason"):
+                cand["reviewReason"] = prev_c["reviewReason"]
+            if prev_c.get("lastReviewedAt"):
+                cand["lastReviewedAt"] = prev_c["lastReviewedAt"]
+        filtered_sorted.append(cand)
+
     auto_promoted_found, review_candidates = split_primary_candidates(
-        sorted_candidates,
+        filtered_sorted,
         existing_codes_doc.get("codes") or [],
     )
     stats["autoPromotedCount"] = len(auto_promoted_found)

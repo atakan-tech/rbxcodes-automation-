@@ -1,0 +1,60 @@
+name: Candidate Review (Primary Sources)
+
+on:
+  schedule:
+    - cron: "5,20,35,50 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Run without writing data files or committing"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: candidate-review
+  cancel-in-progress: false
+
+jobs:
+  review-candidates:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Review primary-source candidates
+        env:
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            python scripts/review_candidates.py --dry-run
+          else
+            python scripts/review_candidates.py
+          fi
+
+      - name: Commit data and log changes
+        if: ${{ (inputs.dry_run || 'false') != 'true' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/codes.json data/codes-changelog.json data/primary-source-candidates.json data/candidate-review-state.json reports/candidate-review-log.md
+          if git diff --cached --quiet; then
+            echo "No candidate review changes to commit."
+          else
+            git commit -m "chore(data): review primary-source code candidates"
+            git push
+          fi
