@@ -818,9 +818,11 @@
     "c7edf459993e4832",
     "4bd1d2fe707f473b",
     "c11cd8296daf0936",
-    "31e7b2396c573b45"
+    "31e7b2396c573b45",
+    "4066d5c3ae4723ee",
+    "adf830ed97f8ad35"
   ],
-  "_last_x_template": 0,
+  "_last_x_template": 1,
   "_instant_post_timestamps": [
     "2026-12-21T17:46:06.521827+00:00",
     "2026-12-21T17:46:06.521827+00:00",
@@ -838,5 +840,16 @@
   ],
   "multiplayer-sinkables-sandbox": [
     "1KLIKES"
+  ],
+  "dummy-counter-your-friends": [
+    "BESTDEV",
+    "DEATH",
+    "FRAMES",
+    "GOAT",
+    "HATCH",
+    "KAGE",
+    "MEH",
+    "MELON",
+    "NOBLOOD"
   ]
 }
