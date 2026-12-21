@@ -1,36 +1,8 @@
 {
-  "generatedAt": "2026-12-21T18:56:08Z",
-  "count": 7,
+  "generatedAt": "2026-12-21T19:11:07Z",
+  "count": 3,
   "autoPromotedCount": 0,
   "candidates": [
-    {
-      "game": "[NOW! ] Sailor Piece",
-      "slug": "now-sailor-piece",
-      "universeId": 9186719164,
-      "code": "LUFFYUPDATE",
-      "status": "active",
-      "reward": "",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/77747658251236",
-      "snippet": "...es, and exclusive reward codes! ⚓ Sailor Piece Max Level: 25000 NEW CODES: GEAR5UPDATE LUFFYUPDATE THANKYOUFORWAITING Dive into an action-packed bandit-beater adventure filled with progre...",
-      "detectedAt": "2026-12-21T18:56:08Z",
-      "playing": 3002,
-      "gameUpdated": "2026-12-20T00:06:50.52Z"
-    },
-    {
-      "game": "[NOW! ] Sailor Piece",
-      "slug": "now-sailor-piece",
-      "universeId": 9186719164,
-      "code": "THANKYOUFORWAITING",
-      "status": "active",
-      "reward": "",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/77747658251236",
-      "snippet": "...usive reward codes! ⚓ Sailor Piece Max Level: 25000 NEW CODES: GEAR5UPDATE LUFFYUPDATE THANKYOUFORWAITING Dive into an action-packed bandit-beater adventure filled with progression, challenges,...",
-      "detectedAt": "2026-12-21T18:56:08Z",
-      "playing": 3002,
-      "gameUpdated": "2026-12-20T00:06:50.52Z"
-    },
     {
       "game": "Evomon[🎄S5 MerryMon]",
       "slug": "evomon-s5-merrymon",
@@ -46,21 +18,7 @@
       "gameUpdated": "2026-12-21T03:25:09.119Z",
       "firstSeenAt": "2026-12-21T15:44:50Z",
       "reviewReason": "previous_codes_section",
-      "lastReviewedAt": "2026-12-21T18:01:21Z"
-    },
-    {
-      "game": "[📱PHONES!] Corsa Legends [ALPHA]",
-      "slug": "huge-winter-update-corsa-legends-alpha",
-      "universeId": 6786784563,
-      "code": "140K",
-      "status": "active",
-      "reward": "",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/122720857080780",
-      "snippet": "...g. ⭐ Favorite and Like the game for in-game rewards. ✨Thank you for 140,000 likes! Code \"140K\". New code at 150,000 likes. 🚗 Collect over 80 different detailed cars and trims. 🔧 Cust...",
-      "detectedAt": "2026-12-21T18:56:08Z",
-      "playing": 1399,
-      "gameUpdated": "2026-12-19T21:17:20.517Z"
+      "lastReviewedAt": "2026-12-21T19:11:07Z"
     },
     {
       "game": "Train to Fight",
@@ -77,21 +35,7 @@
       "gameUpdated": "2026-02-26T06:12:27.548Z",
       "firstSeenAt": "2026-12-21T15:44:50Z",
       "reviewReason": "short_generic_word",
-      "lastReviewedAt": "2026-12-21T18:01:21Z"
-    },
-    {
-      "game": "[🦃]+1 Loot To Forge",
-      "slug": "1-loot-to-forge",
-      "universeId": 10684750879,
-      "code": "PET",
-      "status": "active",
-      "reward": "",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/118805555015549",
-      "snippet": "...Gather precious ores 🔥 Forge powerful gear 🛡️ Become the mightiest warrior !!! 🎉NEW CODE:PET\\1BVISITS",
-      "detectedAt": "2026-12-21T18:56:08Z",
-      "playing": 630,
-      "gameUpdated": "2026-12-17T05:01:17.381Z"
+      "lastReviewedAt": "2026-12-21T19:11:07Z"
     },
     {
       "game": "[🎉 UPDATE] Doodle World",
@@ -108,7 +52,7 @@
       "gameUpdated": "2026-12-21T04:22:11.048Z",
       "firstSeenAt": "2026-12-21T15:44:50Z",
       "reviewReason": "previous_codes_section",
-      "lastReviewedAt": "2026-12-21T18:01:21Z"
+      "lastReviewedAt": "2026-12-21T19:11:07Z"
     }
   ]
 }

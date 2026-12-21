@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:58:39Z",
+  "generatedAt": "2026-12-21T19:11:07Z",
   "checkedGames": {
     "1-assassin-leveling": "2026-12-21T18:58:39Z",
     "1-crush-the-floor": "2026-12-21T18:58:39Z",
@@ -147,6 +147,7 @@
     "horse-valley": "2026-12-20T18:45:32Z",
     "huge-update-operation-z-day": "2026-12-21T18:58:39Z",
     "huge-winter-event-roanoke-va-driving-rp": "2026-12-21T18:58:39Z",
+    "huge-winter-update-corsa-legends-alpha": "2026-12-21T19:11:07Z",
     "huss-valley": "2026-12-21T18:58:39Z",
     "hyper-realistic-ragdoll": "2026-12-21T18:58:39Z",
     "ice-fishing-simulator": "2026-12-21T18:58:39Z",
@@ -189,7 +190,7 @@
     "new-park-endzone-football": "2026-12-21T18:33:52Z",
     "new-team-school-bus-sim": "2026-12-21T18:58:39Z",
     "notoriety-a-payday-experience": "2026-12-21T18:58:39Z",
-    "now-sailor-piece": "2026-12-21T18:58:39Z",
+    "now-sailor-piece": "2026-12-21T19:11:07Z",
     "obby-but-you-shrink-every-stage": "2026-12-21T18:58:39Z",
     "one-block-horrors-but-gun": "2026-12-21T09:56:07Z",
     "ope-v2-fruit-battlegrounds": "2026-12-21T18:58:39Z",
@@ -1482,6 +1483,18 @@
       "source": "roblox-description"
     },
     {
+      "gameSlug": "huge-winter-update-corsa-legends-alpha",
+      "gameName": "[📱PHONES!] Corsa Legends [ALPHA]",
+      "universeId": 6786784563,
+      "code": "140K",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/122720857080780",
+      "firstSeenAt": "2026-12-21T19:11:07Z",
+      "lastCheckedAt": "2026-12-21T19:11:07Z",
+      "source": "roblox-description"
+    },
+    {
       "gameSlug": "ice-fishing-simulator",
       "gameName": "[🎄] Ice Fishing Simulator 🐟",
       "universeId": 4960950398,
@@ -1803,6 +1816,30 @@
       "sourceUrl": "https://www.roblox.com/games/77747658251236",
       "firstSeenAt": "2026-12-19T05:10:12Z",
       "lastCheckedAt": "2026-12-19T05:10:12Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "now-sailor-piece",
+      "gameName": "[NOW! ] Sailor Piece",
+      "universeId": 9186719164,
+      "code": "LUFFYUPDATE",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/77747658251236",
+      "firstSeenAt": "2026-12-21T19:11:07Z",
+      "lastCheckedAt": "2026-12-21T19:11:07Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "now-sailor-piece",
+      "gameName": "[NOW! ] Sailor Piece",
+      "universeId": 9186719164,
+      "code": "THANKYOUFORWAITING",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/77747658251236",
+      "firstSeenAt": "2026-12-21T19:11:07Z",
+      "lastCheckedAt": "2026-12-21T19:11:07Z",
       "source": "roblox-description"
     },
     {
