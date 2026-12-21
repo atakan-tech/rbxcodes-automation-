@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:11:57Z",
+  "generatedAt": "2026-12-21T21:46:57Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -574,19 +574,6 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/blade-ball"
     },
     {
-      "eventId": "3087064344238883411",
-      "universeId": 10773025436,
-      "slug": "link-start",
-      "gameName": "Link Start",
-      "title": "Christmas Eve",
-      "description": "EMPOWERED NICHOLAS - 2x drop rates.\nFor 24 hours, monsters in Santa hats drop twice the candy canes.\n\nAt 00:00 UTC, Nicholas the Renegade drops into the clearing at the giant fir in Myujen, stronger than at any other time in the event. Everyone in the game at midnight gets a Christmas Eve title that cannot be earned again!\n\nEMPOWERED NICHOLAS AT:\n\nLos Angeles: 4 pm, 24 Dec\nNew York: 7 pm, 24 Dec\nSão Paulo: 9 pm, 24 Dec\nLondon: midnight\nBerlin / Paris: 1 am, 25 Dec\nManila: 8 am, 25 Dec\nSydney: 11 am, 25 Dec",
-      "startTime": "2026-12-24T12:00:51.572+00:00",
-      "endTime": "2026-12-25T12:00:51.572+00:00",
-      "eventStatus": "upcoming",
-      "eventUrl": "https://www.roblox.com/events/3087064344238883411",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/link-start"
-    },
-    {
       "eventId": "241846001959305810",
       "universeId": 10775691788,
       "slug": "throw-an-egg-into-space",
@@ -650,6 +637,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/261949649728963346",
       "rbxcodesUrl": "https://rbxcodes.online/codes/road-to-area-51"
+    },
+    {
+      "eventId": "3087064344238883411",
+      "universeId": 10773025436,
+      "slug": "link-start",
+      "gameName": "Link Start",
+      "title": "Christmas Eve",
+      "description": "EMPOWERED NICHOLAS - 2x drop rates.\nFor 24 hours, monsters in Santa hats drop twice the candy canes.\n\nAt 00:00 UTC, Nicholas the Renegade drops into the clearing at the giant fir in Myujen, stronger than at any other time in the event. Everyone in the game at midnight gets a Christmas Eve title that cannot be earned again!\n\nEMPOWERED NICHOLAS + TITLE AT:\n\nLondon: Midnight of Christmas Eve\nLos Angeles: 4 pm, 24 Dec\nNew York: 7 pm, 24 Dec\nSão Paulo: 9 pm, 24 Dec\nBerlin / Paris: 1 am, 25 Dec\nManila: 8 am, 25 Dec\nSydney: 11 am, 25 Dec",
+      "startTime": "2026-12-24T23:55:51.572+00:00",
+      "endTime": "2026-12-26T00:00:51.572+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/3087064344238883411",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/link-start"
     },
     {
       "eventId": "6800306861261324883",
