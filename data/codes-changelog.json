@@ -1,18 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:03:49Z",
-  "discovered": [
-    {
-      "gameSlug": "supes-spider-telekinesis",
-      "gameName": "SUPES [🎅UPDATE]",
-      "universeId": 10772501568,
-      "code": "7000LIKES",
-      "reward": "",
-      "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/83200528182906",
-      "firstSeenAt": "2026-12-21T23:03:49Z",
-      "lastCheckedAt": "2026-12-21T23:03:49Z",
-      "source": "roblox-description"
-    }
-  ],
+  "generatedAt": "2026-12-21T23:18:44Z",
+  "discovered": [],
   "removed": []
 }
