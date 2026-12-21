@@ -279,10 +279,6 @@ def gameplay_clips(slug: str | None = None, preview_video: str | None = None) ->
             return [str(p) for p in sub]
     if preview_video and Path(preview_video).is_file():
         return [preview_video]
-    if d.is_dir():
-        defaults = [p for p in _clips_in(d) if p.stem.lower().startswith("default")]
-        if defaults:
-            return [str(defaults[0])]
     return []
 
 

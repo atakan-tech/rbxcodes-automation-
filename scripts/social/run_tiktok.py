@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import subprocess
 import sys
 from pathlib import Path
@@ -19,6 +20,7 @@ from buffer_client import (  # noqa: E402
     metadata_for,
     video_asset,
 )
+import asset_guard  # noqa: E402
 from captions import tiktok_caption  # noqa: E402
 from games import (  # noqa: E402
     last_posted_at_from_tiktok_state,
@@ -56,6 +58,15 @@ def render_video(game: dict, out_dir: Path) -> Path:
     video = out_dir / "short.mp4"
     if not video.exists():
         raise RuntimeError(f"TikTok render did not produce {video}")
+    meta_path = out_dir / "metadata.json"
+    if meta_path.exists():
+        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        guard_msg = asset_guard.assert_asset_game_binding(
+            meta,
+            expected_slug=game["slug"],
+            expected_universe_id=int(game["universeId"]) if game.get("universeId") else None,
+        )
+        print(f"[guard] TikTok pre-upload verified: {guard_msg}")
     return video
 
 

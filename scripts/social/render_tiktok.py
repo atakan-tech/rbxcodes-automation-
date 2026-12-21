@@ -38,6 +38,7 @@ HERE = TT_HERE
 REPO = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 
+import asset_guard  # noqa: E402
 import rbxdata  # noqa: E402
 import voice as voice_mod  # noqa: E402
 
@@ -581,7 +582,11 @@ def probe_duration(path: Path) -> float:
 
 
 def resolve_gameplay_video(slug: str, bg_override: str | None = None) -> Path | None:
-    """Pick real Roblox gameplay background: override -> per-game clip -> rotated generic clip."""
+    """Pick strictly game-matched Roblox gameplay: override -> per-game clip only.
+
+    Never falls back to generic_*.mp4 or another game's .mp4. Returning None lets
+    main() use the game's own official Roblox GamePreviewVideo or Roblox screenshots + Ken Burns.
+    """
     if bg_override:
         p = Path(bg_override)
         if is_valid_video(p):
@@ -589,17 +594,9 @@ def resolve_gameplay_video(slug: str, bg_override: str | None = None) -> Path | 
     if GAMEPLAY_DIR.exists():
         norm = re.sub(r"[^a-z0-9]+", "-", slug.lower()).strip("-")
         for cand in [slug, norm, norm.replace("-s-", "s-")]:
-            exact = GAMEPLAY_DIR / f"{cand}.mp4"
-            if is_valid_video(exact):
-                return exact
-        for p in sorted(GAMEPLAY_DIR.glob("*.mp4")):
-            if re.sub(r"[^a-z0-9]", "", p.stem.lower()) == re.sub(r"[^a-z0-9]", "", slug.lower()) and is_valid_video(p):
-                return p
-        generics = sorted(p for p in GAMEPLAY_DIR.glob("generic_*.mp4") if is_valid_video(p))
-        pool = generics or sorted(p for p in GAMEPLAY_DIR.glob("*.mp4") if is_valid_video(p))
-        if pool:
-            idx = sum(ord(ch) for ch in f"{slug}-{dt.date.today().isoformat()}") % len(pool)
-            return pool[idx]
+            for exact in (GAMEPLAY_DIR / cand / "vertical.mp4", GAMEPLAY_DIR / f"{cand}.mp4"):
+                if is_valid_video(exact):
+                    return exact
     return None
 
 
@@ -1541,31 +1538,64 @@ def main() -> None:
         f"featured={len(featured)} | topReward={top_reward}"
     )
 
-    if args.dry_run:
-        meta = make_metadata(selected, featured, top_reward, month_year)
-        (out_dir / "metadata.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
-        print("[v10] Dry run complete. Title:", meta["short"]["title"])
-        return
-
-    # Download official Roblox media (trailer video + screenshots + icon)
-    media_dir = work_dir / "media"
-    media = {"shots": [], "preview_video": None, "icon": None}
-    if selected.get("universeId"):
-        media = rbxdata.download_images(int(selected["universeId"]), media_dir)
-    print(f"[v10] Media: preview_video={bool(media.get('preview_video'))}, shots={len(media.get('shots', []))}, icon={bool(media.get('icon'))}")
+    # Download official Roblox media into a per-game folder (trailer video + HD screenshots + icon)
+    media_dir = work_dir / "media" / selected["slug"]
+    media = {"screenshots": [], "preview_video": None, "icon": None}
+    uid_int = int(selected["universeId"]) if selected.get("universeId") else None
+    if uid_int:
+        media = rbxdata.download_images(uid_int, media_dir)
+    raw_shots = media.get("screenshots") or media.get("shots") or []
+    print(f"[v10] Media ({selected['slug']}, uid={uid_int}): preview_video={bool(media.get('preview_video'))}, shots={len(raw_shots)}, icon={bool(media.get('icon'))}")
 
     icon_path = Path(media["icon"]) if media.get("icon") else None
     gameplay_vid = resolve_gameplay_video(selected["slug"], args.bg_video)
     cand_vid = Path(media["preview_video"]) if media.get("preview_video") else None
     preview_vid = gameplay_vid or (cand_vid if is_valid_video(cand_vid) else None)
+    shots = [Path(s) for s in raw_shots if Path(s).exists()]
+    if not shots and uid_int:
+        shots = fetch_roblox_thumbnails_fallback(uid_int, media_dir)
+        print(f"[v10] Fallback thumbnails fetched ({selected['slug']}): {len(shots)}")
+
     if gameplay_vid:
-        print(f"[v10] Using real Roblox gameplay background: {gameplay_vid.name}")
-    elif cand_vid and not preview_vid:
-        print("[v10] preview_video failed ffprobe validation — using official Roblox screenshots + Ken Burns")
-    shots = [Path(s) for s in media.get("shots", []) if Path(s).exists()]
-    if not shots and selected.get("universeId"):
-        shots = fetch_roblox_thumbnails_fallback(int(selected["universeId"]), media_dir)
-        print(f"[v10] Fallback thumbnails fetched: {len(shots)}")
+        bg_kind = "override_clip" if (args.bg_video and Path(args.bg_video).resolve() == gameplay_vid.resolve()) else "local_game_clip"
+        bg_source_str = str(gameplay_vid.relative_to(REPO)) if str(gameplay_vid).startswith(str(REPO)) else gameplay_vid.name
+        print(f"[v10] Using game-matched Roblox gameplay background: {bg_source_str}")
+    elif preview_vid:
+        bg_kind = "roblox_preview_video"
+        bg_source_str = f"media/{selected['slug']}/{preview_vid.name}"
+        print(f"[v10] Using official Roblox GamePreviewVideo for {selected['name']}: {bg_source_str}")
+    elif shots:
+        bg_kind = "roblox_screenshots_ken_burns"
+        bg_source_str = f"roblox_screenshots_ken_burns:{selected['slug']}:{uid_int}"
+        print(f"[v10] Using official Roblox artwork + Ken Burns for {selected['slug']} ({len(shots)} shots)")
+    elif icon_path:
+        bg_kind = "roblox_icon_ken_burns"
+        bg_source_str = f"roblox_icon_ken_burns:{selected['slug']}:{uid_int}"
+        print(f"[v10] Using official Roblox icon + Ken Burns for {selected['slug']}")
+    else:
+        bg_kind = "branded_neutral_fallback"
+        bg_source_str = f"branded_neutral_fallback:{selected['slug']}"
+        print(f"[v10] Using neutral branded background for {selected['slug']}")
+
+    asset_binding = asset_guard.build_asset_binding(
+        game_slug=selected["slug"],
+        game_name=selected["name"],
+        universe_id=uid_int,
+        bg_kind=bg_kind,
+        bg_source=bg_source_str,
+        shots_count=len(shots),
+    )
+
+    if args.dry_run:
+        meta = make_metadata(selected, featured, top_reward, month_year)
+        meta["universe_id"] = uid_int
+        meta["bg_source"] = bg_source_str
+        meta["asset_binding"] = asset_binding
+        guard_msg = asset_guard.assert_asset_game_binding(meta, expected_slug=selected["slug"], expected_universe_id=uid_int)
+        (out_dir / "metadata.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
+        print(f"[v10] Dry-run asset guard PASS: {guard_msg}")
+        print("[v10] Dry run complete. Title:", meta["short"]["title"])
+        return
 
     # Prepare dynamic background images for Ken Burns fallback
     bg_imgs: list[Path] = []
@@ -1716,7 +1746,11 @@ def main() -> None:
     meta["featured_codes"] = featured
     meta["duration_sec"] = round(probe_duration(final_mp4), 2)
     meta["voice_engine"] = voice_mod.ENGINE_USED.get("name")
-    meta["bg_source"] = preview_vid.name if preview_vid else "roblox_screenshots_ken_burns"
+    meta["universe_id"] = uid_int
+    meta["bg_source"] = bg_source_str
+    meta["asset_binding"] = asset_binding
+    guard_msg = asset_guard.assert_asset_game_binding(meta, expected_slug=selected["slug"], expected_universe_id=uid_int)
+    print(f"[v10] Asset guard PASS: {guard_msg}")
     (out_dir / "metadata.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
 
     print(f"[v10] Rendered {final_mp4} ({meta['duration_sec']}s, {final_mp4.stat().st_size / 1024:.0f} KB)")
