@@ -46,7 +46,11 @@ jobs:
             reports/game-discovery-latest.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(data): discover trending Roblox games with active codes"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break
+              echo "Push retry $i/3..."
+              sleep 5
+            done
           else
             echo "Keine Änderungen gefunden."
           fi
