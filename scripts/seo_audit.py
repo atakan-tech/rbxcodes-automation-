@@ -20,8 +20,22 @@ REPORT_FILE = ROOT / "data/seo-audit.md"
 LANGUAGES = ("en", "de", "es", "pt", "fr", "tr")
 USER_AGENT = "RBXCodes-SEO-Audit/1.0"
 TIMEOUT = 15
-MAX_PAGES = int(os.getenv("SEO_MAX_PAGES", "500"))
-REQUEST_DELAY = float(os.getenv("SEO_REQUEST_DELAY", "0.5"))
+MAX_PAGES = int(os.getenv("SEO_MAX_PAGES", "250"))
+MAX_INTERNAL_LINKS = int(os.getenv("SEO_MAX_INTERNAL_LINKS", "150"))
+REQUEST_DELAY = float(os.getenv("SEO_REQUEST_DELAY", "0.25"))
+SKIP_LINK_SEGMENTS = (
+    "/api/",
+    "/auth/",
+    "/login",
+    "/account",
+    "/favorites",
+    "/settings",
+    "/offline",
+    "/theme",
+    "/consent",
+    "/newsletter",
+    "/partners/apply",
+)
 
 
 class PageParser(HTMLParser):
@@ -229,23 +243,49 @@ def check_page(url):
     return result
 
 
-def check_internal_links(urls):
-    checked = {}
+def should_skip_internal_link(url):
+    path = urlparse(url).path.lower()
+    if path == "/lang" or path.endswith("/lang"):
+        return True
+    return any(seg in path for seg in SKIP_LINK_SEGMENTS)
+
+
+def check_link_status(url):
+    for method in ("HEAD", "GET"):
+        request = Request(
+            url,
+            method=method,
+            headers={
+                "User-Agent": USER_AGENT,
+                "Accept": "text/html,application/xml;q=0.9,*/*;q=0.8",
+            },
+        )
+        try:
+            with urlopen(request, timeout=TIMEOUT) as response:
+                return response.status
+        except HTTPError as exc:
+            if method == "HEAD" and exc.code in (405, 501):
+                continue
+            return exc.code
+    return 0
+
+
+def check_internal_links(urls, already_checked=None):
+    checked = dict(already_checked or {})
     broken = []
 
-    for url in sorted(urls):
-        if url in checked:
-            continue
+    candidates = [
+        url for url in sorted(urls)
+        if url not in checked and not should_skip_internal_link(url)
+    ][:MAX_INTERNAL_LINKS]
 
+    for url in candidates:
         try:
-            status, _, _ = fetch(url)
+            status = check_link_status(url)
             checked[url] = status
 
             if status >= 400:
                 broken.append((url, status))
-        except HTTPError as exc:
-            checked[url] = exc.code
-            broken.append((url, exc.code))
         except Exception as exc:
             checked[url] = str(exc)
             broken.append((url, str(exc)))
@@ -305,8 +345,9 @@ def main():
     for item in results:
         internal_links.update(item["links"])
 
-    print(f"Prüfe {len(internal_links)} interne Links ...")
-    broken_links = check_internal_links(internal_links)
+    already_checked = {item["url"]: item["status"] for item in results if item["status"] is not None}
+    print(f"Prüfe bis zu {MAX_INTERNAL_LINKS} von {len(internal_links)} internen Links ...")
+    broken_links = check_internal_links(internal_links, already_checked=already_checked)
 
     status_counts = Counter(
         str(item["status"] or item["error"] or "Unbekannt")
