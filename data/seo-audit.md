@@ -1,0 +1,786 @@
+# SEO-Audit
+
+Letzte Prüfung: 2026-12-21 15:00 UTC
+
+## Zusammenfassung
+
+- Geprüfte Seiten: **250**
+- Fehlerhafte Seiten: **98**
+- Defekte interne Links: **97**
+- Fehlende Title-Tags: **98**
+- Fehlende Meta-Descriptions: **98**
+- Fehlende Viewport-Tags: **98**
+- Fehlende Canonical-Tags: **98**
+- Seiten mit fehlenden hreflang-Angaben: **152**
+
+## HTTP-Statusverteilung
+
+- 200: 152
+- 429: 98
+
+## Fehlerhafte Seiten
+
+- https://rbxcodes.online/codes/bubble-gum-simulator-infinity - HTTP 429
+- https://rbxcodes.online/codes/build-a-ball - HTTP 429
+- https://rbxcodes.online/codes/build-a-bank - HTTP 429
+- https://rbxcodes.online/codes/build-a-boat-for-treasure - HTTP 429
+- https://rbxcodes.online/codes/build-a-keyboard - HTTP 429
+- https://rbxcodes.online/codes/build-a-rocket - HTTP 429
+- https://rbxcodes.online/codes/build-a-tower - HTTP 429
+- https://rbxcodes.online/codes/build-an-ai - HTTP 429
+- https://rbxcodes.online/codes/burn-every-pixel - HTTP 429
+- https://rbxcodes.online/codes/cali-shootout - HTTP 429
+- https://rbxcodes.online/codes/car-crushers-2-physics-simulation - HTTP 429
+- https://rbxcodes.online/codes/car-dealership-tycoon - HTTP 429
+- https://rbxcodes.online/codes/car-driving-indonesia - HTTP 429
+- https://rbxcodes.online/codes/catboy-cafe - HTTP 429
+- https://rbxcodes.online/codes/catch-a-monster - HTTP 429
+- https://rbxcodes.online/codes/chessbox - HTTP 429
+- https://rbxcodes.online/codes/chicken-farm - HTTP 429
+- https://rbxcodes.online/codes/chop-a-forest - HTTP 429
+- https://rbxcodes.online/codes/chop-a-tree-and-grow-an-egg - HTTP 429
+- https://rbxcodes.online/codes/climb-and-jump-tower - HTTP 429
+- https://rbxcodes.online/codes/climb-scary-stairs - HTTP 429
+- https://rbxcodes.online/codes/clover-retribution - HTTP 429
+- https://rbxcodes.online/codes/club-roblox-rp - HTTP 429
+- https://rbxcodes.online/codes/collect-all-pets - HTTP 429
+- https://rbxcodes.online/codes/combat-arena - HTTP 429
+- https://rbxcodes.online/codes/combat-warriors - HTTP 429
+- https://rbxcodes.online/codes/command-an-army - HTTP 429
+- https://rbxcodes.online/codes/conquer-the-world-ww2 - HTTP 429
+- https://rbxcodes.online/codes/cookie-playground - HTTP 429
+- https://rbxcodes.online/codes/corsa-legends - HTTP 429
+- https://rbxcodes.online/codes/crazy-8-ball - HTTP 429
+- https://rbxcodes.online/codes/create-swords - HTTP 429
+- https://rbxcodes.online/codes/elemental-magic-arena - HTTP 429
+- https://rbxcodes.online/codes/elemental-ragdoll-simulator - HTTP 429
+- https://rbxcodes.online/codes/emergency-hamburg - HTTP 429
+- https://rbxcodes.online/codes/epic-minigames - HTTP 429
+- https://rbxcodes.online/codes/evade - HTTP 429
+- https://rbxcodes.online/codes/evomon - HTTP 429
+- https://rbxcodes.online/codes/fake-a-player - HTTP 429
+- https://rbxcodes.online/codes/fifa-super-soccer - HTTP 429
+- https://rbxcodes.online/codes/find-the-anomaly - HTTP 429
+- https://rbxcodes.online/codes/fireworks-playground - HTTP 429
+- https://rbxcodes.online/codes/fisch - HTTP 429
+- https://rbxcodes.online/codes/fish-it - HTTP 429
+- https://rbxcodes.online/codes/fishing-master - HTTP 429
+- https://rbxcodes.online/codes/flag-football - HTTP 429
+- https://rbxcodes.online/codes/flood-a-house - HTTP 429
+- https://rbxcodes.online/codes/fold-the-paper - HTTP 429
+- https://rbxcodes.online/codes/football-legends - HTTP 429
+- https://rbxcodes.online/codes/fps - HTTP 429
+- https://rbxcodes.online/codes/freeze-for-ugc - HTTP 429
+- https://rbxcodes.online/codes/fruit-battlegrounds - HTTP 429
+- https://rbxcodes.online/codes/funky-friday - HTTP 429
+- https://rbxcodes.online/codes/gacha-online-rp - HTTP 429
+- https://rbxcodes.online/codes/gakuran - HTTP 429
+- https://rbxcodes.online/codes/garden-tower-defense - HTTP 429
+- https://rbxcodes.online/codes/ghost-driver - HTTP 429
+- https://rbxcodes.online/codes/glorybound - HTTP 429
+- https://rbxcodes.online/codes/go-fishing - HTTP 429
+- https://rbxcodes.online/codes/grand-piece-online - HTTP 429
+- https://rbxcodes.online/codes/greenville-rp-snow-volkswagen - HTTP 429
+- https://rbxcodes.online/codes/grimoires-era - HTTP 429
+- https://rbxcodes.online/codes/grimwilds - HTTP 429
+- https://rbxcodes.online/codes/grow-a-garden - HTTP 429
+- https://rbxcodes.online/codes/grow-every-bite-2 - HTTP 429
+- https://rbxcodes.online/codes/lag-fix-carolina-leaners - HTTP 429
+- https://rbxcodes.online/codes/legends-of-speed - HTTP 429
+- https://rbxcodes.online/codes/link-start - HTTP 429
+- https://rbxcodes.online/codes/magic-school-rp - HTTP 429
+- https://rbxcodes.online/codes/mahjong-with-friends - HTTP 429
+- https://rbxcodes.online/codes/mechs-vs-kaiju-s-ragdoll - HTTP 429
+- https://rbxcodes.online/codes/meme-sea - HTTP 429
+- https://rbxcodes.online/codes/merge-a-nuke - HTTP 429
+- https://rbxcodes.online/codes/midnight-chasers-highway-racing - HTTP 429
+- https://rbxcodes.online/codes/midnight-racing-tokyo - HTTP 429
+- https://rbxcodes.online/codes/military-tycoon - HTTP 429
+- https://rbxcodes.online/codes/mini-war - HTTP 429
+- https://rbxcodes.online/codes/mog-ascension - HTTP 429
+- https://rbxcodes.online/codes/mount-rng - HTTP 429
+- https://rbxcodes.online/codes/mugen - HTTP 429
+- https://rbxcodes.online/codes/multicrew-tank-combat - HTTP 429
+- https://rbxcodes.online/codes/murder-duels - HTTP 429
+- https://rbxcodes.online/codes/muscle-legends - HTTP 429
+- https://rbxcodes.online/codes/my-anime-mine - HTTP 429
+- https://rbxcodes.online/codes/my-avatar - HTTP 429
+- https://rbxcodes.online/codes/naramo-nuclear-plant - HTTP 429
+- https://rbxcodes.online/codes/native-southerner - HTTP 429
+- https://rbxcodes.online/codes/nba-champions-basketball - HTTP 429
+- https://rbxcodes.online/codes/neighbors-1 - HTTP 429
+- https://rbxcodes.online/codes/net-a-fish - HTTP 429
+- https://rbxcodes.online/codes/nfl-universe-football - HTTP 429
+- https://rbxcodes.online/codes/night-with-opah - HTTP 429
+- https://rbxcodes.online/codes/ninja-legends - HTTP 429
+- https://rbxcodes.online/codes/noob-incremental - HTTP 429
+- https://rbxcodes.online/codes/notoriety-a-payday-experience - HTTP 429
+- https://rbxcodes.online/codes/npc-or-die - HTTP 429
+- https://rbxcodes.online/codes/obby-but-you-get-tinier-every-stage - HTTP 429
+- https://rbxcodes.online/codes/operation-z-day - HTTP 429
+
+## Defekte interne Links
+
+- https://rbxcodes.online/codes/adopt-me - HTTP 429
+- https://rbxcodes.online/codes/assassin-holidays - HTTP 429
+- https://rbxcodes.online/codes/be-a-soccer-star - HTTP 429
+- https://rbxcodes.online/codes/brookhaven-rp - HTTP 429
+- https://rbxcodes.online/codes/build-an-engine - HTTP 429
+- https://rbxcodes.online/codes/car-duels - HTTP 429
+- https://rbxcodes.online/codes/cluck-or-hide - HTTP 429
+- https://rbxcodes.online/codes/destruction-sandbox - HTTP 429
+- https://rbxcodes.online/codes/draw-to-score - HTTP 429
+- https://rbxcodes.online/codes/drink-the-ocean - HTTP 429
+- https://rbxcodes.online/codes/horror-one-block-but-anime - HTTP 429
+- https://rbxcodes.online/codes/jump-for-cases - HTTP 429
+- https://rbxcodes.online/codes/knife-throw-for-animals - HTTP 429
+- https://rbxcodes.online/codes/momo-city - HTTP 429
+- https://rbxcodes.online/codes/murder-mystery-2 - HTTP 429
+- https://rbxcodes.online/codes/my-kpop-store - HTTP 429
+- https://rbxcodes.online/codes/ragdoll-spawner - HTTP 429
+- https://rbxcodes.online/codes/realistic-ice-fishing - HTTP 429
+- https://rbxcodes.online/codes/restaurant-tycoon-3 - HTTP 429
+- https://rbxcodes.online/codes/rivals - HTTP 429
+- https://rbxcodes.online/codes/river-hunter - HTTP 429
+- https://rbxcodes.online/codes/ro-cam - HTTP 429
+- https://rbxcodes.online/codes/road-to-area-51 - HTTP 429
+- https://rbxcodes.online/codes/roanoke-va-driving-rp - HTTP 429
+- https://rbxcodes.online/codes/roll-army-to-fight - HTTP 429
+- https://rbxcodes.online/codes/run-a-panaderia - HTTP 429
+- https://rbxcodes.online/codes/run-a-restaurant - HTTP 429
+- https://rbxcodes.online/codes/samurai-duels - HTTP 429
+- https://rbxcodes.online/codes/san-diego-roleplay - HTTP 429
+- https://rbxcodes.online/codes/shindo-life - HTTP 429
+- https://rbxcodes.online/codes/shoot-arrows-for-animals - HTTP 429
+- https://rbxcodes.online/codes/simple-drift - HTTP 429
+- https://rbxcodes.online/codes/survive-your-ideas - HTTP 429
+- https://rbxcodes.online/codes/survive-zombie-arena - HTTP 429
+- https://rbxcodes.online/codes/technical-ragdoll-mma - HTTP 429
+- https://rbxcodes.online/codes/the-floor-is-lava - HTTP 429
+- https://rbxcodes.online/codes/the-forge - HTTP 429
+- https://rbxcodes.online/codes/the-last-train - HTTP 429
+- https://rbxcodes.online/codes/the-mimic - HTTP 429
+- https://rbxcodes.online/codes/the-strongest-battlegrounds - HTTP 429
+- https://rbxcodes.online/codes/throw-a-friend-for-monsters - HTTP 429
+- https://rbxcodes.online/codes/throw-an-egg-into-space - HTTP 429
+- https://rbxcodes.online/codes/throw-food-for-baddies - HTTP 429
+- https://rbxcodes.online/codes/tiny-snipers - HTTP 429
+- https://rbxcodes.online/codes/toilet-tower-defense - HTTP 429
+- https://rbxcodes.online/codes/tower-defense-simulator - HTTP 429
+- https://rbxcodes.online/codes/tower-defense-x-beta - HTTP 429
+- https://rbxcodes.online/codes/towing-x-limited-update-drag-drive-simulator - HTTP 429
+- https://rbxcodes.online/codes/tr-legacy - HTTP 429
+- https://rbxcodes.online/codes/track-and-field-dreams-college - HTTP 429
+- https://rbxcodes.online/codes/turbo-soccer - HTTP 429
+- https://rbxcodes.online/codes/uhnne-fair-loomian-legacy - HTTP 429
+- https://rbxcodes.online/codes/untitled-boxing-game - HTTP 429
+- https://rbxcodes.online/codes/untitled-wheelie-game-stark - HTTP 429
+- https://rbxcodes.online/codes/update-west-malaysia-driving - HTTP 429
+- https://rbxcodes.online/codes/valet-tycoon - HTTP 429
+- https://rbxcodes.online/codes/varo-pvp - HTTP 429
+- https://rbxcodes.online/codes/volleyball-legends - HTTP 429
+- https://rbxcodes.online/codes/voxel-wars - HTTP 429
+- https://rbxcodes.online/codes/war-tycoon - HTTP 429
+- https://rbxcodes.online/codes/weak-legacy-2 - HTTP 429
+- https://rbxcodes.online/codes/welcome-to-bloxburg - HTTP 429
+- https://rbxcodes.online/codes/winter-update-traffic-young-street-ontario - HTTP 429
+- https://rbxcodes.online/codes/world-of-stands - HTTP 429
+- https://rbxcodes.online/decals/pets - HTTP 429
+- https://rbxcodes.online/decals/preppy - HTTP 429
+- https://rbxcodes.online/decals/retro - HTTP 429
+- https://rbxcodes.online/decals/scifi - HTTP 429
+- https://rbxcodes.online/decals/signs - HTTP 429
+- https://rbxcodes.online/decals/sports - HTTP 429
+- https://rbxcodes.online/decals/stars - HTTP 429
+- https://rbxcodes.online/decals/y2k - HTTP 429
+- https://rbxcodes.online/extension - HTTP 429
+- https://rbxcodes.online/free-items - HTTP 429
+- https://rbxcodes.online/game-codes - HTTP 429
+- https://rbxcodes.online/genres - HTTP 429
+- https://rbxcodes.online/genres/action - HTTP 429
+- https://rbxcodes.online/genres/adventure - HTTP 429
+- https://rbxcodes.online/genres/party-and-casual - HTTP 429
+- https://rbxcodes.online/genres/roleplay-and-avatar-sim - HTTP 429
+- https://rbxcodes.online/genres/rpg - HTTP 429
+- https://rbxcodes.online/genres/shooter - HTTP 429
+- https://rbxcodes.online/genres/simulation - HTTP 429
+- https://rbxcodes.online/genres/social - HTTP 429
+- https://rbxcodes.online/genres/sports-and-racing - HTTP 429
+- https://rbxcodes.online/genres/survival - HTTP 429
+- https://rbxcodes.online/glossary - HTTP 429
+- https://rbxcodes.online/guides - HTTP 429
+- https://rbxcodes.online/guides/codes-not-working - HTTP 429
+- https://rbxcodes.online/guides/game/1-gun-forge - HTTP 429
+- https://rbxcodes.online/guides/game/1-keyboard-tube-slide - HTTP 429
+- https://rbxcodes.online/guides/game/1-samurai-adventure - HTTP 429
+- https://rbxcodes.online/guides/game/1-speed-keyboard-escape-candy-and-chocolate - HTTP 429
+- https://rbxcodes.online/guides/game/1-venom-evolution - HTTP 429
+- https://rbxcodes.online/guides/game/100-days-at-sea - HTTP 429
+- https://rbxcodes.online/guides/game/100-miles-down-the-river - HTTP 429
+- https://rbxcodes.online/guides/game/99-nights-in-the-forest - HTTP 429
+
+## Fehlende Title-Tags
+
+- https://rbxcodes.online/codes/bubble-gum-simulator-infinity
+- https://rbxcodes.online/codes/build-a-ball
+- https://rbxcodes.online/codes/build-a-bank
+- https://rbxcodes.online/codes/build-a-boat-for-treasure
+- https://rbxcodes.online/codes/build-a-keyboard
+- https://rbxcodes.online/codes/build-a-rocket
+- https://rbxcodes.online/codes/build-a-tower
+- https://rbxcodes.online/codes/build-an-ai
+- https://rbxcodes.online/codes/burn-every-pixel
+- https://rbxcodes.online/codes/cali-shootout
+- https://rbxcodes.online/codes/car-crushers-2-physics-simulation
+- https://rbxcodes.online/codes/car-dealership-tycoon
+- https://rbxcodes.online/codes/car-driving-indonesia
+- https://rbxcodes.online/codes/catboy-cafe
+- https://rbxcodes.online/codes/catch-a-monster
+- https://rbxcodes.online/codes/chessbox
+- https://rbxcodes.online/codes/chicken-farm
+- https://rbxcodes.online/codes/chop-a-forest
+- https://rbxcodes.online/codes/chop-a-tree-and-grow-an-egg
+- https://rbxcodes.online/codes/climb-and-jump-tower
+- https://rbxcodes.online/codes/climb-scary-stairs
+- https://rbxcodes.online/codes/clover-retribution
+- https://rbxcodes.online/codes/club-roblox-rp
+- https://rbxcodes.online/codes/collect-all-pets
+- https://rbxcodes.online/codes/combat-arena
+- https://rbxcodes.online/codes/combat-warriors
+- https://rbxcodes.online/codes/command-an-army
+- https://rbxcodes.online/codes/conquer-the-world-ww2
+- https://rbxcodes.online/codes/cookie-playground
+- https://rbxcodes.online/codes/corsa-legends
+- https://rbxcodes.online/codes/crazy-8-ball
+- https://rbxcodes.online/codes/create-swords
+- https://rbxcodes.online/codes/elemental-magic-arena
+- https://rbxcodes.online/codes/elemental-ragdoll-simulator
+- https://rbxcodes.online/codes/emergency-hamburg
+- https://rbxcodes.online/codes/epic-minigames
+- https://rbxcodes.online/codes/evade
+- https://rbxcodes.online/codes/evomon
+- https://rbxcodes.online/codes/fake-a-player
+- https://rbxcodes.online/codes/fifa-super-soccer
+- https://rbxcodes.online/codes/find-the-anomaly
+- https://rbxcodes.online/codes/fireworks-playground
+- https://rbxcodes.online/codes/fisch
+- https://rbxcodes.online/codes/fish-it
+- https://rbxcodes.online/codes/fishing-master
+- https://rbxcodes.online/codes/flag-football
+- https://rbxcodes.online/codes/flood-a-house
+- https://rbxcodes.online/codes/fold-the-paper
+- https://rbxcodes.online/codes/football-legends
+- https://rbxcodes.online/codes/fps
+- https://rbxcodes.online/codes/freeze-for-ugc
+- https://rbxcodes.online/codes/fruit-battlegrounds
+- https://rbxcodes.online/codes/funky-friday
+- https://rbxcodes.online/codes/gacha-online-rp
+- https://rbxcodes.online/codes/gakuran
+- https://rbxcodes.online/codes/garden-tower-defense
+- https://rbxcodes.online/codes/ghost-driver
+- https://rbxcodes.online/codes/glorybound
+- https://rbxcodes.online/codes/go-fishing
+- https://rbxcodes.online/codes/grand-piece-online
+- https://rbxcodes.online/codes/greenville-rp-snow-volkswagen
+- https://rbxcodes.online/codes/grimoires-era
+- https://rbxcodes.online/codes/grimwilds
+- https://rbxcodes.online/codes/grow-a-garden
+- https://rbxcodes.online/codes/grow-every-bite-2
+- https://rbxcodes.online/codes/lag-fix-carolina-leaners
+- https://rbxcodes.online/codes/legends-of-speed
+- https://rbxcodes.online/codes/link-start
+- https://rbxcodes.online/codes/magic-school-rp
+- https://rbxcodes.online/codes/mahjong-with-friends
+- https://rbxcodes.online/codes/mechs-vs-kaiju-s-ragdoll
+- https://rbxcodes.online/codes/meme-sea
+- https://rbxcodes.online/codes/merge-a-nuke
+- https://rbxcodes.online/codes/midnight-chasers-highway-racing
+- https://rbxcodes.online/codes/midnight-racing-tokyo
+- https://rbxcodes.online/codes/military-tycoon
+- https://rbxcodes.online/codes/mini-war
+- https://rbxcodes.online/codes/mog-ascension
+- https://rbxcodes.online/codes/mount-rng
+- https://rbxcodes.online/codes/mugen
+- https://rbxcodes.online/codes/multicrew-tank-combat
+- https://rbxcodes.online/codes/murder-duels
+- https://rbxcodes.online/codes/muscle-legends
+- https://rbxcodes.online/codes/my-anime-mine
+- https://rbxcodes.online/codes/my-avatar
+- https://rbxcodes.online/codes/naramo-nuclear-plant
+- https://rbxcodes.online/codes/native-southerner
+- https://rbxcodes.online/codes/nba-champions-basketball
+- https://rbxcodes.online/codes/neighbors-1
+- https://rbxcodes.online/codes/net-a-fish
+- https://rbxcodes.online/codes/nfl-universe-football
+- https://rbxcodes.online/codes/night-with-opah
+- https://rbxcodes.online/codes/ninja-legends
+- https://rbxcodes.online/codes/noob-incremental
+- https://rbxcodes.online/codes/notoriety-a-payday-experience
+- https://rbxcodes.online/codes/npc-or-die
+- https://rbxcodes.online/codes/obby-but-you-get-tinier-every-stage
+- https://rbxcodes.online/codes/operation-z-day
+
+## Fehlende Meta-Descriptions
+
+- https://rbxcodes.online/codes/bubble-gum-simulator-infinity
+- https://rbxcodes.online/codes/build-a-ball
+- https://rbxcodes.online/codes/build-a-bank
+- https://rbxcodes.online/codes/build-a-boat-for-treasure
+- https://rbxcodes.online/codes/build-a-keyboard
+- https://rbxcodes.online/codes/build-a-rocket
+- https://rbxcodes.online/codes/build-a-tower
+- https://rbxcodes.online/codes/build-an-ai
+- https://rbxcodes.online/codes/burn-every-pixel
+- https://rbxcodes.online/codes/cali-shootout
+- https://rbxcodes.online/codes/car-crushers-2-physics-simulation
+- https://rbxcodes.online/codes/car-dealership-tycoon
+- https://rbxcodes.online/codes/car-driving-indonesia
+- https://rbxcodes.online/codes/catboy-cafe
+- https://rbxcodes.online/codes/catch-a-monster
+- https://rbxcodes.online/codes/chessbox
+- https://rbxcodes.online/codes/chicken-farm
+- https://rbxcodes.online/codes/chop-a-forest
+- https://rbxcodes.online/codes/chop-a-tree-and-grow-an-egg
+- https://rbxcodes.online/codes/climb-and-jump-tower
+- https://rbxcodes.online/codes/climb-scary-stairs
+- https://rbxcodes.online/codes/clover-retribution
+- https://rbxcodes.online/codes/club-roblox-rp
+- https://rbxcodes.online/codes/collect-all-pets
+- https://rbxcodes.online/codes/combat-arena
+- https://rbxcodes.online/codes/combat-warriors
+- https://rbxcodes.online/codes/command-an-army
+- https://rbxcodes.online/codes/conquer-the-world-ww2
+- https://rbxcodes.online/codes/cookie-playground
+- https://rbxcodes.online/codes/corsa-legends
+- https://rbxcodes.online/codes/crazy-8-ball
+- https://rbxcodes.online/codes/create-swords
+- https://rbxcodes.online/codes/elemental-magic-arena
+- https://rbxcodes.online/codes/elemental-ragdoll-simulator
+- https://rbxcodes.online/codes/emergency-hamburg
+- https://rbxcodes.online/codes/epic-minigames
+- https://rbxcodes.online/codes/evade
+- https://rbxcodes.online/codes/evomon
+- https://rbxcodes.online/codes/fake-a-player
+- https://rbxcodes.online/codes/fifa-super-soccer
+- https://rbxcodes.online/codes/find-the-anomaly
+- https://rbxcodes.online/codes/fireworks-playground
+- https://rbxcodes.online/codes/fisch
+- https://rbxcodes.online/codes/fish-it
+- https://rbxcodes.online/codes/fishing-master
+- https://rbxcodes.online/codes/flag-football
+- https://rbxcodes.online/codes/flood-a-house
+- https://rbxcodes.online/codes/fold-the-paper
+- https://rbxcodes.online/codes/football-legends
+- https://rbxcodes.online/codes/fps
+- https://rbxcodes.online/codes/freeze-for-ugc
+- https://rbxcodes.online/codes/fruit-battlegrounds
+- https://rbxcodes.online/codes/funky-friday
+- https://rbxcodes.online/codes/gacha-online-rp
+- https://rbxcodes.online/codes/gakuran
+- https://rbxcodes.online/codes/garden-tower-defense
+- https://rbxcodes.online/codes/ghost-driver
+- https://rbxcodes.online/codes/glorybound
+- https://rbxcodes.online/codes/go-fishing
+- https://rbxcodes.online/codes/grand-piece-online
+- https://rbxcodes.online/codes/greenville-rp-snow-volkswagen
+- https://rbxcodes.online/codes/grimoires-era
+- https://rbxcodes.online/codes/grimwilds
+- https://rbxcodes.online/codes/grow-a-garden
+- https://rbxcodes.online/codes/grow-every-bite-2
+- https://rbxcodes.online/codes/lag-fix-carolina-leaners
+- https://rbxcodes.online/codes/legends-of-speed
+- https://rbxcodes.online/codes/link-start
+- https://rbxcodes.online/codes/magic-school-rp
+- https://rbxcodes.online/codes/mahjong-with-friends
+- https://rbxcodes.online/codes/mechs-vs-kaiju-s-ragdoll
+- https://rbxcodes.online/codes/meme-sea
+- https://rbxcodes.online/codes/merge-a-nuke
+- https://rbxcodes.online/codes/midnight-chasers-highway-racing
+- https://rbxcodes.online/codes/midnight-racing-tokyo
+- https://rbxcodes.online/codes/military-tycoon
+- https://rbxcodes.online/codes/mini-war
+- https://rbxcodes.online/codes/mog-ascension
+- https://rbxcodes.online/codes/mount-rng
+- https://rbxcodes.online/codes/mugen
+- https://rbxcodes.online/codes/multicrew-tank-combat
+- https://rbxcodes.online/codes/murder-duels
+- https://rbxcodes.online/codes/muscle-legends
+- https://rbxcodes.online/codes/my-anime-mine
+- https://rbxcodes.online/codes/my-avatar
+- https://rbxcodes.online/codes/naramo-nuclear-plant
+- https://rbxcodes.online/codes/native-southerner
+- https://rbxcodes.online/codes/nba-champions-basketball
+- https://rbxcodes.online/codes/neighbors-1
+- https://rbxcodes.online/codes/net-a-fish
+- https://rbxcodes.online/codes/nfl-universe-football
+- https://rbxcodes.online/codes/night-with-opah
+- https://rbxcodes.online/codes/ninja-legends
+- https://rbxcodes.online/codes/noob-incremental
+- https://rbxcodes.online/codes/notoriety-a-payday-experience
+- https://rbxcodes.online/codes/npc-or-die
+- https://rbxcodes.online/codes/obby-but-you-get-tinier-every-stage
+- https://rbxcodes.online/codes/operation-z-day
+
+## Fehlende Viewport-Tags
+
+- https://rbxcodes.online/codes/bubble-gum-simulator-infinity
+- https://rbxcodes.online/codes/build-a-ball
+- https://rbxcodes.online/codes/build-a-bank
+- https://rbxcodes.online/codes/build-a-boat-for-treasure
+- https://rbxcodes.online/codes/build-a-keyboard
+- https://rbxcodes.online/codes/build-a-rocket
+- https://rbxcodes.online/codes/build-a-tower
+- https://rbxcodes.online/codes/build-an-ai
+- https://rbxcodes.online/codes/burn-every-pixel
+- https://rbxcodes.online/codes/cali-shootout
+- https://rbxcodes.online/codes/car-crushers-2-physics-simulation
+- https://rbxcodes.online/codes/car-dealership-tycoon
+- https://rbxcodes.online/codes/car-driving-indonesia
+- https://rbxcodes.online/codes/catboy-cafe
+- https://rbxcodes.online/codes/catch-a-monster
+- https://rbxcodes.online/codes/chessbox
+- https://rbxcodes.online/codes/chicken-farm
+- https://rbxcodes.online/codes/chop-a-forest
+- https://rbxcodes.online/codes/chop-a-tree-and-grow-an-egg
+- https://rbxcodes.online/codes/climb-and-jump-tower
+- https://rbxcodes.online/codes/climb-scary-stairs
+- https://rbxcodes.online/codes/clover-retribution
+- https://rbxcodes.online/codes/club-roblox-rp
+- https://rbxcodes.online/codes/collect-all-pets
+- https://rbxcodes.online/codes/combat-arena
+- https://rbxcodes.online/codes/combat-warriors
+- https://rbxcodes.online/codes/command-an-army
+- https://rbxcodes.online/codes/conquer-the-world-ww2
+- https://rbxcodes.online/codes/cookie-playground
+- https://rbxcodes.online/codes/corsa-legends
+- https://rbxcodes.online/codes/crazy-8-ball
+- https://rbxcodes.online/codes/create-swords
+- https://rbxcodes.online/codes/elemental-magic-arena
+- https://rbxcodes.online/codes/elemental-ragdoll-simulator
+- https://rbxcodes.online/codes/emergency-hamburg
+- https://rbxcodes.online/codes/epic-minigames
+- https://rbxcodes.online/codes/evade
+- https://rbxcodes.online/codes/evomon
+- https://rbxcodes.online/codes/fake-a-player
+- https://rbxcodes.online/codes/fifa-super-soccer
+- https://rbxcodes.online/codes/find-the-anomaly
+- https://rbxcodes.online/codes/fireworks-playground
+- https://rbxcodes.online/codes/fisch
+- https://rbxcodes.online/codes/fish-it
+- https://rbxcodes.online/codes/fishing-master
+- https://rbxcodes.online/codes/flag-football
+- https://rbxcodes.online/codes/flood-a-house
+- https://rbxcodes.online/codes/fold-the-paper
+- https://rbxcodes.online/codes/football-legends
+- https://rbxcodes.online/codes/fps
+- https://rbxcodes.online/codes/freeze-for-ugc
+- https://rbxcodes.online/codes/fruit-battlegrounds
+- https://rbxcodes.online/codes/funky-friday
+- https://rbxcodes.online/codes/gacha-online-rp
+- https://rbxcodes.online/codes/gakuran
+- https://rbxcodes.online/codes/garden-tower-defense
+- https://rbxcodes.online/codes/ghost-driver
+- https://rbxcodes.online/codes/glorybound
+- https://rbxcodes.online/codes/go-fishing
+- https://rbxcodes.online/codes/grand-piece-online
+- https://rbxcodes.online/codes/greenville-rp-snow-volkswagen
+- https://rbxcodes.online/codes/grimoires-era
+- https://rbxcodes.online/codes/grimwilds
+- https://rbxcodes.online/codes/grow-a-garden
+- https://rbxcodes.online/codes/grow-every-bite-2
+- https://rbxcodes.online/codes/lag-fix-carolina-leaners
+- https://rbxcodes.online/codes/legends-of-speed
+- https://rbxcodes.online/codes/link-start
+- https://rbxcodes.online/codes/magic-school-rp
+- https://rbxcodes.online/codes/mahjong-with-friends
+- https://rbxcodes.online/codes/mechs-vs-kaiju-s-ragdoll
+- https://rbxcodes.online/codes/meme-sea
+- https://rbxcodes.online/codes/merge-a-nuke
+- https://rbxcodes.online/codes/midnight-chasers-highway-racing
+- https://rbxcodes.online/codes/midnight-racing-tokyo
+- https://rbxcodes.online/codes/military-tycoon
+- https://rbxcodes.online/codes/mini-war
+- https://rbxcodes.online/codes/mog-ascension
+- https://rbxcodes.online/codes/mount-rng
+- https://rbxcodes.online/codes/mugen
+- https://rbxcodes.online/codes/multicrew-tank-combat
+- https://rbxcodes.online/codes/murder-duels
+- https://rbxcodes.online/codes/muscle-legends
+- https://rbxcodes.online/codes/my-anime-mine
+- https://rbxcodes.online/codes/my-avatar
+- https://rbxcodes.online/codes/naramo-nuclear-plant
+- https://rbxcodes.online/codes/native-southerner
+- https://rbxcodes.online/codes/nba-champions-basketball
+- https://rbxcodes.online/codes/neighbors-1
+- https://rbxcodes.online/codes/net-a-fish
+- https://rbxcodes.online/codes/nfl-universe-football
+- https://rbxcodes.online/codes/night-with-opah
+- https://rbxcodes.online/codes/ninja-legends
+- https://rbxcodes.online/codes/noob-incremental
+- https://rbxcodes.online/codes/notoriety-a-payday-experience
+- https://rbxcodes.online/codes/npc-or-die
+- https://rbxcodes.online/codes/obby-but-you-get-tinier-every-stage
+- https://rbxcodes.online/codes/operation-z-day
+
+## Fehlende Canonical-Tags
+
+- https://rbxcodes.online/codes/bubble-gum-simulator-infinity
+- https://rbxcodes.online/codes/build-a-ball
+- https://rbxcodes.online/codes/build-a-bank
+- https://rbxcodes.online/codes/build-a-boat-for-treasure
+- https://rbxcodes.online/codes/build-a-keyboard
+- https://rbxcodes.online/codes/build-a-rocket
+- https://rbxcodes.online/codes/build-a-tower
+- https://rbxcodes.online/codes/build-an-ai
+- https://rbxcodes.online/codes/burn-every-pixel
+- https://rbxcodes.online/codes/cali-shootout
+- https://rbxcodes.online/codes/car-crushers-2-physics-simulation
+- https://rbxcodes.online/codes/car-dealership-tycoon
+- https://rbxcodes.online/codes/car-driving-indonesia
+- https://rbxcodes.online/codes/catboy-cafe
+- https://rbxcodes.online/codes/catch-a-monster
+- https://rbxcodes.online/codes/chessbox
+- https://rbxcodes.online/codes/chicken-farm
+- https://rbxcodes.online/codes/chop-a-forest
+- https://rbxcodes.online/codes/chop-a-tree-and-grow-an-egg
+- https://rbxcodes.online/codes/climb-and-jump-tower
+- https://rbxcodes.online/codes/climb-scary-stairs
+- https://rbxcodes.online/codes/clover-retribution
+- https://rbxcodes.online/codes/club-roblox-rp
+- https://rbxcodes.online/codes/collect-all-pets
+- https://rbxcodes.online/codes/combat-arena
+- https://rbxcodes.online/codes/combat-warriors
+- https://rbxcodes.online/codes/command-an-army
+- https://rbxcodes.online/codes/conquer-the-world-ww2
+- https://rbxcodes.online/codes/cookie-playground
+- https://rbxcodes.online/codes/corsa-legends
+- https://rbxcodes.online/codes/crazy-8-ball
+- https://rbxcodes.online/codes/create-swords
+- https://rbxcodes.online/codes/elemental-magic-arena
+- https://rbxcodes.online/codes/elemental-ragdoll-simulator
+- https://rbxcodes.online/codes/emergency-hamburg
+- https://rbxcodes.online/codes/epic-minigames
+- https://rbxcodes.online/codes/evade
+- https://rbxcodes.online/codes/evomon
+- https://rbxcodes.online/codes/fake-a-player
+- https://rbxcodes.online/codes/fifa-super-soccer
+- https://rbxcodes.online/codes/find-the-anomaly
+- https://rbxcodes.online/codes/fireworks-playground
+- https://rbxcodes.online/codes/fisch
+- https://rbxcodes.online/codes/fish-it
+- https://rbxcodes.online/codes/fishing-master
+- https://rbxcodes.online/codes/flag-football
+- https://rbxcodes.online/codes/flood-a-house
+- https://rbxcodes.online/codes/fold-the-paper
+- https://rbxcodes.online/codes/football-legends
+- https://rbxcodes.online/codes/fps
+- https://rbxcodes.online/codes/freeze-for-ugc
+- https://rbxcodes.online/codes/fruit-battlegrounds
+- https://rbxcodes.online/codes/funky-friday
+- https://rbxcodes.online/codes/gacha-online-rp
+- https://rbxcodes.online/codes/gakuran
+- https://rbxcodes.online/codes/garden-tower-defense
+- https://rbxcodes.online/codes/ghost-driver
+- https://rbxcodes.online/codes/glorybound
+- https://rbxcodes.online/codes/go-fishing
+- https://rbxcodes.online/codes/grand-piece-online
+- https://rbxcodes.online/codes/greenville-rp-snow-volkswagen
+- https://rbxcodes.online/codes/grimoires-era
+- https://rbxcodes.online/codes/grimwilds
+- https://rbxcodes.online/codes/grow-a-garden
+- https://rbxcodes.online/codes/grow-every-bite-2
+- https://rbxcodes.online/codes/lag-fix-carolina-leaners
+- https://rbxcodes.online/codes/legends-of-speed
+- https://rbxcodes.online/codes/link-start
+- https://rbxcodes.online/codes/magic-school-rp
+- https://rbxcodes.online/codes/mahjong-with-friends
+- https://rbxcodes.online/codes/mechs-vs-kaiju-s-ragdoll
+- https://rbxcodes.online/codes/meme-sea
+- https://rbxcodes.online/codes/merge-a-nuke
+- https://rbxcodes.online/codes/midnight-chasers-highway-racing
+- https://rbxcodes.online/codes/midnight-racing-tokyo
+- https://rbxcodes.online/codes/military-tycoon
+- https://rbxcodes.online/codes/mini-war
+- https://rbxcodes.online/codes/mog-ascension
+- https://rbxcodes.online/codes/mount-rng
+- https://rbxcodes.online/codes/mugen
+- https://rbxcodes.online/codes/multicrew-tank-combat
+- https://rbxcodes.online/codes/murder-duels
+- https://rbxcodes.online/codes/muscle-legends
+- https://rbxcodes.online/codes/my-anime-mine
+- https://rbxcodes.online/codes/my-avatar
+- https://rbxcodes.online/codes/naramo-nuclear-plant
+- https://rbxcodes.online/codes/native-southerner
+- https://rbxcodes.online/codes/nba-champions-basketball
+- https://rbxcodes.online/codes/neighbors-1
+- https://rbxcodes.online/codes/net-a-fish
+- https://rbxcodes.online/codes/nfl-universe-football
+- https://rbxcodes.online/codes/night-with-opah
+- https://rbxcodes.online/codes/ninja-legends
+- https://rbxcodes.online/codes/noob-incremental
+- https://rbxcodes.online/codes/notoriety-a-payday-experience
+- https://rbxcodes.online/codes/npc-or-die
+- https://rbxcodes.online/codes/obby-but-you-get-tinier-every-stage
+- https://rbxcodes.online/codes/operation-z-day
+
+## Fehlende hreflang-Angaben
+
+- https://rbxcodes.online/ - fehlt: pt
+- https://rbxcodes.online/about - fehlt: pt
+- https://rbxcodes.online/advertise - fehlt: pt
+- https://rbxcodes.online/best - fehlt: pt
+- https://rbxcodes.online/codes/1-gun-forge - fehlt: pt
+- https://rbxcodes.online/codes/1-keyboard-tube-slide - fehlt: pt
+- https://rbxcodes.online/codes/1-samurai-adventure - fehlt: pt
+- https://rbxcodes.online/codes/1-speed-keyboard-escape-candy-and-chocolate - fehlt: pt
+- https://rbxcodes.online/codes/1-venom-evolution - fehlt: pt
+- https://rbxcodes.online/codes/100-days-at-sea - fehlt: pt
+- https://rbxcodes.online/codes/100-miles-down-the-river - fehlt: pt
+- https://rbxcodes.online/codes/99-nights-in-the-forest - fehlt: pt
+- https://rbxcodes.online/codes/a-bizarre-run - fehlt: pt
+- https://rbxcodes.online/codes/adventure-time-rpg - fehlt: pt
+- https://rbxcodes.online/codes/all-star-tower-defense - fehlt: pt
+- https://rbxcodes.online/codes/an-unordinary-campaign - fehlt: pt
+- https://rbxcodes.online/codes/anime-adventures - fehlt: pt
+- https://rbxcodes.online/codes/anime-astral-simulator - fehlt: pt
+- https://rbxcodes.online/codes/anime-breaker - fehlt: pt
+- https://rbxcodes.online/codes/anime-card-collection - fehlt: pt
+- https://rbxcodes.online/codes/anime-card-farm - fehlt: pt
+- https://rbxcodes.online/codes/anime-cards-x - fehlt: pt
+- https://rbxcodes.online/codes/anime-crusaders-x - fehlt: pt
+- https://rbxcodes.online/codes/anime-dimensions - fehlt: pt
+- https://rbxcodes.online/codes/anime-expeditions - fehlt: pt
+- https://rbxcodes.online/codes/anime-fighters - fehlt: pt
+- https://rbxcodes.online/codes/anime-fighting-simulator - fehlt: pt
+- https://rbxcodes.online/codes/anime-final-quest - fehlt: pt
+- https://rbxcodes.online/codes/anime-guardians-x-time-chamber - fehlt: pt
+- https://rbxcodes.online/codes/anime-last-stand - fehlt: pt
+- https://rbxcodes.online/codes/anime-nexus-rng-jojo-update - fehlt: pt
+- https://rbxcodes.online/codes/anime-pixel-defense - fehlt: pt
+- https://rbxcodes.online/codes/anime-pixel-legends - fehlt: pt
+- https://rbxcodes.online/codes/anime-reborn - fehlt: pt
+- https://rbxcodes.online/codes/anime-warlords-simulator - fehlt: pt
+- https://rbxcodes.online/codes/anime-zero - fehlt: pt
+- https://rbxcodes.online/codes/animemon - fehlt: pt
+- https://rbxcodes.online/codes/animon - fehlt: pt
+- https://rbxcodes.online/codes/arise-crossover - fehlt: pt
+- https://rbxcodes.online/codes/arm-wrestle-simulator - fehlt: pt
+- https://rbxcodes.online/codes/arsenal - fehlt: pt
+- https://rbxcodes.online/codes/asylum-life - fehlt: pt
+- https://rbxcodes.online/codes/attack-on-titan-revolution - fehlt: pt
+- https://rbxcodes.online/codes/azure-latch - fehlt: pt
+- https://rbxcodes.online/codes/backseat-rally - fehlt: pt
+- https://rbxcodes.online/codes/baddies - fehlt: pt
+- https://rbxcodes.online/codes/banana-eats - fehlt: pt
+- https://rbxcodes.online/codes/basketball-duels - fehlt: pt
+- https://rbxcodes.online/codes/basketball-legends - fehlt: pt
+- https://rbxcodes.online/codes/basketball-zero - fehlt: pt
+- https://rbxcodes.online/codes/be-venom-for-animals - fehlt: pt
+- https://rbxcodes.online/codes/beatball - fehlt: pt
+- https://rbxcodes.online/codes/bed-brawl - fehlt: pt
+- https://rbxcodes.online/codes/bee-swarm-simulator - fehlt: pt
+- https://rbxcodes.online/codes/berry-avenue-rp - fehlt: pt
+- https://rbxcodes.online/codes/betta-fish-tycoon - fehlt: pt
+- https://rbxcodes.online/codes/bey-rivals - fehlt: pt
+- https://rbxcodes.online/codes/bike-engine - fehlt: pt
+- https://rbxcodes.online/codes/blade-ball - fehlt: pt
+- https://rbxcodes.online/codes/blockspin - fehlt: pt
+- https://rbxcodes.online/codes/bloodlines - fehlt: pt
+- https://rbxcodes.online/codes/blox-fruits - fehlt: pt
+- https://rbxcodes.online/codes/bloxng - fehlt: pt
+- https://rbxcodes.online/codes/bloxstrike - fehlt: pt
+- https://rbxcodes.online/codes/blue-lock-farm - fehlt: pt
+- https://rbxcodes.online/codes/blue-lock-rivals - fehlt: pt
+- https://rbxcodes.online/codes/boxing-beta - fehlt: pt
+- https://rbxcodes.online/codes/brainrot-evolution - fehlt: pt
+- https://rbxcodes.online/codes/break-apart-mech-battles - fehlt: pt
+- https://rbxcodes.online/codes/bridge-battles - fehlt: pt
+- https://rbxcodes.online/codes/creatures-of-sonaria-survive-kaiju-animals - fehlt: pt
+- https://rbxcodes.online/codes/criminal-simulator - fehlt: pt
+- https://rbxcodes.online/codes/criminality - fehlt: pt
+- https://rbxcodes.online/codes/da-hood - fehlt: pt
+- https://rbxcodes.online/codes/dandy-s-world - fehlt: pt
+- https://rbxcodes.online/codes/death-ball - fehlt: pt
+- https://rbxcodes.online/codes/death-in-the-box - fehlt: pt
+- https://rbxcodes.online/codes/decorate-a-cake - fehlt: pt
+- https://rbxcodes.online/codes/deep-fishing - fehlt: pt
+- https://rbxcodes.online/codes/defeat-anime-rng - fehlt: pt
+- https://rbxcodes.online/codes/defeat-ragdolls-for-powers - fehlt: pt
+- https://rbxcodes.online/codes/depth-incremental - fehlt: pt
+- https://rbxcodes.online/codes/diesel-n-steel - fehlt: pt
+- https://rbxcodes.online/codes/don-t-brake - fehlt: pt
+- https://rbxcodes.online/codes/doors - fehlt: pt
+- https://rbxcodes.online/codes/drag-an-egg - fehlt: pt
+- https://rbxcodes.online/codes/dragon-adventures - fehlt: pt
+- https://rbxcodes.online/codes/dragon-ball-rage - fehlt: pt
+- https://rbxcodes.online/codes/dragon-generations - fehlt: pt
+- https://rbxcodes.online/codes/dragon-soul-rpg - fehlt: pt
+- https://rbxcodes.online/codes/dress-to-impress - fehlt: pt
+- https://rbxcodes.online/codes/drill-to-earth-s-core - fehlt: pt
+- https://rbxcodes.online/codes/drive-world - fehlt: pt
+- https://rbxcodes.online/codes/driving-empire - fehlt: pt
+- https://rbxcodes.online/codes/dueling-grounds - fehlt: pt
+- https://rbxcodes.online/codes/eat-1-million-cookies - fehlt: pt
+- https://rbxcodes.online/codes/eldforge - fehlt: pt
+- https://rbxcodes.online/codes/element-arena - fehlt: pt
+- https://rbxcodes.online/codes/grow-a-garden-2 - fehlt: pt
+- https://rbxcodes.online/codes/gym-monster - fehlt: pt
+- https://rbxcodes.online/codes/gym-star-simulator - fehlt: pt
+- https://rbxcodes.online/codes/hard-enduro - fehlt: pt
+- https://rbxcodes.online/codes/heavyweight-fishing - fehlt: pt
+- https://rbxcodes.online/codes/hide-and-block - fehlt: pt
+- https://rbxcodes.online/codes/hide-or-oof - fehlt: pt
+- https://rbxcodes.online/codes/horse-life - fehlt: pt
+- https://rbxcodes.online/codes/hunty-zombie - fehlt: pt
+- https://rbxcodes.online/codes/huss-valley - fehlt: pt
+- https://rbxcodes.online/codes/hypershot - fehlt: pt
+- https://rbxcodes.online/codes/ice-fishing-simulator - fehlt: pt
+- https://rbxcodes.online/codes/illegal-soccer - fehlt: pt
+- https://rbxcodes.online/codes/ishin - fehlt: pt
+- https://rbxcodes.online/codes/it-girl - fehlt: pt
+- https://rbxcodes.online/codes/jailbird - fehlt: pt
+- https://rbxcodes.online/codes/jailbreak - fehlt: pt
+- https://rbxcodes.online/codes/jujutsu-beatdown-v2 - fehlt: pt
+- https://rbxcodes.online/codes/jujutsu-farm - fehlt: pt
+- https://rbxcodes.online/codes/jujutsu-infinite - fehlt: pt
+- https://rbxcodes.online/codes/jujutsu-ragdoll-sandbox - fehlt: pt
+- https://rbxcodes.online/codes/jujutsu-zero - fehlt: pt
+- https://rbxcodes.online/codes/junk-mechanics - fehlt: pt
+- https://rbxcodes.online/codes/kaiju-alpha - fehlt: pt
+- https://rbxcodes.online/codes/kalye - fehlt: pt
+- https://rbxcodes.online/codes/kamehameha-simulator - fehlt: pt
+- https://rbxcodes.online/codes/karinderya - fehlt: pt
+- https://rbxcodes.online/codes/kick-for-footballers - fehlt: pt
+- https://rbxcodes.online/codes/killstreak - fehlt: pt
+- https://rbxcodes.online/codes/king-legacy - fehlt: pt
+- https://rbxcodes.online/codes/knife-duels - fehlt: pt
+- https://rbxcodes.online/codes/peroxide-update - fehlt: pt
+- https://rbxcodes.online/codes/pixel-blade - fehlt: pt
+- https://rbxcodes.online/codes/pixel-smash - fehlt: pt
+- https://rbxcodes.online/codes/pixel-z - fehlt: pt
+- https://rbxcodes.online/codes/plane-crash-simulator - fehlt: pt
+- https://rbxcodes.online/codes/plants-and-brainrots - fehlt: pt
+- https://rbxcodes.online/codes/pls-donate - fehlt: pt
+- https://rbxcodes.online/codes/practical-basketball - fehlt: pt
+- https://rbxcodes.online/codes/pressure - fehlt: pt
+- https://rbxcodes.online/codes/primal-pursuit - fehlt: pt
+- https://rbxcodes.online/codes/prior-extinction-dinosaur-survival - fehlt: pt
+- https://rbxcodes.online/codes/prism-runway-show - fehlt: pt
+- https://rbxcodes.online/codes/project-egoist - fehlt: pt
+- https://rbxcodes.online/codes/project-slayers-2 - fehlt: pt
+- https://rbxcodes.online/codes/prospecting - fehlt: pt
+- https://rbxcodes.online/codes/racket-rivals - fehlt: pt
+- https://rbxcodes.online/codes/raft-tycoon - fehlt: pt
+- https://rbxcodes.online/codes/ragdoll-restaurant - fehlt: pt
+- https://rbxcodes.online/codes/ragdoll-soccer - fehlt: pt
+- https://rbxcodes.online/codes/ragdoll-streets - fehlt: pt
+- https://rbxcodes.online/codes/ragdoll-track-n-field - fehlt: pt
+- https://rbxcodes.online/codes/realistic-plane-crashing - fehlt: pt
+- https://rbxcodes.online/codes/rebirth-champions-ultimate - fehlt: pt
+
+## Hinweise
+
+- Der Audit prüft die in den Sitemaps enthaltenen Seiten.
+- Interne Links werden auf HTTP-Fehler geprüft.
+- hreflang wird auf die sechs konfigurierten Sprachen geprüft.
+- Externe Links werden nicht auf Erreichbarkeit geprüft.
