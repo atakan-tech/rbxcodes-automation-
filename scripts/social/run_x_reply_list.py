@@ -37,6 +37,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from games import load_games, utc_now
 from runtime import add_common_args, env_token
 from site_slugs import canonical_slug, fix_url
+from x_reply_lang import detect_lang, suggest_reply_lang
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 
@@ -87,7 +88,7 @@ FALLBACK_REPLY_TEMPLATES: tuple[str, ...] = (
 )
 
 CODE_ASK_RE = re.compile(
-    r"(?i)\b(any\s+\w*\s*codes?|need\s+a?\s*code|got\s+any\s+codes?|working\s+codes?|new\s+codes?\?|looking\s+for\s+.*codes?|anyone\s+have\s+.*codes?|drop\s+.*codes?)\b"
+    r"(?i)\b(any\s+(?:[\w']+\s+){0,4}codes?|need\s+a?\s*code|got\s+any\s+codes?|working\s+codes?|new\s+codes?\?|looking\s+for\s+.*codes?|anyone\s+have\s+.*codes?|drop\s+.*codes?)\b"
 )
 
 
@@ -114,6 +115,9 @@ def match_game_in_text(text: str, games: list[dict]) -> dict | None:
 
 def suggest_reply(tweet: dict, games: list[dict], index: int = 0) -> tuple[str, str]:
     """Return (reply_text, reason_label). Never includes links or self-promo."""
+    # Non-English posts get a reply in the post's own language (free, no API)
+    if detect_lang(tweet) != "en":
+        return suggest_reply_lang(tweet, games, index)
     text = str(tweet.get("text") or "")
     lower = text.lower()
 
@@ -191,6 +195,7 @@ def fetch_syndication_timeline(handle: str, *, opener=None, timeout: int = 12) -
                 "createdAt": str(t.get("created_at") or ""),
                 "url": f"https://x.com/{author}/status/{tid}",
                 "source": "syndication",
+                "lang": str(t.get("lang") or ""),
             }
         )
     return tweets
