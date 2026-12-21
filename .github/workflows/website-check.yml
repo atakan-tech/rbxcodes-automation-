@@ -45,4 +45,5 @@ jobs:
       - name: Webseite prüfen
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HEALTH_TOKEN: ${{ secrets.HEALTH_TOKEN }}
         run: python scripts/website_check.py

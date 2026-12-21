@@ -91,9 +91,15 @@ def check_response(response):
     return body
 
 
+HEALTH_TOKEN = os.environ.get("HEALTH_TOKEN", "")
+
+
 def block_assets(route):
     if route.request.resource_type in ("image", "font", "media"):
         route.abort()
+    elif HEALTH_TOKEN and urlparse(route.request.url).hostname == "rbxcodes.online":
+        # Geheimer Header nur an die eigene Seite, nie an fremde Server
+        route.continue_(headers={**route.request.headers, "x-rbx-health": HEALTH_TOKEN})
     else:
         route.continue_()
 
