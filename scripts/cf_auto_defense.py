@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
 """
-Automatic Cloudflare layered bot-defense monitor & mitigator for rbxcodes.online.
-Queries Cloudflare GraphQL analytics every 10 minutes via GitHub Actions.
-- Never blocks verified bots (cf.client.bot), search engines, AdSense, or AI crawlers.
-- Activates Security Level "under_attack" + Dynamic Shield WAF rule on real spikes.
-- Automatically reverts after 60 minutes of calm traffic.
+Automatic Cloudflare targeted bot-defense monitor & mitigator for rbxcodes.online.
+Queries Cloudflare GraphQL analytics via GitHub Actions.
+- NEVER enables security_level="under_attack" or any site-wide/country-wide challenge.
+- Always keeps the baseline targeted shield active (datacenter/hosting ASNs + high threat score).
+- Never challenges verified bots (cf.client.bot), search engines, AdSense, AI crawlers,
+  RBXCodesHealthCheck, Seobility, social/search referers (YouTube, X, Pinterest, TikTok,
+  Instagram, Google, Bing), in-app browsers, or infra/static paths.
+- During an active spike, temporarily tightens the targeted shield (lower threat_score
+  threshold + offending abusive paths/UAs) and automatically reverts to the baseline
+  targeted shield after 60 minutes of calm traffic.
 """
 
 import datetime
@@ -25,6 +30,7 @@ DRY_RUN = os.environ.get("DRY_RUN", "false").lower() == "true"
 
 SPIKE_15M_THRESHOLD = int(os.environ.get("SPIKE_15M_THRESHOLD", "15000"))
 DAILY_HARD_THRESHOLD = int(os.environ.get("DAILY_HARD_THRESHOLD", "80000"))
+DAILY_SPIKE_15M_FLOOR = int(os.environ.get("DAILY_SPIKE_15M_FLOOR", "6000"))
 CALM_15M_THRESHOLD = int(os.environ.get("CALM_15M_THRESHOLD", "3000"))
 REVERT_AFTER_MINUTES = int(os.environ.get("REVERT_AFTER_MINUTES", "60"))
 
@@ -54,6 +60,57 @@ ALLOW_BOTS_GUARD = (
     ')'
 )
 
+SOCIAL_AND_INAPP_EXEMPT = (
+    ' and not ('
+    'lower(http.referer) contains "youtube.com" or '
+    'lower(http.referer) contains "youtu.be" or '
+    'lower(http.referer) contains "x.com" or '
+    'lower(http.referer) contains "t.co" or '
+    'lower(http.referer) contains "twitter.com" or '
+    'lower(http.referer) contains "pinterest." or '
+    'lower(http.referer) contains "pin.it" or '
+    'lower(http.referer) contains "tiktok.com" or '
+    'lower(http.referer) contains "instagram.com" or '
+    'lower(http.referer) contains "google." or '
+    'lower(http.referer) contains "bing.com" or '
+    'lower(http.user_agent) contains "youtube" or '
+    'lower(http.user_agent) contains "instagram" or '
+    'lower(http.user_agent) contains "tiktok" or '
+    'lower(http.user_agent) contains "fban" or '
+    'lower(http.user_agent) contains "fbav" or '
+    'lower(http.user_agent) contains "twitter"'
+    ')'
+)
+
+INFRA_PATH_EXEMPT = (
+    ' and not starts_with(http.request.uri.path, "/api/")'
+    ' and not starts_with(http.request.uri.path, "/sitemap")'
+    ' and not starts_with(http.request.uri.path, "/assets/")'
+    ' and http.request.uri.path ne "/robots.txt"'
+    ' and not ends_with(http.request.uri.path, ".txt")'
+    ' and not ends_with(http.request.uri.path, ".xml")'
+)
+
+DATACENTER_ASNS = (
+    "16509 14618 15169 396982 8075 14061 16276 24940 63949 20473 "
+    "31898 45102 132203 51167 12876 9009 212238 60781"
+)
+
+BASELINE_SHIELD_DESC = (
+    "Targeted Shield: Datacenter ASNs & High Threat Score (exempts bots, social/in-app, infra)"
+)
+WAVE_SHIELD_DESC = (
+    "Targeted Shield (WAVE ACTIVE): Datacenter ASNs, Threat Score & Spike Signatures"
+)
+
+
+def build_baseline_expression() -> str:
+    return (
+        f"{ALLOW_BOTS_GUARD} and "
+        f"(ip.geoip.asnum in {{{DATACENTER_ASNS}}} or cf.threat_score ge 25)"
+        f"{SOCIAL_AND_INAPP_EXEMPT}{INFRA_PATH_EXEMPT}"
+    )
+
 
 def cf_request(method: str, path: str, payload=None):
     url = f"https://api.cloudflare.com/client/v4{path}"
@@ -65,7 +122,7 @@ def cf_request(method: str, path: str, payload=None):
         headers={
             "Authorization": f"Bearer {API_TOKEN}",
             "Content-Type": "application/json",
-            "User-Agent": "RBXCodesAutoDefense/1.0",
+            "User-Agent": "RBXCodesAutoDefense/2.0",
         },
     )
     try:
@@ -86,7 +143,12 @@ def load_state():
             return json.loads(STATE_PATH.read_text(encoding="utf-8"))
         except Exception:
             pass
-    return {"defense_active": False, "active_since": None, "last_spike_at": None, "last_action": "init"}
+    return {
+        "defense_active": False,
+        "active_since": None,
+        "last_spike_at": None,
+        "last_action": "init",
+    }
 
 
 def save_state(state):
@@ -139,11 +201,6 @@ def query_analytics(now_utc: datetime.datetime):
             filter: {{ datetime_geq: "{since_15m}", datetime_leq: "{now_iso}", clientRequestHTTPHost: "rbxcodes.online" }},
             orderBy: [count_DESC]
           ) {{ count dimensions {{ clientRequestPath edgeResponseStatus }} }}
-          byCountry: httpRequestsAdaptiveGroups(
-            limit: 10,
-            filter: {{ datetime_geq: "{since_15m}", datetime_leq: "{now_iso}", clientRequestHTTPHost: "rbxcodes.online" }},
-            orderBy: [count_DESC]
-          ) {{ count dimensions {{ clientCountryName }} }}
           byUA: httpRequestsAdaptiveGroups(
             limit: 10,
             filter: {{ datetime_geq: "{since_15m}", datetime_leq: "{now_iso}", clientRequestHTTPHost: "rbxcodes.online" }},
@@ -158,56 +215,64 @@ def query_analytics(now_utc: datetime.datetime):
     return (st_w, res_w), (st_z, res_z)
 
 
-# Paths our own GitHub/Cloudflare automation and crawlers must always reach (never challenge).
-INFRA_PATH_EXEMPT = (
-    ' and not starts_with(http.request.uri.path, "/api/")'
-    ' and not starts_with(http.request.uri.path, "/sitemap")'
-    ' and http.request.uri.path ne "/robots.txt"'
-    ' and not ends_with(http.request.uri.path, ".txt")'
-    ' and not ends_with(http.request.uri.path, ".xml")'
-)
-
-
-def build_shield_expression(by_path, by_country, by_ua):
-    clauses = []
-    safe_paths = {"/", "/robots.txt", "/sitemap.xml", "/llms.txt", "/codes.json"}
+def build_wave_shield_expression(by_path, by_ua) -> str:
+    """Build a targeted wave expression: datacenter ASNs + threat_score >= 15 + abusive paths/UAs.
+    Never matches entire countries and never challenges allowlisted bots, social/in-app, or infra.
+    """
+    clauses = [
+        f"ip.geoip.asnum in {{{DATACENTER_ASNS}}}",
+        "cf.threat_score ge 15",
+    ]
+    safe_paths = {
+        "/", "/de/", "/es/", "/fr/", "/pt/", "/ja/",
+        "/robots.txt", "/sitemap.xml", "/llms.txt", "/codes.json",
+    }
+    added_paths = 0
     for row in by_path:
         p = row.get("dimensions", {}).get("clientRequestPath", "")
         cnt = row.get("count", 0)
-        if not p or p == "/__counts-snapshot" or p.startswith("/assets/") or p in safe_paths:
+        if (
+            not p
+            or p == "/__counts-snapshot"
+            or p.startswith("/assets/")
+            or p.startswith("/api/")
+            or p.startswith("/sitemap")
+            or p in safe_paths
+        ):
             continue
-        if cnt >= 1500:
+        if cnt >= 2500:
             clauses.append(f'http.request.uri.path eq "{esc_wirefilter(p)}"')
-            if len(clauses) >= 3:
+            added_paths += 1
+            if added_paths >= 2:
                 break
 
-    bot_keywords = (
+    skip_ua_keywords = (
         "bot", "crawler", "spider", "gpt", "claude", "perplexity",
-        "anthropic", "openai", "chatgpt", "google", "apple", "meta-", "rbxcodeshealthcheck", "seobility",
+        "anthropic", "openai", "chatgpt", "google", "apple", "meta-",
+        "rbxcodeshealthcheck", "seobility",
+        "youtube", "instagram", "tiktok", "fban", "fbav", "twitter",
     )
+    added_uas = 0
     for row in by_ua:
         ua = row.get("dimensions", {}).get("userAgent", "")
         cnt = row.get("count", 0)
-        if not ua or cnt < 2000:
+        if not ua or cnt < 3000:
             continue
         low = ua.lower()
-        if any(k in low for k in bot_keywords):
+        if any(k in low for k in skip_ua_keywords):
             continue
         clauses.append(f'http.user_agent eq "{esc_wirefilter(ua[:180])}"')
-        if len(clauses) >= 5:
+        added_uas += 1
+        if added_uas >= 2:
             break
 
-    total_c = sum(r.get("count", 0) for r in by_country) or 1
-    for row in by_country:
-        cc = row.get("dimensions", {}).get("clientCountryName", "")
-        cnt = row.get("count", 0)
-        if cc and cnt >= 5000 and (cnt / total_c) >= 0.45:
-            clauses.append(f'ip.src.country eq "{esc_wirefilter(cc)}"')
-            break
-
-    if not clauses:
-        return f'{ALLOW_BOTS_GUARD} and not starts_with(http.request.uri.path, "/assets/") and http.request.uri.path ne "/robots.txt" and not starts_with(http.request.uri.path, "/sitemap")'
-    return f'{ALLOW_BOTS_GUARD} and ({" or ".join(clauses)}){INFRA_PATH_EXEMPT}'
+    expr = (
+        f"{ALLOW_BOTS_GUARD} and ({' or '.join(clauses)})"
+        f"{SOCIAL_AND_INAPP_EXEMPT}{INFRA_PATH_EXEMPT}"
+    )
+    if len(expr) > 3900:
+        return build_baseline_expression()
+    return expr
 
 
 def main():
@@ -219,7 +284,7 @@ def main():
     ts = now_utc.strftime("%Y-%m-%d %H:%M:%S UTC")
     state = load_state()
 
-    # 1. Probe permissions & read current zone/WAF state
+    # 1. Read current zone security_level & shield rule
     missing_perms = []
     st_sec, res_sec = cf_request("GET", f"/zones/{ZONE_ID}/settings/security_level")
     current_sec = None
@@ -230,12 +295,24 @@ def main():
 
     st_waf, res_waf = cf_request("GET", f"/zones/{ZONE_ID}/rulesets/{WAF_RULESET_ID}")
     shield_enabled = None
+    shield_desc = ""
     if st_waf == 200 and res_waf.get("success"):
         for r in res_waf.get("result", {}).get("rules", []):
             if r.get("id") == SHIELD_RULE_ID:
                 shield_enabled = bool(r.get("enabled"))
+                shield_desc = r.get("description", "")
     else:
         missing_perms.append(f"Zone WAF:Read/Edit (HTTP {st_waf})")
+
+    # Safety guard: NEVER allow under_attack to stay enabled
+    reverted_ua_note = ""
+    if current_sec == "under_attack" and not DRY_RUN:
+        st_fix, body_fix = cf_request(
+            "PATCH", f"/zones/{ZONE_ID}/settings/security_level", {"value": "medium"}
+        )
+        if st_fix == 200 and body_fix.get("success"):
+            current_sec = "medium"
+            reverted_ua_note = "auto-disabled under_attack->medium; "
 
     # 2. Query GraphQL Analytics
     (st_w, res_w), (st_z, res_z) = query_analytics(now_utc)
@@ -248,16 +325,17 @@ def main():
     else:
         missing_perms.append(f"Account Analytics:Read (HTTP {st_w}, errors={res_w.get('errors')})")
 
-    by_path, by_country, by_ua = [], [], []
+    by_path, by_ua = [], []
     if st_z == 200 and not res_z.get("errors"):
         z0 = (res_z.get("data", {}).get("viewer", {}).get("zones") or [{}])[0]
         by_path = z0.get("byPath", [])
-        by_country = z0.get("byCountry", [])
         by_ua = z0.get("byUA", [])
     else:
         missing_perms.append(f"Zone Analytics:Read (HTTP {st_z}, errors={res_z.get('errors')})")
 
-    seconds_elapsed = max(60, (now_utc - now_utc.replace(hour=0, minute=0, second=0, microsecond=0)).total_seconds())
+    seconds_elapsed = max(
+        60, (now_utc - now_utc.replace(hour=0, minute=0, second=0, microsecond=0)).total_seconds()
+    )
     daily_proj = int((req_today / seconds_elapsed) * 86400) if req_today else 0
 
     print(f"[{ts}] Worker 15m={req_15m} (subreq={subreq_15m}) | Today={req_today} | DailyProj={daily_proj}")
@@ -267,85 +345,83 @@ def main():
 
     is_spike = (
         req_15m >= SPIKE_15M_THRESHOLD
-        or ((req_today >= DAILY_HARD_THRESHOLD or daily_proj >= DAILY_HARD_THRESHOLD) and req_15m >= CALM_15M_THRESHOLD)
+        or (
+            (req_today >= DAILY_HARD_THRESHOLD or daily_proj >= DAILY_HARD_THRESHOLD)
+            and req_15m >= DAILY_SPIKE_15M_FLOOR
+        )
     )
 
     action_taken = "noop"
-    details = f"sec={current_sec}, shield={shield_enabled}"
+    details = f"{reverted_ua_note}sec={current_sec}, shield={shield_enabled}"
     if missing_perms:
         details += f" | MISSING PERMS: {', '.join(missing_perms)}"
 
     if is_spike:
-        shield_expr = build_shield_expression(by_path, by_country, by_ua)
-        top_c = ", ".join(f"{r['dimensions']['clientCountryName']}:{r['count']}" for r in by_country[:3])
+        wave_expr = build_wave_shield_expression(by_path, by_ua)
         if DRY_RUN:
-            action_taken = "dry_run_would_mitigate"
-            details = f"Would set under_attack & enable shield ({top_c})"
+            action_taken = "dry_run_would_tighten_shield"
+            details = f"{reverted_ua_note}Would tighten targeted shield (no under_attack; expr_len={len(wave_expr)})"
         else:
-            errs = []
-            if current_sec != "under_attack":
-                st, body = cf_request("PATCH", f"/zones/{ZONE_ID}/settings/security_level", {"value": "under_attack"})
-                if st != 200 or not body.get("success"):
-                    errs.append(f"sec_level:{st}")
             st, body = cf_request(
                 "PATCH",
                 f"/zones/{ZONE_ID}/rulesets/{WAF_RULESET_ID}/rules/{SHIELD_RULE_ID}",
                 {
                     "action": "managed_challenge",
-                    "description": "Auto-Defense Dynamic Shield (ACTIVE - managed by cf-auto-defense.yml)",
+                    "description": WAVE_SHIELD_DESC,
                     "enabled": True,
-                    "expression": shield_expr,
+                    "expression": wave_expr,
                 },
             )
-            if st != 200 or not body.get("success"):
-                errs.append(f"waf_shield:{st}")
-            action_taken = "mitigate_activated" if not errs else f"mitigate_partial({','.join(errs)})"
-            details = f"Top countries: {top_c}; expr_len={len(shield_expr)}"
+            ok = st == 200 and body.get("success")
+            action_taken = "targeted_wave_shield" if ok else f"wave_shield_err({st})"
+            details = f"{reverted_ua_note}Targeted wave shield active (no under_attack); expr_len={len(wave_expr)}"
             state["defense_active"] = True
             state["active_since"] = state.get("active_since") or ts
             state["last_spike_at"] = now_utc.isoformat()
             state["last_action"] = action_taken
             save_state(state)
-    elif (state.get("defense_active") or current_sec == "under_attack" or shield_enabled) and req_15m < CALM_15M_THRESHOLD:
-        last_spike_iso = state.get("last_spike_at")
+
+    elif (state.get("defense_active") or "WAVE ACTIVE" in shield_desc) and req_15m < CALM_15M_THRESHOLD:
+        last_spike_raw = state.get("last_spike_at")
         calm_enough = True
-        if last_spike_iso:
+        if last_spike_raw:
             try:
-                elapsed_min = (now_utc - datetime.datetime.fromisoformat(last_spike_iso)).total_seconds() / 60.0
-                calm_enough = elapsed_min >= REVERT_AFTER_MINUTES
+                last_spike_dt = datetime.datetime.fromisoformat(last_spike_raw)
+                calm_min = (now_utc - last_spike_dt).total_seconds() / 60.0
+                calm_enough = calm_min >= REVERT_AFTER_MINUTES
             except Exception:
                 calm_enough = True
         if calm_enough:
+            base_expr = build_baseline_expression()
             if DRY_RUN:
-                action_taken = "dry_run_would_revert"
-                details = "Traffic calm >= 60m; would revert to medium & disable shield"
+                action_taken = "dry_run_would_revert_to_baseline"
+                details = f"{reverted_ua_note}Traffic calm >= {REVERT_AFTER_MINUTES}m; would revert to baseline targeted shield"
             else:
-                errs = []
-                if current_sec == "under_attack":
-                    st, body = cf_request("PATCH", f"/zones/{ZONE_ID}/settings/security_level", {"value": "medium"})
-                    if st != 200 or not body.get("success"):
-                        errs.append(f"sec_level:{st}")
-                if shield_enabled:
-                    st, body = cf_request(
-                        "PATCH",
-                        f"/zones/{ZONE_ID}/rulesets/{WAF_RULESET_ID}/rules/{SHIELD_RULE_ID}",
-                        {
-                            "action": "managed_challenge",
-                            "description": "Auto-Defense Dynamic Shield (managed by cf-auto-defense.yml)",
-                            "enabled": False,
-                            "expression": '(not cf.client.bot) and (http.request.uri.path eq "/__auto_defense_placeholder__")',
-                        },
-                    )
-                    if st != 200 or not body.get("success"):
-                        errs.append(f"waf_shield:{st}")
-                action_taken = "auto_reverted" if not errs else f"revert_partial({','.join(errs)})"
-                details = "Traffic calm >= 60m; reverted to security_level=medium and disabled dynamic shield"
+                st, body = cf_request(
+                    "PATCH",
+                    f"/zones/{ZONE_ID}/rulesets/{WAF_RULESET_ID}/rules/{SHIELD_RULE_ID}",
+                    {
+                        "action": "managed_challenge",
+                        "description": BASELINE_SHIELD_DESC,
+                        "enabled": True,
+                        "expression": base_expr,
+                    },
+                )
+                ok = st == 200 and body.get("success")
+                action_taken = "reverted_to_baseline" if ok else f"revert_err({st})"
+                details = f"{reverted_ua_note}Traffic calm >= {REVERT_AFTER_MINUTES}m; reverted to baseline targeted shield"
                 state["defense_active"] = False
                 state["active_since"] = None
                 state["last_action"] = action_taken
                 save_state(state)
 
-    should_log = action_taken != "noop" or DRY_RUN or bool(missing_perms) or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+    should_log = (
+        action_taken != "noop"
+        or bool(reverted_ua_note)
+        or DRY_RUN
+        or bool(missing_perms)
+        or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+    )
     if should_log:
         append_log(f"| {ts} | {req_15m:,} | {req_today:,} | {daily_proj:,} | {action_taken} | {details} |")
 
