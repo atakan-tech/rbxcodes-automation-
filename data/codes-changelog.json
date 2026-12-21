@@ -1,5 +1,18 @@
 {
-  "generatedAt": "2026-12-21T03:53:52Z",
-  "discovered": [],
+  "generatedAt": "2026-12-21T10:51:41Z",
+  "discovered": [
+    {
+      "gameSlug": "upd-keeper-clash-football-free-kicks-1v1",
+      "gameName": "[🔥UPD] Keeper Clash ⚽ Soccer Free Kicks 1v1",
+      "universeId": 10772593506,
+      "code": "HOLIDAYCUP",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/90239676899561",
+      "firstSeenAt": "2026-12-21T10:51:41Z",
+      "lastCheckedAt": "2026-12-21T10:51:41Z",
+      "source": "roblox-description"
+    }
+  ],
   "removed": []
 }
