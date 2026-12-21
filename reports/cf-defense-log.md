@@ -1,0 +1,15 @@
+# Cloudflare Auto-Defense Log (rbxcodes.online)
+
+Automated 10-minute Cloudflare Worker & WAF anomaly monitor.
+- Thresholds: >=15,000 Worker req / 15m OR >=80,000 req/day (or projected >=80,000/day with >=3,000/15m).
+- Auto-revert: after 60 minutes of calm traffic (<3,000 req / 15m).
+- Verified bots (cf.client.bot), search engines, AdSense, and AI crawlers are NEVER challenged or blocked.
+
+| Timestamp (UTC) | Worker 15m | Worker Today | Daily Proj | Action | Details |
+|---|---:|---:|---:|---|---|
+| 2026-12-21 15:19:16 UTC | 541 | 1,455,355 | 2,279,739 | noop | sec=None, shield=None | MISSING PERMS: Zone Settings:Read/Edit (HTTP 403), Zone WAF:Read/Edit (HTTP 403), Zone Analytics:Read (HTTP 200, errors=[{'message': "Actor 'com.cloudflare.api.token.ffe7501a01fc7222749e8e7ad057372b' does not have permission 'com.cloudflare.api.account.zone.analytics.read' for zone 72d3cbcc71219e378b16591defda5f42", 'path': None, 'extensions': {'code': 'authz', 'timestamp': '2026-12-21T15:19:18.311944331Z', 'ray_id': 'a6d7dd427e91c604-SEA'}}]) |
+| 2026-12-21 15:59:31 UTC | 766 | 1,457,381 | 2,187,163 | noop | sec=None, shield=None | MISSING PERMS: Zone Settings:Read/Edit (HTTP 403), Zone WAF:Read/Edit (HTTP 403), Zone Analytics:Read (HTTP 200, errors=[{'message': "Actor 'com.cloudflare.api.token.ffe7501a01fc7222749e8e7ad057372b' does not have permission 'com.cloudflare.api.account.zone.analytics.read' for zone 72d3cbcc71219e378b16591defda5f42", 'path': None, 'extensions': {'code': 'authz', 'timestamp': '2026-12-21T15:59:32.830910505Z', 'ray_id': 'a6d81834e980eb69-SEA'}}]) |
+| 2026-12-21 16:04:50 UTC | 857 | 1,457,785 | 2,175,697 | noop | sec=None, shield=None | MISSING PERMS: Zone Settings:Read/Edit (HTTP 403), Zone WAF:Read/Edit (HTTP 403) |
+| 2026-12-21 16:13:20 UTC | 1,167 | 1,458,501 | 2,157,757 | noop | sec=medium, shield=False |
+| 2026-12-21 17:10:40 UTC | 2,400 | 1,466,043 | 2,048,281 | noop | sec=medium, shield=False |
+| 2026-12-21 17:46:01 UTC | 7,564 | 1,478,900 | 1,997,702 | mitigate_activated | Top countries: US:19032, MA:111, RU:78; expr_len=909 |
