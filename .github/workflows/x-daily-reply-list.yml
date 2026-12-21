@@ -1,0 +1,49 @@
+name: Daily X Reply-Suggestion Email
+
+on:
+  schedule:
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Generate HTML preview without sending email"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: x-daily-reply-list
+  cancel-in-progress: false
+
+jobs:
+  send-reply-list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run unit tests
+        run: python -m unittest tests/test_x_growth.py -v
+
+      - name: Build and email X reply suggestions (never auto-posts)
+        env:
+          REPLY_LIST_TO: ${{ secrets.REPLY_LIST_TO }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          RBX_GMAIL_USER: ${{ secrets.RBX_GMAIL_USER }}
+          RBX_GMAIL_APP_PASSWORD: ${{ secrets.RBX_GMAIL_APP_PASSWORD }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            python scripts/social/run_x_reply_list.py --dry-run
+          else
+            python scripts/social/run_x_reply_list.py
+          fi

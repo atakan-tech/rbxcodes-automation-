@@ -262,8 +262,31 @@ def video_asset(asset_id: str) -> dict:
     return {"video": {"id": asset_id}}
 
 
-def metadata_for(kind: str, game: dict | None = None, *, title: str | None = None, url: str | None = None) -> dict:
+def x_thread_metadata(root_text: str, reply_text: str, assets: list[dict] | None = None) -> dict:
+    """Buffer GraphQL TwitterPostMetadataInput for a 2-post thread (root + link self-reply)."""
+    return {
+        "twitter": {
+            "thread": [
+                {"text": root_text, "assets": list(assets or [])},
+                {"text": reply_text, "assets": []},
+            ]
+        }
+    }
+
+
+def metadata_for(
+    kind: str,
+    game: dict | None = None,
+    *,
+    title: str | None = None,
+    url: str | None = None,
+    root_text: str | None = None,
+    reply_text: str | None = None,
+    assets: list[dict] | None = None,
+) -> dict:
     if kind == "x":
+        if root_text and reply_text:
+            return x_thread_metadata(root_text, reply_text, assets=assets)
         return {}
     if kind == "pinterest":
         game = game or {}

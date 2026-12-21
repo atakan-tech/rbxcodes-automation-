@@ -81,7 +81,8 @@ class SelectionTests(unittest.TestCase):
             self.assertFalse(contains_private_details(text))
             self.assertNotIn("@", text)
         self.assertLessEqual(len(x_caption(item)), 280)
-        self.assertIn("rbxcodes.online", x_caption(item))
+        self.assertNotIn("rbxcodes.online", x_caption(item))
+        self.assertNotIn("http", x_caption(item))
 
     def test_numeric_roblox_ids_are_not_private_details(self):
         for roblox_id in ("103976786559083", "10011797171"):
@@ -96,8 +97,8 @@ class SelectionTests(unittest.TestCase):
         for text in (x_caption(item), pinterest_caption(item)):
             self.assertFalse(contains_private_details(text))
             self.assertEqual(assert_public_text(text), text)
-            self.assertIn("103976786559083", text)
-            self.assertIn("10011797171", text)
+        self.assertIn("103976786559083", pinterest_caption(item))
+        self.assertIn("10011797171", pinterest_caption(item))
 
         newline_ids = "Outfit 103976786559083\nSound 10011797171"
         self.assertFalse(contains_private_details(newline_ids))

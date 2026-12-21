@@ -1,5 +1,4 @@
-#!/usr/bin/env python3
-"""Publish X and Pinterest posts for games with fresh Roblox codes (10 runs/day, 1 game/run)."""
+"""Publish X and Pinterest code posts through Buffer (1 game per run, 10x/day)."""
 
 from __future__ import annotations
 
@@ -8,41 +7,24 @@ import hashlib
 import sys
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from buffer_client import (  # noqa: E402
+from buffer_client import (
+    BufferClient,
+    BufferError,
     MAIN_ORG_ID,
     PINTEREST_CHANNEL_ID,
     QUEUE_LIMIT,
     X_CHANNEL_ID,
-    BufferClient,
-    BufferError,
     image_asset,
     metadata_for,
 )
-from captions import pinterest_caption, pinterest_title, x_caption  # noqa: E402
-from games import (  # noqa: E402
-    load_games,
-    mark_x_posted,
-    posted_codes_from_x_state,
-    select_games,
-)
-from paths import OUTPUT_DIR, X_STATE  # noqa: E402
-from runtime import (  # noqa: E402
-    add_common_args,
-    env_token,
-    load_state,
-    missing_secret_exit,
-    save_state,
-)
+from captions import pinterest_caption, pinterest_title, x_caption_with_meta, x_reply_caption
+from games import load_games, mark_x_posted, posted_codes_from_x_state, select_games
+from runtime import add_common_args, env_token, load_state, missing_secret_exit, save_state
 
 MAX_POSTS = 1
-MAX_TEXT_HASHES = 500
-
-
-def _text_hash(text: str) -> str:
-    return hashlib.sha256(text.strip().encode("utf-8")).hexdigest()[:16]
+MAX_TEXT_HASHES = 200
 
 
 def render_thumbnail(game: dict, out_jpg: Path) -> Path:
@@ -60,31 +42,24 @@ def render_thumbnail(game: dict, out_jpg: Path) -> Path:
     return out_jpg
 
 
-def run(args, *, client: BufferClient | None = None, games=None, renderer=None) -> dict:
-    root = Path(args.root)
-    state_path = root / "data" / "social-state" / "x_posted_codes.json"
-    if not state_path.exists():
-        state_path = X_STATE
+def _text_hash(text: str) -> str:
+    return hashlib.sha256(text.strip().encode("utf-8")).hexdigest()[:16]
+
+
+def run(args, *, client: BufferClient | None = None, games: list[dict] | None = None, fetcher=None, renderer=None) -> dict:
+    state_path = Path(args.root) / "data" / "social-state" / "x_posted_codes.json"
     state = load_state(state_path, {})
+    posted = posted_codes_from_x_state(state)
     seen_hashes: list[str] = list(state.get("_text_hashes") or [])
     seen_hash_set = set(seen_hashes)
+    last_tpl = state.get("_last_x_template")
+    if not isinstance(last_tpl, int):
+        last_tpl = None
 
-    catalog = games if games is not None else load_games(root, live=not args.offline)
-    # Require universeId so every rendered image strictly shows its own game
-    eligible_catalog = [g for g in catalog if g.get("universeId")]
-    selected = select_games(
-        eligible_catalog,
-        posted_codes_from_x_state(state),
-        min_codes=3,
-        require_new=True,
-        limit=MAX_POSTS,
-    )
-    result = {
-        "selected": [g["slug"] for g in selected],
-        "posted": [],
-        "skipped": [],
-        "dryRun": bool(args.dry_run),
-    }
+    games = games if games is not None else load_games(Path(args.root), live=not args.offline, fetcher=fetcher)
+    selected = select_games(games, posted, min_codes=3, require_new=True, limit=MAX_POSTS)
+    result = {"dryRun": bool(args.dry_run), "selected": [g["slug"] for g in selected], "posted": [], "skipped": []}
+
     if not selected:
         print("No eligible games for X/Pinterest.")
         return result
@@ -118,15 +93,29 @@ def run(args, *, client: BufferClient | None = None, games=None, renderer=None) 
         image_path = out_dir / f"{game['slug']}.jpg"
         if not args.skip_render:
             renderer(game, image_path)
-        x_text = x_caption(game)
+        x_text, tpl_idx, chosen_code = x_caption_with_meta(game, last_template_index=last_tpl)
+        x_reply = x_reply_caption(game)
         pin_text = pinterest_caption(game)
         pin_title = pinterest_title(game)
         x_h = _text_hash(x_text)
         pin_h = _text_hash(pin_text)
-        print(f"Selected {game['slug']} ({len(game['codes'])} codes, {len(game.get('newCodes') or [])} new)")
+        print(
+            f"Selected {game['slug']} ({len(game['codes'])} codes, "
+            f"{len(game.get('newCodes') or [])} new, X tpl #{tpl_idx + 1}, code={chosen_code})"
+        )
 
         if args.dry_run:
-            result["posted"].append({"slug": game["slug"], "dryRun": True})
+            result["posted"].append(
+                {
+                    "slug": game["slug"],
+                    "dryRun": True,
+                    "xTemplate": tpl_idx + 1,
+                    "xCode": chosen_code,
+                    "xText": x_text,
+                    "xReply": x_reply,
+                }
+            )
+            last_tpl = tpl_idx
             continue
 
         assert client is not None
@@ -143,11 +132,13 @@ def run(args, *, client: BufferClient | None = None, games=None, renderer=None) 
                     channel_id=X_CHANNEL_ID,
                     text=x_text,
                     assets=assets,
+                    metadata=metadata_for("x", game, root_text=x_text, reply_text=x_reply, assets=assets),
                     mode="shareNow",
                 )
-                posted_channels.append({"channel": "x", "id": post.get("id")})
+                posted_channels.append({"channel": "x", "id": post.get("id"), "threaded": True})
                 seen_hashes.append(x_h)
                 seen_hash_set.add(x_h)
+                last_tpl = tpl_idx
                 x_free -= 1
             except BufferError as exc:
                 print(f"X post skipped for {game['slug']}: {exc}")
@@ -179,6 +170,8 @@ def run(args, *, client: BufferClient | None = None, games=None, renderer=None) 
         if posted_channels:
             state = mark_x_posted(state, game)
             state["_text_hashes"] = seen_hashes[-MAX_TEXT_HASHES:]
+            if last_tpl is not None:
+                state["_last_x_template"] = last_tpl
             posted_any = True
             result["posted"].append({"slug": game["slug"], "channels": posted_channels})
 

@@ -1,0 +1,68 @@
+name: Social X Instant New Code Post
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Select and render only; do not post or commit"
+        type: boolean
+        default: true
+      include_live:
+        description: "Also check live site feed for newly added codes"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-x-instant
+  cancel-in-progress: false
+
+jobs:
+  instant-post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install render dependencies
+        run: python -m pip install -r scripts/social/requirements.txt
+
+      - name: Run instant X post check
+        env:
+          BUFFER_API_KEY_MAIN: ${{ secrets.BUFFER_API_KEY_MAIN }}
+        run: |
+          FLAGS=""
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            FLAGS="$FLAGS --dry-run"
+          fi
+          if [ "${{ github.event.inputs.include_live }}" = "true" ]; then
+            FLAGS="$FLAGS --include-live"
+          fi
+          python scripts/social/run_x_instant.py $FLAGS
+
+      - name: Commit posted-code state
+        if: ${{ github.event.inputs.dry_run != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/social-state/x_posted_codes.json
+          if git diff --cached --quiet; then
+            echo "No instant X state changes to commit."
+          else
+            git commit -m "chore(data): update instant X posted codes [skip ci]"
+            for attempt in 1 2 3; do
+              if git push; then
+                exit 0
+              fi
+              git pull --rebase origin "${GITHUB_REF_NAME}"
+            done
+            exit 1
+          fi

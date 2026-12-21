@@ -150,7 +150,7 @@ def posted_codes_from_x_state(state: dict) -> dict[str, set[str]]:
         return posted
     games = state.get("games") if isinstance(state.get("games"), dict) else state
     for slug, value in games.items():
-        if slug in {"channel", "posts", "updatedAt", "_text_hashes"}:
+        if slug.startswith("_") or slug in {"channel", "posts", "updatedAt"}:
             continue
         if isinstance(value, list):
             posted[slug] = {str(c) for c in value}
