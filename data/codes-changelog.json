@@ -1,18 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:39:21Z",
-  "discovered": [
-    {
-      "gameSlug": "larp-to-millionaire",
-      "gameName": "[💸] Larp to Millionaire ",
-      "universeId": 10774467628,
-      "code": "5KLIKES",
-      "reward": "thanks for 5,000 likes",
-      "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/97682965983593",
-      "firstSeenAt": "2026-12-21T21:39:21Z",
-      "lastCheckedAt": "2026-12-21T21:39:21Z",
-      "source": "roblox-description"
-    }
-  ],
+  "generatedAt": "2026-12-21T22:00:12Z",
+  "discovered": [],
   "removed": []
 }
