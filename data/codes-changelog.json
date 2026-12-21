@@ -1,5 +1,18 @@
 {
-  "generatedAt": "2026-12-21T11:45:45Z",
-  "discovered": [],
+  "generatedAt": "2026-12-21T15:47:36Z",
+  "discovered": [
+    {
+      "gameSlug": "ranked-draw-to-score",
+      "gameName": "[SEASON 1] Draw to Score!",
+      "universeId": 10774212286,
+      "code": "2KLIKES",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/79977242861563",
+      "firstSeenAt": "2026-12-21T15:47:36Z",
+      "lastCheckedAt": "2026-12-21T15:47:36Z",
+      "source": "roblox-description"
+    }
+  ],
   "removed": []
 }
