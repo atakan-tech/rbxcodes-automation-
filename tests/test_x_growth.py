@@ -245,5 +245,39 @@ class TestXReplyList(unittest.TestCase):
         self.assertIn("Auf X antworten", html_body)
 
 
+    def test_send_via_mailer_posts_bearer_json(self):
+        captured = {}
+
+        class FakeResp:
+            status = 200
+            def __enter__(self):
+                return self
+            def __exit__(self, *a):
+                return False
+            def read(self):
+                return b'{"ok": true, "messageId": "msg-123"}'
+
+        def fake_opener(req, timeout=30):
+            captured["url"] = req.full_url
+            captured["auth"] = req.get_header("Authorization")
+            captured["ctype"] = req.get_header("Content-type")
+            captured["body"] = json.loads(req.data.decode("utf-8"))
+            return FakeResp()
+
+        res = run_x_reply_list.send_via_mailer(
+            "Test Subject",
+            "<h1>Hello</h1>",
+            mailer_url="https://rbx-mailer.example.workers.dev/send",
+            mailer_secret="top-secret-token",
+            opener=fake_opener,
+        )
+        self.assertTrue(res["ok"])
+        self.assertEqual(captured["url"], "https://rbx-mailer.example.workers.dev/send")
+        self.assertEqual(captured["auth"], "Bearer top-secret-token")
+        self.assertEqual(captured["ctype"], "application/json")
+        self.assertEqual(captured["body"]["subject"], "Test Subject")
+        self.assertEqual(captured["body"]["html"], "<h1>Hello</h1>")
+
+
 if __name__ == "__main__":
     unittest.main()

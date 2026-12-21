@@ -35,11 +35,8 @@ jobs:
 
       - name: Build and email X reply suggestions (never auto-posts)
         env:
-          REPLY_LIST_TO: ${{ secrets.REPLY_LIST_TO }}
-          SMTP_USER: ${{ secrets.SMTP_USER }}
-          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
-          RBX_GMAIL_USER: ${{ secrets.RBX_GMAIL_USER }}
-          RBX_GMAIL_APP_PASSWORD: ${{ secrets.RBX_GMAIL_APP_PASSWORD }}
+          MAILER_URL: ${{ secrets.MAILER_URL }}
+          MAILER_SECRET: ${{ secrets.MAILER_SECRET }}
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
         run: |
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then

@@ -13,7 +13,7 @@ For each post:
   - Otherwise picks a contextually fitting reply from Selina's 10 reply templates.
   - Generates a one-tap link: https://x.com/intent/post?in_reply_to=<id>&text=<urlencoded>
 
-Sends a clean HTML email to REPLY_LIST_TO via SMTP_USER / SMTP_PASSWORD.
+Sends a clean HTML email via Cloudflare Worker mailer (MAILER_URL / MAILER_SECRET).
 PUBLIC REPO SAFETY: Never logs email addresses, recipients, or tokens.
 """
 
@@ -24,14 +24,12 @@ import html
 import json
 import os
 import re
-import smtplib
 import sys
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
-from email.message import EmailMessage
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -345,16 +343,43 @@ def render_html_email(suggestions: list[dict], notes: list[str], now: datetime |
     return subject, body
 
 
-def send_html_email(subject: str, html_body: str, *, to_addr: str, smtp_user: str, smtp_password: str, smtp_host: str = "smtp.gmail.com", smtp_port: int = 465) -> None:
-    msg = EmailMessage()
-    msg["From"] = smtp_user
-    msg["To"] = to_addr
-    msg["Subject"] = subject
-    msg.set_content("Bitte öffne diese E-Mail in der HTML-Ansicht, um die 1-Tap-Links für X zu nutzen.")
-    msg.add_alternative(html_body, subtype="html")
-    with smtplib.SMTP_SSL(smtp_host, smtp_port, timeout=30) as smtp:
-        smtp.login(smtp_user, smtp_password)
-        smtp.send_message(msg)
+def send_via_mailer(
+    subject: str,
+    html_body: str,
+    *,
+    mailer_url: str,
+    mailer_secret: str,
+    text_body: str = "Bitte öffne diese E-Mail in der HTML-Ansicht, um die 1-Tap-Links für X zu nutzen.",
+    opener=None,
+) -> dict:
+    payload = json.dumps(
+        {"subject": subject, "html": html_body, "text": text_body},
+        ensure_ascii=False,
+    ).encode("utf-8")
+    req = urllib.request.Request(
+        mailer_url.strip(),
+        data=payload,
+        method="POST",
+        headers={
+            "Authorization": f"Bearer {mailer_secret.strip()}",
+            "Content-Type": "application/json",
+            "User-Agent": "rbxcodes-reply-list/1.0",
+        },
+    )
+    open_fn = opener or urllib.request.urlopen
+    try:
+        with open_fn(req, timeout=30) as resp:
+            raw = resp.read().decode("utf-8", errors="replace")
+            status = getattr(resp, "status", 200)
+    except urllib.error.HTTPError as exc:
+        err_body = exc.read().decode("utf-8", errors="replace")[:300]
+        raise RuntimeError(f"Mailer HTTP {exc.code}: {err_body}") from None
+    if status >= 400:
+        raise RuntimeError(f"Mailer returned HTTP {status}: {raw[:300]}")
+    try:
+        return json.loads(raw) if raw.strip() else {"ok": True}
+    except json.JSONDecodeError:
+        return {"ok": True}
 
 
 def run(args, *, fetcher=None, opener=None, sleeper=None, sender=None, now: datetime | None = None) -> dict:
@@ -398,35 +423,27 @@ def run(args, *, fetcher=None, opener=None, sleeper=None, sender=None, now: date
     if args.dry_run:
         return {"count": len(suggestions), "sent": False, "dryRun": True, "previewPath": str(out_path), "notes": notes}
 
-    to_addr = env_token("REPLY_LIST_TO")
-    smtp_user = env_token("SMTP_USER") or env_token("RBX_GMAIL_USER")
-    smtp_pass = env_token("SMTP_PASSWORD") or env_token("RBX_GMAIL_APP_PASSWORD")
-    smtp_host = (os.environ.get("SMTP_HOST") or "smtp.gmail.com").strip()
-    smtp_port = int(os.environ.get("SMTP_PORT") or "465")
+    mailer_url = env_token("MAILER_URL")
+    mailer_secret = env_token("MAILER_SECRET")
 
     missing = []
-    if not to_addr:
-        missing.append("REPLY_LIST_TO")
-    if not smtp_user:
-        missing.append("SMTP_USER")
-    if not smtp_pass:
-        missing.append("SMTP_PASSWORD")
+    if not mailer_url:
+        missing.append("MAILER_URL")
+    if not mailer_secret:
+        missing.append("MAILER_SECRET")
 
     if missing:
         print(f"Email delivery skipped: missing repo secret(s): {', '.join(missing)}.")
         return {"count": len(suggestions), "sent": False, "missingSecrets": missing, "notes": notes}
 
-    send_fn = sender or send_html_email
+    send_fn = sender or send_via_mailer
     send_fn(
         subject,
         html_body,
-        to_addr=to_addr,
-        smtp_user=smtp_user,
-        smtp_password=smtp_pass,
-        smtp_host=smtp_host,
-        smtp_port=smtp_port,
+        mailer_url=mailer_url,
+        mailer_secret=mailer_secret,
     )
-    print("X reply list email sent successfully (recipient redacted).")
+    print("X reply list email sent successfully via Cloudflare Worker (recipient redacted).")
     return {"count": len(suggestions), "sent": True, "notes": notes}
 
 
