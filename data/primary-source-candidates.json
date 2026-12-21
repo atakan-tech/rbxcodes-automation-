@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T19:31:11Z",
-  "count": 4,
+  "generatedAt": "2026-12-21T19:40:22Z",
+  "count": 3,
   "autoPromotedCount": 0,
   "candidates": [
     {
@@ -19,20 +19,6 @@
       "firstSeenAt": "2026-12-21T15:44:50Z",
       "reviewReason": "previous_codes_section",
       "lastReviewedAt": "2026-12-21T19:11:07Z"
-    },
-    {
-      "game": "🪂❄️ Bungee For Fossils",
-      "slug": "bungee-for-fossils",
-      "universeId": 10779726640,
-      "code": "400K",
-      "status": "active",
-      "reward": "",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/123055984641165",
-      "snippet": "...NEW zones! 🎁 CODES: 300KVISITS, 10KFAVORITES, SNOWDAY, DIGGINGCREW, BUNGEE 🔒 NEXT CODE: 400K visits! 🪂 Bungee dive into a giant pit! ⛏️ Dig up a glowing fossil and watch it come to...",
-      "detectedAt": "2026-12-21T19:31:11Z",
-      "playing": 715,
-      "gameUpdated": "2026-12-21T07:58:30.825Z"
     },
     {
       "game": "Train to Fight",
