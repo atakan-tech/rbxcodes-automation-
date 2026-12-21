@@ -770,5 +770,43 @@
     "WINBIG",
     "WINNERSPOT",
     "WINTHEGAME"
+  ],
+  "3-days-dummy-counter-your-friends": [
+    "BESTDEV",
+    "DEATH",
+    "FRAMES",
+    "GOAT",
+    "HATCH",
+    "KAGE",
+    "MEH",
+    "MELON",
+    "NOBLOOD"
+  ],
+  "upd-valet-tycoon-winter": [
+    "GRANDOPENING",
+    "HOTEL",
+    "PARKITRIGHT",
+    "THANKYOU",
+    "VALET",
+    "VALETBOSS",
+    "WINTERUPDATE"
+  ],
+  "survive-dr-doom": [
+    "DOOMSMAS",
+    "HAPPYHOLIDAYS",
+    "KRAMPUS",
+    "LATVERIA"
+  ],
+  "grow-an-aquarium": [
+    "CHRISTMAS2026",
+    "LIKE1000",
+    "LIKE2000",
+    "LIKE3000"
+  ],
+  "climb-keyboard-gummy-bear-asmr-tower": [
+    "GUMMY",
+    "GUMMYBEAR",
+    "KEYBOARD",
+    "SUPERSTAR"
   ]
 }
