@@ -158,6 +158,16 @@ def query_analytics(now_utc: datetime.datetime):
     return (st_w, res_w), (st_z, res_z)
 
 
+# Paths our own GitHub/Cloudflare automation and crawlers must always reach (never challenge).
+INFRA_PATH_EXEMPT = (
+    ' and not starts_with(http.request.uri.path, "/api/")'
+    ' and not starts_with(http.request.uri.path, "/sitemap")'
+    ' and http.request.uri.path ne "/robots.txt"'
+    ' and not ends_with(http.request.uri.path, ".txt")'
+    ' and not ends_with(http.request.uri.path, ".xml")'
+)
+
+
 def build_shield_expression(by_path, by_country, by_ua):
     clauses = []
     safe_paths = {"/", "/robots.txt", "/sitemap.xml", "/llms.txt", "/codes.json"}
@@ -197,7 +207,7 @@ def build_shield_expression(by_path, by_country, by_ua):
 
     if not clauses:
         return f'{ALLOW_BOTS_GUARD} and not starts_with(http.request.uri.path, "/assets/") and http.request.uri.path ne "/robots.txt" and not starts_with(http.request.uri.path, "/sitemap")'
-    return f'{ALLOW_BOTS_GUARD} and ({" or ".join(clauses)})'
+    return f'{ALLOW_BOTS_GUARD} and ({" or ".join(clauses)}){INFRA_PATH_EXEMPT}'
 
 
 def main():
