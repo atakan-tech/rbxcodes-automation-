@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:11:13Z",
+  "generatedAt": "2026-12-21T21:16:09Z",
   "dryRun": false,
   "sources": [
     "https://apis.roblox.com/explore-api/v1/get-sorts",
@@ -10,10 +10,10 @@
   "unseenCount": 82,
   "qualifiedCount": 0,
   "errors": [
-    "roblox-search 'new codes' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=new+codes&sessionId=075e93c4-d0d7-4069-9674-16c133cfd0b0&pageType=all",
-    "roblox-search 'simulator codes' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=simulator+codes&sessionId=075e93c4-d0d7-4069-9674-16c133cfd0b0&pageType=all",
-    "roblox-search 'obby' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=obby&sessionId=075e93c4-d0d7-4069-9674-16c133cfd0b0&pageType=all",
-    "roblox-search 'tycoon' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=tycoon&sessionId=075e93c4-d0d7-4069-9674-16c133cfd0b0&pageType=all"
+    "roblox-search 'new codes' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=new+codes&sessionId=b79b3f9e-f7dd-445f-af77-7edefa8ecc7f&pageType=all",
+    "roblox-search 'simulator codes' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=simulator+codes&sessionId=b79b3f9e-f7dd-445f-af77-7edefa8ecc7f&pageType=all",
+    "roblox-search 'obby' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=obby&sessionId=b79b3f9e-f7dd-445f-af77-7edefa8ecc7f&pageType=all",
+    "roblox-search 'tycoon' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=tycoon&sessionId=b79b3f9e-f7dd-445f-af77-7edefa8ecc7f&pageType=all"
   ],
   "addedGames": []
 }
