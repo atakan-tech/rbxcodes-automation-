@@ -73,6 +73,18 @@ REPLY_TEMPLATES: tuple[str, ...] = (
     "Fun fact: you can usually redeem codes in the game's menu once per account. Always worth checking for new ones 🎁",
 )
 
+# Selina's 8 fallback reply texts (used only when X returns 0 posts); placeholders {game} {link}
+FALLBACK_REPLY_TEMPLATES: tuple[str, ...] = (
+    "Hey! Here's a page that keeps the latest {game} codes up to date: {link}. Hope you find a good one! 🎮",
+    'Looking for {game} codes? This list is updated regularly, so expired ones get cleaned out: {link}',
+    "Good timing! I've seen a few working {game} codes lately. You can find them all here: {link}",
+    "Codes for {game} change fast, so it helps to check a current list. This one's a good start: {link}",
+    "Happy to help! You'll find active {game} codes and how to redeem them here: {link}",
+    "If you're hunting for {game} codes, try this: {link}. Worth checking back often, since new ones drop now and then.",
+    'Fellow player here! This page tracks {game} codes and marks which ones still work: {link} Enjoy the free rewards!',
+    "Quick tip for {game}: codes expire quickly, so grab them while they're live. Here's the current list: {link}",
+)
+
 CODE_ASK_RE = re.compile(
     r"(?i)\b(any\s+\w*\s*codes?|need\s+a?\s*code|got\s+any\s+codes?|working\s+codes?|new\s+codes?\?|looking\s+for\s+.*codes?|anyone\s+have\s+.*codes?|drop\s+.*codes?)\b"
 )
@@ -281,33 +293,139 @@ def collect_candidate_tweets(
     return collected[:max_items], notes
 
 
-def render_html_email(suggestions: list[dict], notes: list[str], now: datetime | None = None) -> tuple[str, str]:
+
+
+def _freshest_active_codes(game: dict) -> list[dict]:
+    """Return active codes newest-first; malformed timestamps sort last."""
+    active = []
+    for item in game.get("codes") or []:
+        if not isinstance(item, dict):
+            continue
+        if str(item.get("status") or "active").lower() != "active":
+            continue
+        code = str(item.get("code") or "").strip()
+        if not code:
+            continue
+        stamp = str(item.get("addedAt") or item.get("firstSeenAt") or item.get("lastCheckedAt") or "")
+        parsed = None
+        if stamp:
+            try:
+                parsed = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+                if parsed.tzinfo is None:
+                    parsed = parsed.replace(tzinfo=timezone.utc)
+                parsed = parsed.astimezone(timezone.utc)
+            except ValueError:
+                parsed = None
+        active.append((parsed or datetime.min.replace(tzinfo=timezone.utc), {
+            "code": code,
+            "reward": str(item.get("reward") or "").strip(),
+            "addedAt": stamp,
+        }))
+    active.sort(key=lambda pair: pair[0], reverse=True)
+    return [item for _, item in active]
+
+
+def _clean_game_name(name: str) -> str:
+    """Drop [TAG] prefixes and emoji so replies and X searches use the plain game name."""
+    cleaned = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", str(name or ""))
+    cleaned = "".join(ch for ch in cleaned if ch.isalnum() or ch in " '&:+!-.")
+    cleaned = re.sub(r"\s+", " ", cleaned).strip(" -:")
+    return cleaned or str(name or "").strip()
+
+
+def build_fallback_suggestions(games: list[dict], *, limit: int = 8, rotation: int = 0) -> tuple[list[dict], list[dict]]:
+    """Build 5–8 copy-ready replies from tracked games when X returns no posts."""
+    ranked = []
+    for game in games:
+        active = _freshest_active_codes(game)
+        if not active:
+            continue
+        ranked.append((active[0].get("addedAt") or "", game, active))
+    ranked.sort(key=lambda row: row[0], reverse=True)
+    top_games = ranked[:5]
+    if not top_games:
+        return [], []
+
+    suggestions = []
+    count = max(5, min(int(limit), 8))
+    for idx in range(count):
+        _, game, active = top_games[idx % len(top_games)]
+        code = active[0]
+        name = _clean_game_name(game["name"])
+        template_index = (rotation + idx) % len(FALLBACK_REPLY_TEMPLATES)
+        link = f"https://rbxcodes.online/codes/{game['slug']}"
+        reply = FALLBACK_REPLY_TEMPLATES[template_index].format(game=name, link=link)
+        reward = f" ({code['reward']})" if code.get("reward") else ""
+        reply = f"{reply}\n\nLatest active {name} code: {code['code']}{reward}"
+        suggestions.append({
+            "author": "RBX Codes",
+            "text": f"Copy-ready reply for {game['name']}",
+            "url": f"https://rbxcodes.online/codes/{game['slug']}",
+            "reply": reply,
+            "reason": f"Fallback · {game['name']} · {code['code']}",
+            "intentUrl": "",
+            "fallback": True,
+        })
+
+    searches = [
+        {"label": 'roblox codes', "url": "https://x.com/search?q=roblox%20codes&f=live"},
+        {"label": 'roblox code', "url": "https://x.com/search?q=roblox%20code&f=live"},
+    ]
+    for _, game, _ in top_games:
+        name = _clean_game_name(game["name"])
+        query = urllib.parse.quote(f"{name} codes")
+        searches.append({
+            "label": f"{name} codes",
+            "url": f"https://x.com/search?q={query}&f=live",
+        })
+    return suggestions, searches
+
+
+def render_html_email(
+    suggestions: list[dict],
+    notes: list[str],
+    now: datetime | None = None,
+    searches: list[dict] | None = None,
+) -> tuple[str, str]:
     now = now or utc_now()
     date_label = now.strftime("%d.%m.%Y")
     subject = f"RBX Codes – X Antwort-Liste ({date_label}) · {len(suggestions)} Vorschläge"
 
     cards: list[str] = []
     for i, item in enumerate(suggestions, start=1):
+        reply_text = html.escape(str(item["reply"]))
+        reason = html.escape(str(item["reason"]))
+        if item.get("fallback"):
+            game_url = html.escape(str(item["url"]), quote=True)
+            cards.append(
+                f"""
+                <div style="border:1px solid #3e332c;border-radius:12px;padding:16px;margin-bottom:14px;background:#211a17;">
+                  <div style="font-size:13px;color:#beaea2;margin-bottom:8px;"><strong>#{i} · {reason}</strong></div>
+                  <div style="font-size:14px;color:#f9f4ec;background:#2d2420;padding:12px;border-radius:8px;margin-bottom:12px;white-space:pre-wrap;">{reply_text}</div>
+                  <a href="{game_url}" style="color:#ff7c0d;text-decoration:none;font-size:13px;">Spielseite und aktive Codes ↗</a>
+                </div>
+                """.strip()
+            )
+            continue
+
         author = html.escape(str(item["author"]))
         post_url = html.escape(str(item["url"]), quote=True)
         post_text = html.escape(str(item["text"])[:240])
-        reply_text = html.escape(str(item["reply"]))
-        reason = html.escape(str(item["reason"]))
         intent_url = html.escape(str(item["intentUrl"]), quote=True)
         cards.append(
             f"""
-            <div style="border:1px solid #e2e8f0;border-radius:12px;padding:16px;margin-bottom:14px;background:#ffffff;">
-              <div style="font-size:13px;color:#64748b;margin-bottom:6px;">
+            <div style="border:1px solid #3e332c;border-radius:12px;padding:16px;margin-bottom:14px;background:#211a17;">
+              <div style="font-size:13px;color:#beaea2;margin-bottom:6px;">
                 <strong>#{i} · @{author}</strong> · {reason} ·
-                <a href="{post_url}" style="color:#2563eb;text-decoration:none;">Original-Post ansehen</a>
+                <a href="{post_url}" style="color:#ff7c0d;text-decoration:none;">Original-Post ansehen</a>
               </div>
-              <div style="font-size:14px;color:#334155;background:#f8fafc;padding:10px 12px;border-radius:8px;margin-bottom:10px;">
+              <div style="font-size:14px;color:#f9f4ec;background:#2d2420;padding:10px 12px;border-radius:8px;margin-bottom:10px;">
                 {post_text}
               </div>
-              <div style="font-size:15px;color:#0f172a;margin-bottom:12px;">
+              <div style="font-size:15px;color:#f9f4ec;margin-bottom:12px;">
                 <strong>Vorschlag:</strong><br>{reply_text}
               </div>
-              <a href="{intent_url}" style="display:inline-block;background:#0f172a;color:#ffffff;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;">
+              <a href="{intent_url}" style="display:inline-block;background:#ff7c0d;color:#211a17;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;">
                 Auf X antworten ↗
               </a>
             </div>
@@ -316,32 +434,44 @@ def render_html_email(suggestions: list[dict], notes: list[str], now: datetime |
 
     if not cards:
         cards.append(
-            '<div style="padding:16px;border-radius:12px;background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;">'
-            "Heute konnten keine frischen X-Posts abgerufen werden. Prüfe die Hinweise unten."
+            '<div style="padding:16px;border-radius:12px;background:#2d2420;border:1px solid #3e332c;color:#f9f4ec;">'
+            "Heute sind keine aktiven Codes für Antwortvorschläge verfügbar."
             "</div>"
+        )
+
+    searches_html = ""
+    if searches:
+        links = "".join(
+            f'<li style="margin:8px 0;"><a href="{html.escape(str(item["url"]), quote=True)}" style="color:#ff7c0d;text-decoration:none;">{html.escape(str(item["label"]))} ↗</a></li>'
+            for item in searches
+        )
+        searches_html = (
+            '<div style="border:1px solid #3e332c;border-radius:12px;padding:16px;margin:18px 0;background:#211a17;color:#f9f4ec;">'
+            '<strong style="color:#f9f4ec;">Live-Suchen auf X</strong>'
+            f'<ul style="padding-left:20px;margin-bottom:0;">{links}</ul></div>'
         )
 
     notes_html = ""
     if notes:
         items_li = "".join(f"<li>{html.escape(n)}</li>" for n in notes)
-        notes_html = f'<div style="font-size:12px;color:#64748b;margin-top:16px;"><strong>Hinweise:</strong><ul>{items_li}</ul></div>'
+        notes_html = f'<div style="font-size:12px;color:#beaea2;margin-top:16px;"><strong>Hinweise:</strong><ul>{items_li}</ul></div>'
 
     body = f"""<!doctype html>
 <html lang="de">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
-<body style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f1f5f9;margin:0;padding:16px;">
+<body style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#120e0c;margin:0;padding:16px;">
   <div style="max-width:640px;margin:0 auto;">
-    <h2 style="color:#0f172a;margin:0 0 6px;">RBX Codes – Tägliche X Antwort-Liste</h2>
-    <p style="color:#475569;font-size:14px;margin:0 0 18px;">
-      Tippe bei einer passenden Antwort auf <strong>Auf X antworten</strong>. X öffnet sich mit dem fertigen Text — du drückst nur noch auf Antworten. Es wird nichts automatisch gepostet.
+    <h2 style="color:#f9f4ec;margin:0 0 6px;">RBX Codes – Tägliche X Antwort-Liste</h2>
+    <p style="color:#beaea2;font-size:14px;margin:0 0 18px;">
+      Kopiere einen passenden Text und füge ihn selbst als Antwort auf X ein. Nichts wird automatisch gepostet.
     </p>
     {"".join(cards)}
+    {searches_html}
     {notes_html}
   </div>
 </body>
 </html>"""
     return subject, body
-
 
 def send_via_mailer(
     subject: str,
@@ -410,7 +540,16 @@ def run(args, *, fetcher=None, opener=None, sleeper=None, sender=None, now: date
             }
         )
 
-    subject, html_body = render_html_email(suggestions, notes, now=now)
+    searches: list[dict] = []
+    if not suggestions:
+        fallback, searches = build_fallback_suggestions(games, limit=8, rotation=now.timetuple().tm_yday)
+        suggestions = fallback
+        if fallback:
+            notes.append("X-Posts waren nicht abrufbar. Die Antworttexte basieren auf den neuesten aktiven Codes aus dem lokalen Tagesbestand.")
+        else:
+            notes.append("X-Posts waren nicht abrufbar und es liegen keine aktiven Codes für den Fallback vor.")
+
+    subject, html_body = render_html_email(suggestions, notes, now=now, searches=searches)
     out_path = root / "output" / "social" / "x-reply-list-preview.html"
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(html_body, encoding="utf-8")
@@ -418,7 +557,7 @@ def run(args, *, fetcher=None, opener=None, sleeper=None, sender=None, now: date
     # Never log email addresses or secrets in public workflow logs!
     print(f"Prepared X reply list: {len(suggestions)} suggestions (notes={len(notes)}).")
     for item in suggestions[:5]:
-        print(f"  - @{item['author']} ({item['reason']})")
+        print(f"  - {item['reason']}")
 
     if args.dry_run:
         return {"count": len(suggestions), "sent": False, "dryRun": True, "previewPath": str(out_path), "notes": notes}

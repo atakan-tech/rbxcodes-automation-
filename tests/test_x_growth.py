@@ -245,6 +245,57 @@ class TestXReplyList(unittest.TestCase):
         self.assertIn("Auf X antworten", html_body)
 
 
+    def test_empty_x_results_builds_copy_ready_code_fallback_and_live_searches(self):
+        games = [
+            _sample_game("rivals", "RIVALS", [
+                {"code": "NEW_RIVALS", "reward": "1 Wrap", "addedAt": "2026-12-21T18:00:00Z", "status": "active"},
+                {"code": "OLD_RIVALS", "reward": "Old", "addedAt": "2026-12-18T10:00:00Z", "status": "active"},
+                {"code": "EXPIRED", "reward": "", "addedAt": "2026-12-21T19:00:00Z", "status": "expired"},
+            ]),
+            _sample_game("fisch", "Fisch", [{"code": "FISCH_NEW", "reward": "Bait", "addedAt": "2026-12-21T17:00:00Z", "status": "active"}]),
+            _sample_game("blox-fruits", "Blox Fruits", [{"code": "BLOX_NEW", "reward": "2x EXP", "addedAt": "2026-12-21T16:00:00Z", "status": "active"}]),
+        ]
+        suggestions, searches = run_x_reply_list.build_fallback_suggestions(games, limit=8, rotation=0)
+        self.assertEqual(len(suggestions), 8)
+        self.assertEqual(len(searches), 5)
+        self.assertIn("NEW_RIVALS", suggestions[0]["reply"])
+        self.assertNotIn("OLD_RIVALS", suggestions[0]["reply"])
+        self.assertNotIn("EXPIRED", suggestions[0]["reply"])
+        self.assertIn("https://rbxcodes.online/codes/", suggestions[0]["reply"])
+        self.assertTrue(all(item["fallback"] for item in suggestions))
+        self.assertEqual(searches[0]["url"], "https://x.com/search?q=roblox%20codes&f=live")
+        self.assertIn("RIVALS%20codes", searches[2]["url"])
+
+        subject, body = run_x_reply_list.render_html_email(suggestions, ["X HTTP 429"], searches=searches)
+        self.assertIn("8 Vorschläge", subject)
+        self.assertIn("Live-Suchen auf X", body)
+        self.assertIn("Kopiere einen passenden Text", body)
+        self.assertNotIn("OLD_RIVALS", body)
+        self.assertIn("fisch", body)
+        self.assertNotIn("<pre", body)
+        self.assertIn("white-space:pre-wrap", body)
+        self.assertIn("Nichts wird automatisch gepostet", body)
+
+    def test_fallback_uses_selina_texts_and_rotates_daily(self):
+        self.assertEqual(len(run_x_reply_list.FALLBACK_REPLY_TEMPLATES), 8)
+        games = [_sample_game("rivals", "RIVALS", [{"code": "NEW_RIVALS", "status": "active", "addedAt": "2026-12-21T18:00:00Z"}])]
+        a, _ = run_x_reply_list.build_fallback_suggestions(games, rotation=3)
+        b, _ = run_x_reply_list.build_fallback_suggestions(games, rotation=3)
+        c, _ = run_x_reply_list.build_fallback_suggestions(games, rotation=4)
+        self.assertEqual([x["reply"] for x in a], [x["reply"] for x in b])
+        self.assertEqual(a[1]["reply"], c[0]["reply"])
+        self.assertTrue(a[0]["reply"].startswith(run_x_reply_list.FALLBACK_REPLY_TEMPLATES[3].format(game="RIVALS", link="https://rbxcodes.online/codes/rivals")))
+        self.assertNotIn("{", a[0]["reply"])
+
+    def test_fallback_without_active_codes_returns_empty(self):
+        games = [_sample_game("empty-game", "Empty Game", [
+            {"code": "DEAD", "status": "expired", "addedAt": "2026-12-21T18:00:00Z"}
+        ])]
+        suggestions, searches = run_x_reply_list.build_fallback_suggestions(games)
+        self.assertEqual(suggestions, [])
+        self.assertEqual(searches, [])
+
+
     def test_send_via_mailer_posts_bearer_json(self):
         captured = {}
 
