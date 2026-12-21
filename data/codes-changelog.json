@@ -1,5 +1,18 @@
 {
-  "generatedAt": "2026-12-20T20:49:44Z",
-  "discovered": [],
+  "generatedAt": "2026-12-21T02:34:14Z",
+  "discovered": [
+    {
+      "gameSlug": "update-2-5-silver-gym",
+      "gameName": "[UPDATE 3.0]  Silver Gym",
+      "universeId": 10772698331,
+      "code": "VERSION3",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/73584484206494",
+      "firstSeenAt": "2026-12-21T02:34:14Z",
+      "lastCheckedAt": "2026-12-21T02:34:14Z",
+      "source": "roblox-description"
+    }
+  ],
   "removed": []
 }
