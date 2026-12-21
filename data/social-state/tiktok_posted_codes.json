@@ -2,6 +2,24 @@
   "channel": "tiktok @rbxcodes8",
   "posts": [
     {
+      "id": "6b298234863ca9cf1ddbab38",
+      "status": "scheduled",
+      "game": "[1 DAY] DUMMY COUNTER YOUR FRIENDS",
+      "slug": "dummy-counter-your-friends",
+      "codes": [
+        "BESTDEV",
+        "DEATH",
+        "FRAMES",
+        "GOAT",
+        "HATCH",
+        "KAGE",
+        "MEH",
+        "MELON",
+        "NOBLOOD"
+      ],
+      "postedAt": "2026-12-21T19:47:00Z"
+    },
+    {
       "id": "6b2943a9b8d896cf24feb7fd",
       "status": "scheduled",
       "game": "BlockSpin",
@@ -1350,6 +1368,20 @@
         "ZO40UO"
       ],
       "postedAt": "2026-12-21T15:20:09Z"
+    },
+    "dummy-counter-your-friends": {
+      "codes": [
+        "BESTDEV",
+        "DEATH",
+        "FRAMES",
+        "GOAT",
+        "HATCH",
+        "KAGE",
+        "MEH",
+        "MELON",
+        "NOBLOOD"
+      ],
+      "postedAt": "2026-12-21T19:47:00Z"
     }
   }
 }
