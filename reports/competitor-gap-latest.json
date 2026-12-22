@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22 18:16 UTC",
+  "generated": "2026-12-22 18:43 UTC",
   "firecrawl_credits_used": 0,
   "sources": [
     {
@@ -26,10 +26,22 @@
     "from_sitemap_en": 489,
     "hub_pages_checked": 1
   },
-  "competitor_games_total": 335,
-  "present_on_rbxcodes": 199,
+  "competitor_games_total": 334,
+  "present_on_rbxcodes": 198,
   "missing_count": 136,
   "missing": [
+    {
+      "name": "Raise An Ant Colony",
+      "competitor_slug": "raise-an-ant-colony",
+      "sources": [
+        "beebom.com",
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/raise-an-ant-colony",
+        "https://beebom.com/raise-an-ant-colony-codes/"
+      ]
+    },
     {
       "name": "Anime Brawlers Simulator",
       "competitor_slug": "anime-brawlers-simulator",
@@ -129,16 +141,6 @@
       ]
     },
     {
-      "name": "Shinobi Origins",
-      "competitor_slug": "shinobi-origins",
-      "sources": [
-        "beebom.com"
-      ],
-      "competitor_urls": [
-        "https://beebom.com/shinobi-origins-codes/"
-      ]
-    },
-    {
       "name": "Don't Steal My Eggs!",
       "competitor_slug": "dont-steal-my-eggs",
       "sources": [
@@ -146,6 +148,16 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/dont-steal-my-eggs"
+      ]
+    },
+    {
+      "name": "Shinobi Origins",
+      "competitor_slug": "shinobi-origins",
+      "sources": [
+        "beebom.com"
+      ],
+      "competitor_urls": [
+        "https://beebom.com/shinobi-origins-codes/"
       ]
     },
     {
@@ -229,16 +241,6 @@
       ]
     },
     {
-      "name": "For Glory",
-      "competitor_slug": "for-glory",
-      "sources": [
-        "beebom.com"
-      ],
-      "competitor_urls": [
-        "https://beebom.com/for-glory-codes/"
-      ]
-    },
-    {
       "name": "Adopt Me",
       "competitor_slug": "adopt-me",
       "sources": [
@@ -249,13 +251,13 @@
       ]
     },
     {
-      "name": "Pixel Zombie Arena",
-      "competitor_slug": "pixel-zombie-arena",
+      "name": "For Glory",
+      "competitor_slug": "for-glory",
       "sources": [
         "beebom.com"
       ],
       "competitor_urls": [
-        "https://beebom.com/pixel-zombie-arena-codes/"
+        "https://beebom.com/for-glory-codes/"
       ]
     },
     {
@@ -266,6 +268,16 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/bitwalls"
+      ]
+    },
+    {
+      "name": "Pixel Zombie Arena",
+      "competitor_slug": "pixel-zombie-arena",
+      "sources": [
+        "beebom.com"
+      ],
+      "competitor_urls": [
+        "https://beebom.com/pixel-zombie-arena-codes/"
       ]
     },
     {
@@ -1016,16 +1028,6 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/super-league-soccer"
-      ]
-    },
-    {
-      "name": "Raise An Ant Colony",
-      "competitor_slug": "raise-an-ant-colony",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/raise-an-ant-colony"
       ]
     },
     {
