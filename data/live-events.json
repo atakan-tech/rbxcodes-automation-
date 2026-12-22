@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:52:01Z",
+  "generatedAt": "2026-12-22T18:51:49Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -423,10 +423,10 @@
       "slug": "99-nights-in-the-forest",
       "gameName": "99 Nights in the Forest",
       "title": "CHRISTMAS WEEK 2",
-      "description": "More info coming soon",
+      "description": "Christmas week 2 is here:\n\nTalk to the elf near the santa sack, it wants you to build 3 new structures.\n\nEach one gives a reward\n- Christmas furniture bench\n- Zamboni (make your own ice paths to skate on\n- Christmas Light upgrades to two structures in your base\n\nAmong other benefits the structures offer\n\n",
       "startTime": "2026-12-22T18:30:50.041+00:00",
       "endTime": "2026-12-29T09:55:50.041+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/2841170468698980947",
       "rbxcodesUrl": "https://rbxcodes.online/codes/99-nights-in-the-forest"
     },
@@ -509,19 +509,6 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/volleyball-legends"
     },
     {
-      "eventId": "8387710862753923673",
-      "universeId": 16680835,
-      "slug": "notoriety-a-payday-experience",
-      "gameName": "Notoriety: A PAYDAY® Experience",
-      "title": "Card Shop Heist!",
-      "description": "🃏A new opportunity has shown up in an unlikely place. Lots of money is moving in this shop, a lot more than what you'd expect. Let's get in on the real operation. \n\nCard Shop is a new heist coming to Notoriety: A PAYDAY® Experience! Take the loud approach or sneak in via stealth, but don't ever lower your guard. Will you pull a God Pack?\n\n📌Exact time of release is subject to change.",
-      "startTime": "2026-12-23T17:00:57.751+00:00",
-      "endTime": "2027-01-01T07:55:57.751+00:00",
-      "eventStatus": "upcoming",
-      "eventUrl": "https://www.roblox.com/events/8387710862753923673",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/notoriety-a-payday-experience"
-    },
-    {
       "eventId": "6346124169257812582",
       "universeId": 5569032992,
       "slug": "dandy-s-world",
@@ -533,6 +520,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/6346124169257812582",
       "rbxcodesUrl": "https://rbxcodes.online/codes/dandy-s-world"
+    },
+    {
+      "eventId": "8387710862753923673",
+      "universeId": 16680835,
+      "slug": "notoriety-a-payday-experience",
+      "gameName": "Notoriety: A PAYDAY® Experience",
+      "title": "Card Shop Heist!",
+      "description": "🃏A new opportunity has shown up in an unlikely place. Lots of money is moving in this shop, a lot more than what you'd expect. Let's get in on the real operation. \n\nCard Shop is a new heist coming to Notoriety: A PAYDAY® Experience! Take the loud approach or sneak in via stealth, but don't ever lower your guard. Will you pull a God Pack?\n\n📌Exact time of release is subject to change.",
+      "startTime": "2026-12-24T02:00:57.751+00:00",
+      "endTime": "2027-01-01T07:55:57.751+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/8387710862753923673",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/notoriety-a-payday-experience"
     },
     {
       "eventId": "6616118799250883210",
@@ -787,7 +787,7 @@
       "slug": "steal-an-anime-pack",
       "gameName": "Steal an Anime Pack",
       "title": "AWAKENINGS, XMAS + AA",
-      "description": "",
+      "description": "NEW SHOP",
       "startTime": "2026-12-26T14:15:46.996+00:00",
       "endTime": "2026-12-28T09:00:46.996+00:00",
       "eventStatus": "upcoming",
