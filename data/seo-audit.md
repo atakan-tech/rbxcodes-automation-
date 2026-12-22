@@ -1,6 +1,6 @@
 # SEO-Audit
 
-Letzte Prüfung: 2026-12-22 12:19 UTC
+Letzte Prüfung: 2026-12-22 12:53 UTC
 
 ## Zusammenfassung
 
