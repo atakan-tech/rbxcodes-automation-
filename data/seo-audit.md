@@ -1,6 +1,6 @@
 # SEO-Audit
 
-Letzte Prüfung: 2026-12-22 12:53 UTC
+Letzte Prüfung: 2026-12-22 18:20 UTC
 
 ## Zusammenfassung
 
@@ -160,6 +160,7 @@ Letzte Prüfung: 2026-12-22 12:53 UTC
 - https://rbxcodes.online/codes/car-dealership-tycoon - fehlt: pt
 - https://rbxcodes.online/codes/car-driving-indonesia - fehlt: pt
 - https://rbxcodes.online/codes/car-duels - fehlt: pt
+- https://rbxcodes.online/codes/card-wars - fehlt: pt
 - https://rbxcodes.online/codes/case-simulator-rng - fehlt: pt
 - https://rbxcodes.online/codes/castle-tycoon - fehlt: pt
 - https://rbxcodes.online/codes/catboy-cafe - fehlt: pt
@@ -290,9 +291,8 @@ Letzte Prüfung: 2026-12-22 12:53 UTC
 - https://rbxcodes.online/codes/jailbird - fehlt: pt
 - https://rbxcodes.online/codes/jailbreak - fehlt: pt
 - https://rbxcodes.online/codes/jujutsu-beatdown-v2 - fehlt: pt
+- https://rbxcodes.online/codes/jujutsu-bit - fehlt: pt
 - https://rbxcodes.online/codes/jujutsu-farm - fehlt: pt
-- https://rbxcodes.online/codes/jujutsu-infinite - fehlt: pt
-- https://rbxcodes.online/codes/jujutsu-ragdoll-sandbox - fehlt: pt
 
 ## Hinweise
 
