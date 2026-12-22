@@ -850,7 +850,8 @@
     "772a4bca1e456e54",
     "664d05d69fdf41e9",
     "bbea33615706881d",
-    "7f7641f9ddfe1879"
+    "7f7641f9ddfe1879",
+    "8594cf7bf31c9b3d"
   ],
   "_last_x_template": 6,
   "_instant_post_timestamps": [
@@ -980,5 +981,11 @@
     "200KLIKES",
     "220KLIKES",
     "240KLIKES"
+  ],
+  "chessbox": [
+    "CHESSPASS",
+    "NOCLIP",
+    "SPECTATE",
+    "UPDATE3"
   ]
 }
