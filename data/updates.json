@@ -1,17 +1,29 @@
 {
-  "generatedAt": "2026-12-22T00:42:03Z",
+  "generatedAt": "2026-12-22T01:07:01Z",
   "updates": [
     {
       "universeId": 10773025436,
       "placeId": 126607615038559,
       "slug": "link-start",
       "name": "Link Start",
-      "updatedAt": "2026-12-22T00:39:13.58Z",
-      "previousUpdatedAt": "2026-12-22T00:02:49.468Z",
+      "updatedAt": "2026-12-22T01:03:45.632Z",
+      "previousUpdatedAt": "2026-12-22T00:39:13.58Z",
       "summary": "Exploiting will result in a permanent ban.\nCredits to Blotnik for clothing.",
       "iconUrl": "https://tr.rbxcdn.com/180DAY-c08893344ef2cbd55565bcf177c7828a/256/256/Image/Png/noFilter",
       "robloxUrl": "https://www.roblox.com/games/126607615038559",
       "rbxcodesUrl": "https://rbxcodes.online/codes/link-start"
+    },
+    {
+      "universeId": 10776505075,
+      "placeId": 125668991074299,
+      "slug": "build-an-ai",
+      "name": "Build an AI",
+      "updatedAt": "2026-12-22T00:50:12.916Z",
+      "previousUpdatedAt": "2026-12-21T22:38:17.596Z",
+      "summary": "Build a computer by hand in your garage, plug it in and train your very own AI. Then grow it into a whole data center!\n📦 Carry the boxes in and fit every part yourself: cards, chips, fans and power\n🔌 Plug in every cable, but don't trip the breaker or let the room overheat\n🤖 Watch your AI learn on screen, generation after generation, and earn cash from it\n🏆 Ace its tests for an S grade and climb the Top models board\n🏙️ Move from your garage to a city loft, then a brick warehouse full of server",
+      "iconUrl": "https://tr.rbxcdn.com/180DAY-cebde174f8b990c8b18995450fc47b24/256/256/Image/Png/noFilter",
+      "robloxUrl": "https://www.roblox.com/games/125668991074299",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/build-an-ai"
     },
     {
       "universeId": 10776692342,
@@ -36,18 +48,6 @@
       "iconUrl": "https://tr.rbxcdn.com/180DAY-cd6cb3d4f256072bdca899b969925777/256/256/Image/Png/noFilter",
       "robloxUrl": "https://www.roblox.com/games/166986752",
       "rbxcodesUrl": "https://rbxcodes.online/codes/plane-crazy-update"
-    },
-    {
-      "universeId": 10776505075,
-      "placeId": 125668991074299,
-      "slug": "build-an-ai",
-      "name": "Build an AI",
-      "updatedAt": "2026-12-21T22:38:17.596Z",
-      "previousUpdatedAt": "2026-12-21T22:30:13.069Z",
-      "summary": "Build a computer by hand in your garage, plug it in and train your very own AI. Then grow it into a whole data center!\n📦 Carry the boxes in and fit every part yourself: cards, chips, fans and power\n🔌 Plug in every cable, but don't trip the breaker or let the room overheat\n🤖 Watch your AI learn on screen, generation after generation, and earn cash from it\n🏆 Ace its tests for an S grade and climb the Top models board\n🏙️ Move from your garage to a city loft, then a brick warehouse full of server",
-      "iconUrl": "https://tr.rbxcdn.com/180DAY-cebde174f8b990c8b18995450fc47b24/256/256/Image/Png/noFilter",
-      "robloxUrl": "https://www.roblox.com/games/125668991074299",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/build-an-ai"
     },
     {
       "universeId": 83148140,
