@@ -2,6 +2,18 @@
   "channel": "tiktok @rbxcodes8",
   "posts": [
     {
+      "id": "6b2adab697b6cc5521575edb",
+      "status": "scheduled",
+      "game": "[KILLER QUEEN + TRADING] The Bizarre Journey",
+      "slug": "the-bizarre-journey",
+      "codes": [
+        "15kLikes",
+        "2MVisits",
+        "CLICKBOOM!"
+      ],
+      "postedAt": "2026-12-22T20:16:54Z"
+    },
+    {
       "id": "6b2ad3dd686d599fa873d6f9",
       "status": "scheduled",
       "game": "(UPDATE!) West Malaysia Driving",
@@ -1518,6 +1530,14 @@
         "F1SH1NG"
       ],
       "postedAt": "2026-12-22T19:47:41Z"
+    },
+    "the-bizarre-journey": {
+      "codes": [
+        "15kLikes",
+        "2MVisits",
+        "CLICKBOOM!"
+      ],
+      "postedAt": "2026-12-22T20:16:54Z"
     }
   }
 }
