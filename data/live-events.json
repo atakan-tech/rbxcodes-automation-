@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:22:26Z",
+  "generatedAt": "2026-12-22T11:20:48Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -884,6 +884,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/1221844923723154077",
       "rbxcodesUrl": "https://rbxcodes.online/codes/upd-horrific-housing"
+    },
+    {
+      "eventId": "6455790855262438156",
+      "universeId": 10147028504,
+      "slug": "anime-tycoon-x",
+      "gameName": "Anime Tycoon X",
+      "title": "???",
+      "description": "",
+      "startTime": "2027-01-30T19:34:50.634+00:00",
+      "endTime": "2027-02-01T05:55:50.634+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/6455790855262438156",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/anime-tycoon-x"
     },
     {
       "eventId": "4476674543904883324",
