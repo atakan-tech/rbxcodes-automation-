@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-22T21:21:02Z",
+  "generatedAt": "2026-12-22T21:24:28Z",
   "dryRun": false,
   "sources": [
     "https://apis.roblox.com/explore-api/v1/get-sorts",
     "https://apis.roblox.com/search-api/omni-search",
     "https://games.roblox.com/v1/games"
   ],
-  "candidateCount": 432,
+  "candidateCount": 445,
   "unseenCount": 90,
   "qualifiedCount": 0,
   "errors": [
-    "roblox-search 'new codes' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=new+codes&sessionId=187a5b01-b693-4991-86de-c550629bdd74&pageType=all",
-    "roblox-search 'simulator codes' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=simulator+codes&sessionId=187a5b01-b693-4991-86de-c550629bdd74&pageType=all",
-    "roblox-search 'obby' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=obby&sessionId=187a5b01-b693-4991-86de-c550629bdd74&pageType=all",
-    "roblox-search 'tycoon' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=tycoon&sessionId=187a5b01-b693-4991-86de-c550629bdd74&pageType=all"
+    "roblox-search 'new codes' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=new+codes&sessionId=4e57dfdb-bfed-4f40-bb7a-42d6c12d4c34&pageType=all",
+    "roblox-search 'anime codes' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=anime+codes&sessionId=4e57dfdb-bfed-4f40-bb7a-42d6c12d4c34&pageType=all",
+    "roblox-search 'obby' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=obby&sessionId=4e57dfdb-bfed-4f40-bb7a-42d6c12d4c34&pageType=all",
+    "roblox-search 'horror' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=horror&sessionId=4e57dfdb-bfed-4f40-bb7a-42d6c12d4c34&pageType=all"
   ],
   "addedGames": []
 }
