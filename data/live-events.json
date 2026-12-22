@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:36:52Z",
+  "generatedAt": "2026-12-22T07:22:12Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -767,6 +767,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/3199380767316771378",
       "rbxcodesUrl": "https://rbxcodes.online/codes/sol-s-rng-x-ado"
+    },
+    {
+      "eventId": "3542990286493975162",
+      "universeId": 10701622575,
+      "slug": "steal-an-anime-pack",
+      "gameName": "Steal an Anime Pack",
+      "title": "AWAKENINGS, XMAS + AA",
+      "description": "",
+      "startTime": "2026-12-26T14:15:46.996+00:00",
+      "endTime": "2026-12-28T09:00:46.996+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/3542990286493975162",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/steal-an-anime-pack"
     },
     {
       "eventId": "1941541929177186935",
