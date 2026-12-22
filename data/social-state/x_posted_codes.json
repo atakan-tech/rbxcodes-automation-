@@ -847,7 +847,8 @@
     "df84b65b6a5a6d43",
     "7d5c2af882d5bad3",
     "e79c61ba7514471b",
-    "772a4bca1e456e54"
+    "772a4bca1e456e54",
+    "664d05d69fdf41e9"
   ],
   "_last_x_template": 6,
   "_instant_post_timestamps": [
@@ -962,5 +963,10 @@
     "LIKES100",
     "LIKES1000",
     "LIKES500"
+  ],
+  "square-up": [
+    "SQUAREUP",
+    "STREETTEAM",
+    "THEPIT"
   ]
 }
