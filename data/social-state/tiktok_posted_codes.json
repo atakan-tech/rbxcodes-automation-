@@ -2,6 +2,19 @@
   "channel": "tiktok @rbxcodes8",
   "posts": [
     {
+      "id": "6b2a9555d65edebd813abad1",
+      "status": "scheduled",
+      "game": "✨Dead Spells✨ [🎄 CHRISTMAS PART 4 🎄]",
+      "slug": "dead-spells-christmas-part-3",
+      "codes": [
+        "118KFAVORITES",
+        "131KMEMBERS",
+        "34MVISITS",
+        "72KLIKES"
+      ],
+      "postedAt": "2026-12-22T15:20:54Z"
+    },
+    {
       "id": "6b2a8d613bd3059e06eb80f8",
       "status": "scheduled",
       "game": "Climb Keyboard Gummy Bear ASMR Tower",
@@ -1476,6 +1489,15 @@
         "SUPERSTAR"
       ],
       "postedAt": "2026-12-22T14:46:57Z"
+    },
+    "dead-spells-christmas-part-3": {
+      "codes": [
+        "118KFAVORITES",
+        "131KMEMBERS",
+        "34MVISITS",
+        "72KLIKES"
+      ],
+      "postedAt": "2026-12-22T15:20:54Z"
     }
   }
 }
