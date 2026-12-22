@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-22T00:18:49Z",
+  "generatedAt": "2026-12-22T00:26:07Z",
   "dryRun": false,
   "sources": [
     "https://apis.roblox.com/explore-api/v1/get-sorts",
     "https://apis.roblox.com/search-api/omni-search",
     "https://games.roblox.com/v1/games"
   ],
-  "candidateCount": 429,
-  "unseenCount": 71,
+  "candidateCount": 553,
+  "unseenCount": 109,
   "qualifiedCount": 0,
-  "errors": [
-    "roblox-search 'simulator codes' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=simulator+codes&sessionId=4346b1c5-6458-4fdd-a1dd-e7f57b6b4cc3&pageType=all",
-    "roblox-search 'anime codes' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=anime+codes&sessionId=4346b1c5-6458-4fdd-a1dd-e7f57b6b4cc3&pageType=all",
-    "roblox-search 'tycoon' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=tycoon&sessionId=4346b1c5-6458-4fdd-a1dd-e7f57b6b4cc3&pageType=all",
-    "roblox-search 'horror' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=horror&sessionId=4346b1c5-6458-4fdd-a1dd-e7f57b6b4cc3&pageType=all"
-  ],
+  "errors": [],
   "addedGames": []
 }
