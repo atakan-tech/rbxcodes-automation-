@@ -1,5 +1,30 @@
 {
-  "generatedAt": "2026-12-22T05:18:49Z",
-  "discovered": [],
+  "generatedAt": "2026-12-22T06:20:52Z",
+  "discovered": [
+    {
+      "gameSlug": "update-3-torqx-racing",
+      "gameName": "[UPDATE 4❄️] TorqX Racing ",
+      "universeId": 10772018121,
+      "code": "500K_VISITS",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/73013711997699",
+      "firstSeenAt": "2026-12-22T06:20:52Z",
+      "lastCheckedAt": "2026-12-22T06:20:52Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "update-3-torqx-racing",
+      "gameName": "[UPDATE 4❄️] TorqX Racing ",
+      "universeId": 10772018121,
+      "code": "UPDATE_4",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/73013711997699",
+      "firstSeenAt": "2026-12-22T06:20:52Z",
+      "lastCheckedAt": "2026-12-22T06:20:52Z",
+      "source": "roblox-description"
+    }
+  ],
   "removed": []
 }
