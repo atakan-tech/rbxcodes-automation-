@@ -1,14 +1,32 @@
 {
-  "generatedAt": "2026-12-22T11:11:06Z",
+  "generatedAt": "2026-12-22T11:16:03Z",
   "dryRun": false,
   "sources": [
     "https://apis.roblox.com/explore-api/v1/get-sorts",
     "https://apis.roblox.com/search-api/omni-search",
     "https://games.roblox.com/v1/games"
   ],
-  "candidateCount": 559,
-  "unseenCount": 116,
-  "qualifiedCount": 0,
-  "errors": [],
-  "addedGames": []
+  "candidateCount": 439,
+  "unseenCount": 91,
+  "qualifiedCount": 1,
+  "errors": [
+    "roblox-search 'new codes' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=new+codes&sessionId=9ff16cab-a48a-4494-84ae-154a6eebfa36&pageType=all",
+    "roblox-search 'simulator codes' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=simulator+codes&sessionId=9ff16cab-a48a-4494-84ae-154a6eebfa36&pageType=all",
+    "roblox-search 'obby' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=obby&sessionId=9ff16cab-a48a-4494-84ae-154a6eebfa36&pageType=all",
+    "roblox-search 'tycoon' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=tycoon&sessionId=9ff16cab-a48a-4494-84ae-154a6eebfa36&pageType=all"
+  ],
+  "addedGames": [
+    {
+      "universeId": 10147028504,
+      "placeId": 110632834631672,
+      "slug": "anime-tycoon-x",
+      "name": "Anime Tycoon X",
+      "codes": [
+        "WELCOME",
+        "1KLIKES",
+        "2KWOW"
+      ],
+      "url": "https://rbxcodes.online/codes/anime-tycoon-x"
+    }
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:14:15Z",
+  "generatedAt": "2026-12-22T11:16:03Z",
   "checkedGames": {
     "1-assassin-leveling": "2026-12-22T11:14:15Z",
     "1-crush-the-floor": "2026-12-22T11:14:15Z",
@@ -26,6 +26,7 @@
     "anime-crusaders-x": "2026-12-22T11:14:15Z",
     "anime-pixel-defense": "2026-12-22T11:14:15Z",
     "anime-pixel-legends": "2026-12-22T11:14:15Z",
+    "anime-tycoon-x": "2026-12-22T11:16:03Z",
     "apocalypse-rising-2": "2026-12-22T11:14:15Z",
     "arsenal": "2026-12-22T11:14:15Z",
     "assassin-holidays": "2026-12-22T11:14:15Z",
@@ -560,6 +561,42 @@
       "sourceUrl": "https://www.roblox.com/games/76021891084354",
       "firstSeenAt": "2026-12-19T05:10:12Z",
       "lastCheckedAt": "2026-12-19T05:10:12Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "anime-tycoon-x",
+      "gameName": "Anime Tycoon X",
+      "universeId": 10147028504,
+      "code": "1KLIKES",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/110632834631672",
+      "firstSeenAt": "2026-12-22T11:16:03Z",
+      "lastCheckedAt": "2026-12-22T11:16:03Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "anime-tycoon-x",
+      "gameName": "Anime Tycoon X",
+      "universeId": 10147028504,
+      "code": "2KWOW",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/110632834631672",
+      "firstSeenAt": "2026-12-22T11:16:03Z",
+      "lastCheckedAt": "2026-12-22T11:16:03Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "anime-tycoon-x",
+      "gameName": "Anime Tycoon X",
+      "universeId": 10147028504,
+      "code": "WELCOME",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/110632834631672",
+      "firstSeenAt": "2026-12-22T11:16:03Z",
+      "lastCheckedAt": "2026-12-22T11:16:03Z",
       "source": "roblox-description"
     },
     {

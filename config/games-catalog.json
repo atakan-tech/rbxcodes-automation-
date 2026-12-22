@@ -1,6 +1,6 @@
 {
   "curatedCount": 31,
-  "totalCount": 3208,
+  "totalCount": 3209,
   "games": [
     {
       "universeId": 10774764208,
@@ -218,6 +218,13 @@
       "slug": "link-start",
       "name": "Link Start",
       "curated": true
+    },
+    {
+      "universeId": 10147028504,
+      "placeId": 110632834631672,
+      "slug": "anime-tycoon-x",
+      "name": "Anime Tycoon X",
+      "curated": false
     },
     {
       "universeId": 10783605615,
