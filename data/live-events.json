@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:26:57Z",
+  "generatedAt": "2026-12-22T23:12:11Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -806,6 +806,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/170642369557955122",
       "rbxcodesUrl": "https://rbxcodes.online/codes/chop-a-tree-and-grow-an-egg"
+    },
+    {
+      "eventId": "956641583957148344",
+      "universeId": 10775691788,
+      "slug": "throw-an-egg-into-space",
+      "gameName": "Throw An Egg Into Space",
+      "title": "LUCK HOUR! 🍀",
+      "description": "One hour of extra luck for everyone!\n\n🍀 x5 Luck on every throw\n🔥 x10 Luck in the last 15 minutes\n🥚 Works with Auto Throw too\n\nBring your friends and throw as much as you can!",
+      "startTime": "2026-12-26T14:00:51.329+00:00",
+      "endTime": "2026-12-26T15:00:51.329+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/956641583957148344",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/throw-an-egg-into-space"
     },
     {
       "eventId": "3542990286493975162",
