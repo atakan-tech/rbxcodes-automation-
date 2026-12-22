@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:22:00Z",
+  "generatedAt": "2026-12-22T02:41:56Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -572,6 +572,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/241846001959305810",
       "rbxcodesUrl": "https://rbxcodes.online/codes/throw-an-egg-into-space"
+    },
+    {
+      "eventId": "5718913046485795411",
+      "universeId": 994732206,
+      "slug": "blox-fruits",
+      "gameName": "Blox Fruits",
+      "title": "Venom Fruit Rework",
+      "description": "NEW FRUIT REWORKS + CHRISTMAS EVENT + MORE!!! ",
+      "startTime": "2026-12-24T14:00:47.299+00:00",
+      "endTime": "2027-01-04T05:00:47.299+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/5718913046485795411",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/blox-fruits"
     },
     {
       "eventId": "5054695509929886348",
