@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-22T12:45:51Z",
+  "generatedAt": "2026-12-22T13:06:56Z",
   "updates": [
+    {
+      "universeId": 3183403065,
+      "placeId": 8304191830,
+      "slug": "anime-adventures",
+      "name": "Anime Adventures",
+      "updatedAt": "2026-12-22T13:03:06.156Z",
+      "previousUpdatedAt": "2026-12-22T11:02:03.033Z",
+      "summary": "A catastrophic event has occurred that summoned countless threats in multiple worlds... but it also brought all the heroes together, and they need your help! 😱Can you summon the strongest heroes and save these worlds together?\nThis experience was made by fans and is unofficial. It is not affiliated with, endorsed, sponsored, or approved by the owners of any third-party intellectual property, including but not limited to anime, manga, video games, or other fictional works.",
+      "iconUrl": "https://tr.rbxcdn.com/180DAY-842baa38999ed75aca133643f2b81ec9/256/256/Image/Png/noFilter",
+      "robloxUrl": "https://www.roblox.com/games/8304191830",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/anime-adventures"
+    },
     {
       "universeId": 10774649708,
       "placeId": 86473586185495,
@@ -36,18 +48,6 @@
       "iconUrl": "https://tr.rbxcdn.com/180DAY-cebde174f8b990c8b18995450fc47b24/256/256/Image/Png/noFilter",
       "robloxUrl": "https://www.roblox.com/games/125668991074299",
       "rbxcodesUrl": "https://rbxcodes.online/codes/build-an-ai"
-    },
-    {
-      "universeId": 3183403065,
-      "placeId": 8304191830,
-      "slug": "anime-adventures",
-      "name": "Anime Adventures",
-      "updatedAt": "2026-12-22T11:02:03.033Z",
-      "previousUpdatedAt": "2026-12-22T10:57:41.614Z",
-      "summary": "A catastrophic event has occurred that summoned countless threats in multiple worlds... but it also brought all the heroes together, and they need your help! 😱Can you summon the strongest heroes and save these worlds together?\nThis experience was made by fans and is unofficial. It is not affiliated with, endorsed, sponsored, or approved by the owners of any third-party intellectual property, including but not limited to anime, manga, video games, or other fictional works.",
-      "iconUrl": "https://tr.rbxcdn.com/180DAY-842baa38999ed75aca133643f2b81ec9/256/256/Image/Png/noFilter",
-      "robloxUrl": "https://www.roblox.com/games/8304191830",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/anime-adventures"
     },
     {
       "universeId": 142553158,
