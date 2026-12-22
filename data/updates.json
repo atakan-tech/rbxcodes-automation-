@@ -1,13 +1,25 @@
 {
-  "generatedAt": "2026-12-22T02:41:56Z",
+  "generatedAt": "2026-12-22T03:02:33Z",
   "updates": [
+    {
+      "universeId": 115797356,
+      "placeId": 301549746,
+      "slug": "upd-counter-blox",
+      "name": "[UPD!] Counter Blox",
+      "updatedAt": "2026-12-22T02:48:51.6Z",
+      "previousUpdatedAt": "2026-12-21T19:35:06.157Z",
+      "summary": "Take part in a 5v5 team based fire fight across a variety of maps spanning across the globe.\nEarn in-match money by eliminating enemies and playing objectives, which you can use to buy new weapons, gear and grenades at the start of each round.",
+      "iconUrl": "https://tr.rbxcdn.com/180DAY-a23294d0f439c6e97346435009449fe7/256/256/Image/Png/noFilter",
+      "robloxUrl": "https://www.roblox.com/games/301549746",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/upd-counter-blox"
+    },
     {
       "universeId": 83148140,
       "placeId": 174238106,
       "slug": "red-vs-blue-plane-wars",
       "name": "✈RED VS BLUE PLANE WARS!",
-      "updatedAt": "2026-12-22T02:40:40.919Z",
-      "previousUpdatedAt": "2026-12-21T22:09:40.481Z",
+      "updatedAt": "2026-12-22T02:44:44.855Z",
+      "previousUpdatedAt": "2026-12-22T02:40:40.919Z",
       "summary": "- NEW! Rewards Shop! 🎖️🏅\n- NEW! Zeppelin + Stars Shop! ⭐\n- Dart Crusader can now be found at middle island along with bomber\n- NEW! ROCKET LAUNCHER SKINS!! 🚀🔫\n- NEW! SPACE TWIST! 🚀🛰️",
       "iconUrl": "https://tr.rbxcdn.com/180DAY-ba86a235d8b820912eb98d9d4dbc3292/256/256/Image/Png/noFilter",
       "robloxUrl": "https://www.roblox.com/games/174238106",
@@ -120,18 +132,6 @@
       "iconUrl": "https://tr.rbxcdn.com/180DAY-d7e4ba905578502a60dd492fa0929186/256/256/Image/Png/noFilter",
       "robloxUrl": "https://www.roblox.com/games/17625359962",
       "rbxcodesUrl": "https://rbxcodes.online/codes/rivals"
-    },
-    {
-      "universeId": 115797356,
-      "placeId": 301549746,
-      "slug": "upd-counter-blox",
-      "name": "[UPD!] Counter Blox",
-      "updatedAt": "2026-12-21T19:35:06.157Z",
-      "previousUpdatedAt": "2026-12-21T19:16:17.936Z",
-      "summary": "Take part in a 5v5 team based fire fight across a variety of maps spanning across the globe.\nEarn in-match money by eliminating enemies and playing objectives, which you can use to buy new weapons, gear and grenades at the start of each round.",
-      "iconUrl": "https://tr.rbxcdn.com/180DAY-a23294d0f439c6e97346435009449fe7/256/256/Image/Png/noFilter",
-      "robloxUrl": "https://www.roblox.com/games/301549746",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/upd-counter-blox"
     },
     {
       "universeId": 10776693015,
