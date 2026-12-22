@@ -67,3 +67,4 @@ Automated 10-minute Cloudflare Worker & WAF anomaly monitor.
 | 2026-12-22 04:50:59 UTC | 16,455 | 332,240 | 1,644,077 | targeted_wave_shield | Targeted wave shield active (no under_attack); expr_len=2140 |
 | 2026-12-22 04:55:41 UTC | 15,951 | 337,222 | 1,642,226 | targeted_wave_shield | Targeted wave shield active (no under_attack); expr_len=2140 |
 | 2026-12-22 05:10:59 UTC | 12,801 | 350,989 | 1,625,160 | targeted_wave_shield | Targeted wave shield active (no under_attack); expr_len=2140 |
+| 2026-12-22 05:26:00 UTC | 1,701 | 352,723 | 1,558,010 | noop | sec=medium, shield=True |
