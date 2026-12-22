@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-22T10:40:22Z",
+  "generatedAt": "2026-12-22T11:01:54Z",
   "updates": [
+    {
+      "universeId": 3183403065,
+      "placeId": 8304191830,
+      "slug": "anime-adventures",
+      "name": "Anime Adventures",
+      "updatedAt": "2026-12-22T10:57:41.614Z",
+      "previousUpdatedAt": "2026-12-22T09:37:00.001Z",
+      "summary": "A catastrophic event has occurred that summoned countless threats in multiple worlds... but it also brought all the heroes together, and they need your help! 😱Can you summon the strongest heroes and save these worlds together?\nThis experience was made by fans and is unofficial. It is not affiliated with, endorsed, sponsored, or approved by the owners of any third-party intellectual property, including but not limited to anime, manga, video games, or other fictional works.",
+      "iconUrl": "https://tr.rbxcdn.com/180DAY-842baa38999ed75aca133643f2b81ec9/256/256/Image/Png/noFilter",
+      "robloxUrl": "https://www.roblox.com/games/8304191830",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/anime-adventures"
+    },
+    {
+      "universeId": 142553158,
+      "placeId": 379614936,
+      "slug": "assassin-holidays",
+      "name": "Assassin! [HOLIDAYS ☃️]",
+      "updatedAt": "2026-12-22T10:46:50.58Z",
+      "previousUpdatedAt": "2026-12-22T09:59:28.605Z",
+      "summary": "Hunt your target, but watch out for your assassin! Collect and trade hundreds of knives! Compete in seasons, clan contests, and much more!\n☃️ Holidays '26 Event is online!\n+ Complete priSnowman's daily missions for holiday prizes!\n+ Competitive mode returns, ends January 2nd.\n+ New holiday themed items available!\n+ New holiday map: Snow Station\nUse code XMAS26 for a free Merry Case!",
+      "iconUrl": "https://tr.rbxcdn.com/180DAY-200bd8c4b2e71a8f3303de5a03e5e838/256/256/Image/Png/noFilter",
+      "robloxUrl": "https://www.roblox.com/games/379614936",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/assassin-holidays"
+    },
     {
       "universeId": 7326934954,
       "placeId": 79546208627805,
@@ -26,18 +50,6 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/welcome-to-bloxburg"
     },
     {
-      "universeId": 142553158,
-      "placeId": 379614936,
-      "slug": "assassin-holidays",
-      "name": "Assassin! [HOLIDAYS ☃️]",
-      "updatedAt": "2026-12-22T09:59:28.605Z",
-      "previousUpdatedAt": "2026-12-22T09:46:05.893Z",
-      "summary": "Hunt your target, but watch out for your assassin! Collect and trade hundreds of knives! Compete in seasons, clan contests, and much more!\n☃️ Holidays '26 Event is online!\n+ Complete priSnowman's daily missions for holiday prizes!\n+ Competitive mode returns, ends January 2nd.\n+ New holiday themed items available!\n+ New holiday map: Snow Station\nUse code XMAS26 for a free Merry Case!",
-      "iconUrl": "https://tr.rbxcdn.com/180DAY-200bd8c4b2e71a8f3303de5a03e5e838/256/256/Image/Png/noFilter",
-      "robloxUrl": "https://www.roblox.com/games/379614936",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/assassin-holidays"
-    },
-    {
       "universeId": 16680835,
       "placeId": 21532277,
       "slug": "notoriety-a-payday-experience",
@@ -60,18 +72,6 @@
       "iconUrl": "https://tr.rbxcdn.com/180DAY-ba86a235d8b820912eb98d9d4dbc3292/256/256/Image/Png/noFilter",
       "robloxUrl": "https://www.roblox.com/games/174238106",
       "rbxcodesUrl": "https://rbxcodes.online/codes/red-vs-blue-plane-wars"
-    },
-    {
-      "universeId": 3183403065,
-      "placeId": 8304191830,
-      "slug": "anime-adventures",
-      "name": "Anime Adventures",
-      "updatedAt": "2026-12-22T09:37:00.001Z",
-      "previousUpdatedAt": "2026-12-22T09:20:48.591Z",
-      "summary": "A catastrophic event has occurred that summoned countless threats in multiple worlds... but it also brought all the heroes together, and they need your help! 😱Can you summon the strongest heroes and save these worlds together?\nThis experience was made by fans and is unofficial. It is not affiliated with, endorsed, sponsored, or approved by the owners of any third-party intellectual property, including but not limited to anime, manga, video games, or other fictional works.",
-      "iconUrl": "https://tr.rbxcdn.com/180DAY-842baa38999ed75aca133643f2b81ec9/256/256/Image/Png/noFilter",
-      "robloxUrl": "https://www.roblox.com/games/8304191830",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/anime-adventures"
     },
     {
       "universeId": 10701622575,
@@ -573,7 +573,7 @@
       "updatedAt": "2026-12-15T13:59:20.676Z",
       "previousUpdatedAt": null,
       "summary": "We’re almost at 925k likes! Leave a rating and help us reach this huge milestone!\nWelcome to Pilot Training where you can fly a wide range of different aircraft ranging from the mighty An-225, to the adorable Piper Cub.\nCurrently 97 Aircraft: ✈️",
-      "iconUrl": "https://tr.rbxcdn.com/180DAY-89d287e953941225ab96133496465326/256/256/Image/Png/noFilter",
+      "iconUrl": "https://tr.rbxcdn.com/180DAY-186bb76d925fef2fb751ac200f5f082b/256/256/Image/Png/noFilter",
       "robloxUrl": "https://www.roblox.com/games/20321167",
       "rbxcodesUrl": "https://rbxcodes.online/codes/pilot-training-flight-simulator"
     },
