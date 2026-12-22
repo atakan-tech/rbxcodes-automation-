@@ -138,3 +138,4 @@ Automated 10-minute Cloudflare Worker & WAF anomaly monitor.
 | 2026-12-22 21:26:00 UTC | 2,720 | 757,938 | 848,699 | noop | sec=essentially_off, shield=True |
 | 2026-12-22 21:41:01 UTC | 2,483 | 760,515 | 841,755 | noop | sec=essentially_off, shield=True |
 | 2026-12-22 22:05:58 UTC | 2,828 | 765,353 | 831,169 | noop | sec=essentially_off, shield=True |
+| 2026-12-22 22:20:59 UTC | 2,580 | 768,041 | 824,750 | noop | sec=essentially_off, shield=True |
