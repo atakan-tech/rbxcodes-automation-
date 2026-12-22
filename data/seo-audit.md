@@ -1,6 +1,6 @@
 # SEO-Audit
 
-Letzte Prüfung: 2026-12-22 18:20 UTC
+Letzte Prüfung: 2026-12-22 18:46 UTC
 
 ## Zusammenfassung
 
@@ -240,7 +240,6 @@ Letzte Prüfung: 2026-12-22 18:20 UTC
 - https://rbxcodes.online/codes/fisch - fehlt: pt
 - https://rbxcodes.online/codes/fish-it - fehlt: pt
 - https://rbxcodes.online/codes/fishing-master - fehlt: pt
-- https://rbxcodes.online/codes/flag-football - fehlt: pt
 - https://rbxcodes.online/codes/flight-world - fehlt: pt
 - https://rbxcodes.online/codes/flood-a-house - fehlt: pt
 - https://rbxcodes.online/codes/fold-the-paper - fehlt: pt
@@ -293,6 +292,7 @@ Letzte Prüfung: 2026-12-22 18:20 UTC
 - https://rbxcodes.online/codes/jujutsu-beatdown-v2 - fehlt: pt
 - https://rbxcodes.online/codes/jujutsu-bit - fehlt: pt
 - https://rbxcodes.online/codes/jujutsu-farm - fehlt: pt
+- https://rbxcodes.online/codes/jujutsu-infinite - fehlt: pt
 
 ## Hinweise
 
