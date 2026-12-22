@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:21:41Z",
+  "generatedAt": "2026-12-22T21:23:00Z",
   "checkedGames": {
     "1-assassin-leveling": "2026-12-22T21:21:41Z",
     "1-crush-the-floor": "2026-12-22T21:21:41Z",
@@ -64,6 +64,7 @@
     "castle-tycoon-beta": "2026-12-22T21:21:41Z",
     "catalog-avatar-creator": "2026-12-22T21:21:41Z",
     "chaos-tanks": "2026-12-22T21:21:41Z",
+    "chessbox-upd-3": "2026-12-22T21:23:00Z",
     "chop-a-tree-and-grow-an-egg": "2026-12-22T21:21:41Z",
     "christmas-arise-crossover": "2026-12-22T21:21:41Z",
     "christmas-moto-empire": "2026-12-22T21:21:41Z",
@@ -305,6 +306,7 @@
     "twisteds-fazmas-fmr": "2026-12-22T21:21:41Z",
     "typical-colors-2": "2026-12-22T21:21:41Z",
     "uhnne-fair-loomian-legacy": "2026-12-22T21:21:41Z",
+    "underground-war": "2026-12-22T21:23:00Z",
     "untitled-mma-christmas": "2026-12-22T21:21:41Z",
     "untitled-monkey-game": "2026-12-22T21:21:41Z",
     "upd-1-avengers-evolution": "2026-12-22T21:21:41Z",
@@ -867,6 +869,54 @@
       "sourceUrl": "https://www.roblox.com/games/103402983218206",
       "firstSeenAt": "2026-12-22T04:53:54Z",
       "lastCheckedAt": "2026-12-22T04:53:54Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "chessbox-upd-3",
+      "gameName": "ChessBox [UPD 3]",
+      "universeId": 10778230069,
+      "code": "CHESSPASS",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/80635699394381",
+      "firstSeenAt": "2026-12-22T21:23:00Z",
+      "lastCheckedAt": "2026-12-22T21:23:00Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "chessbox-upd-3",
+      "gameName": "ChessBox [UPD 3]",
+      "universeId": 10778230069,
+      "code": "NOCLIP",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/80635699394381",
+      "firstSeenAt": "2026-12-22T21:23:00Z",
+      "lastCheckedAt": "2026-12-22T21:23:00Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "chessbox-upd-3",
+      "gameName": "ChessBox [UPD 3]",
+      "universeId": 10778230069,
+      "code": "SPECTATE",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/80635699394381",
+      "firstSeenAt": "2026-12-22T21:23:00Z",
+      "lastCheckedAt": "2026-12-22T21:23:00Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "chessbox-upd-3",
+      "gameName": "ChessBox [UPD 3]",
+      "universeId": 10778230069,
+      "code": "UPDATE3",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/80635699394381",
+      "firstSeenAt": "2026-12-22T21:23:00Z",
+      "lastCheckedAt": "2026-12-22T21:23:00Z",
       "source": "roblox-description"
     },
     {
@@ -2846,6 +2896,30 @@
       "sourceUrl": "https://www.roblox.com/games/106431382581460",
       "firstSeenAt": "2026-12-19T05:10:12Z",
       "lastCheckedAt": "2026-12-19T05:10:12Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "underground-war",
+      "gameName": "[🎄] Underground War",
+      "universeId": 9456449045,
+      "code": "JINGLEBELLS",
+      "reward": "1,000 Candy Canes + 1,000 XP + 1 TNT",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/73354905690456",
+      "firstSeenAt": "2026-12-22T21:23:00Z",
+      "lastCheckedAt": "2026-12-22T21:23:00Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "underground-war",
+      "gameName": "[🎄] Underground War",
+      "universeId": 9456449045,
+      "code": "MERRYCHRISTMAS",
+      "reward": "1,500 Candy Canes + $5,000",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/73354905690456",
+      "firstSeenAt": "2026-12-22T21:23:00Z",
+      "lastCheckedAt": "2026-12-22T21:23:00Z",
       "source": "roblox-description"
     },
     {
