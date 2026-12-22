@@ -1,30 +1,38 @@
 {
-  "updatedAt": "2026-12-22T21:46:05Z",
+  "updatedAt": "2026-12-22T21:56:03Z",
   "source": "Roblox explore sorts and omni-search",
-  "count": 92,
+  "count": 93,
   "candidates": [
+    {
+      "universeId": "10788632072",
+      "placeId": "98761131900777",
+      "name": "[🎉RELEASE🎉] Anime Incursions",
+      "link": "https://www.roblox.com/games/98761131900777",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-search:anime codes"
+    },
     {
       "universeId": "10778141234",
       "placeId": "136796996841884",
       "name": "[TRAITS] Open Anime Packs",
       "link": "https://www.roblox.com/games/136796996841884",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:anime codes"
-    },
-    {
-      "universeId": "6149186864",
-      "placeId": "18138682962",
-      "name": "Freeze for UGC 🧊",
-      "link": "https://www.roblox.com/games/18138682962",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-search:codes"
     },
     {
       "universeId": "5206433511",
       "placeId": "15108736400",
       "name": "Flex UGC Codes",
       "link": "https://www.roblox.com/games/15108736400",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-search:codes"
+    },
+    {
+      "universeId": "6149186864",
+      "placeId": "18138682962",
+      "name": "Freeze for UGC 🧊",
+      "link": "https://www.roblox.com/games/18138682962",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:codes"
     },
     {
@@ -32,15 +40,7 @@
       "placeId": "89231719412825",
       "name": "Crack the Code!",
       "link": "https://www.roblox.com/games/89231719412825",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-search:codes"
-    },
-    {
-      "universeId": "10767659705",
-      "placeId": "109639516607030",
-      "name": "Spin for UGC! 💰",
-      "link": "https://www.roblox.com/games/109639516607030",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:codes"
     },
     {
@@ -48,7 +48,7 @@
       "placeId": "112889543410921",
       "name": "Free UGC Rewards Obby",
       "link": "https://www.roblox.com/games/112889543410921",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:codes"
     },
     {
@@ -56,7 +56,15 @@
       "placeId": "109751495795601",
       "name": "Free Items",
       "link": "https://www.roblox.com/games/109751495795601",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-search:codes"
+    },
+    {
+      "universeId": "10767659705",
+      "placeId": "109639516607030",
+      "name": "Spin for UGC! 💰",
+      "link": "https://www.roblox.com/games/109639516607030",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:codes"
     },
     {
@@ -64,31 +72,31 @@
       "placeId": "97617452700163",
       "name": "[🎄] +1 Anime Eyes",
       "link": "https://www.roblox.com/games/97617452700163",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:anime codes"
-    },
-    {
-      "universeId": "8855066549",
-      "placeId": "100540097129066",
-      "name": "Line For Holiday UGC 🎄",
-      "link": "https://www.roblox.com/games/100540097129066",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-search:codes"
     },
     {
       "universeId": "10774301876",
       "placeId": "111161718508231",
       "name": "🎄[MIMIC] Climb Scary Code Rot Tower",
       "link": "https://www.roblox.com/games/111161718508231",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:codes"
     },
     {
-      "universeId": "2146451001",
-      "placeId": "5963376918",
-      "name": "Anime Tycoon",
-      "link": "https://www.roblox.com/games/5963376918",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "universeId": "8855066549",
+      "placeId": "100540097129066",
+      "name": "Line For Holiday UGC 🎄",
+      "link": "https://www.roblox.com/games/100540097129066",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-search:codes"
+    },
+    {
+      "universeId": "10775840886",
+      "placeId": "96575433138443",
+      "name": "Anime Gym",
+      "link": "https://www.roblox.com/games/96575433138443",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:anime codes"
     },
     {
@@ -96,23 +104,7 @@
       "placeId": "9157400082",
       "name": "Anime Power Tycoon",
       "link": "https://www.roblox.com/games/9157400082",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-search:anime codes"
-    },
-    {
-      "universeId": "10775840886",
-      "placeId": "96575433138443",
-      "name": "Anime Gym",
-      "link": "https://www.roblox.com/games/96575433138443",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-search:anime codes"
-    },
-    {
-      "universeId": "7860226425",
-      "placeId": "113995904598360",
-      "name": "🚨 Steal Anime!",
-      "link": "https://www.roblox.com/games/113995904598360",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:anime codes"
     },
     {
@@ -120,15 +112,15 @@
       "placeId": "108995559763523",
       "name": "Coded Avatar Catalog",
       "link": "https://www.roblox.com/games/108995559763523",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:codes"
     },
     {
-      "universeId": "10765591030",
-      "placeId": "107838436017187",
-      "name": "+ 1 Anime Evolve",
-      "link": "https://www.roblox.com/games/107838436017187",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "universeId": "7860226425",
+      "placeId": "113995904598360",
+      "name": "🚨 Steal Anime!",
+      "link": "https://www.roblox.com/games/113995904598360",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:anime codes"
     },
     {
@@ -136,15 +128,15 @@
       "placeId": "93665675606483",
       "name": "UGC Limited Obby (AFK or Play)",
       "link": "https://www.roblox.com/games/93665675606483",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:codes"
     },
     {
-      "universeId": "5994184534",
-      "placeId": "17512571628",
-      "name": "Find the Code",
-      "link": "https://www.roblox.com/games/17512571628",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "universeId": "999119903",
+      "placeId": "2765599660",
+      "name": "Escape Room",
+      "link": "https://www.roblox.com/games/2765599660",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:codes"
     },
     {
@@ -152,7 +144,15 @@
       "placeId": "123460153363885",
       "name": "🛍️ Catalog Outfit Codes [FREE UGC]",
       "link": "https://www.roblox.com/games/123460153363885",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-search:codes"
+    },
+    {
+      "universeId": "5994184534",
+      "placeId": "17512571628",
+      "name": "Find the Code",
+      "link": "https://www.roblox.com/games/17512571628",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:codes"
     },
     {
@@ -160,7 +160,7 @@
       "placeId": "93542959520760",
       "name": "[❄️] Roll a UGC",
       "link": "https://www.roblox.com/games/93542959520760",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:codes"
     },
     {
@@ -168,7 +168,15 @@
       "placeId": "125864483798758",
       "name": "GRIT! [NEW CODES AND HELMETS FREE MYTHICS]",
       "link": "https://www.roblox.com/games/125864483798758",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-search:codes"
+    },
+    {
+      "universeId": "10542421906",
+      "placeId": "96670505038029",
+      "name": "Free Items & Avatar Catalog",
+      "link": "https://www.roblox.com/games/96670505038029",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:codes"
     },
     {
@@ -176,7 +184,7 @@
       "placeId": "127962920034579",
       "name": "THE BLEAK",
       "link": "https://www.roblox.com/games/127962920034579",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-trending"
     },
     {
@@ -184,7 +192,7 @@
       "placeId": "122110802796804",
       "name": "Horror Stories [The Hob]",
       "link": "https://www.roblox.com/games/122110802796804",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:horror"
     },
     {
@@ -192,7 +200,7 @@
       "placeId": "135338626509366",
       "name": "Eleons",
       "link": "https://www.roblox.com/games/135338626509366",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-playing-now"
     },
     {
@@ -200,7 +208,7 @@
       "placeId": "94916318916766",
       "name": "Mouse Hide & Seek",
       "link": "https://www.roblox.com/games/94916318916766",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:up-and-coming"
     },
     {
@@ -208,15 +216,15 @@
       "placeId": "113191753203169",
       "name": "CALAMITY [EARLY ACCESS]",
       "link": "https://www.roblox.com/games/113191753203169",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-explore:up-and-coming"
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-explore:top-trending"
     },
     {
       "universeId": "10774498904",
       "placeId": "82741672823049",
       "name": "They remember you",
       "link": "https://www.roblox.com/games/82741672823049",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-trending"
     },
     {
@@ -224,15 +232,15 @@
       "placeId": "71589465531690",
       "name": "Santa Doesn't Knock [HORROR]",
       "link": "https://www.roblox.com/games/71589465531690",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-explore:top-trending"
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-explore:fun-with-friends"
     },
     {
       "universeId": "10783202440",
       "placeId": "138528152638785",
       "name": "Make Them Fit! ✂️",
       "link": "https://www.roblox.com/games/138528152638785",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-trending"
     },
     {
@@ -240,7 +248,7 @@
       "placeId": "110419815124197",
       "name": "[✂️] Cut To Fit",
       "link": "https://www.roblox.com/games/110419815124197",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:up-and-coming"
     },
     {
@@ -248,7 +256,15 @@
       "placeId": "79335708588566",
       "name": "Is It Haunted? [🎄XMAS]",
       "link": "https://www.roblox.com/games/79335708588566",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-explore:top-trending"
+    },
+    {
+      "universeId": "10787667405",
+      "placeId": "132335197074703",
+      "name": "Giftsplosion",
+      "link": "https://www.roblox.com/games/132335197074703",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-trending"
     },
     {
@@ -256,55 +272,47 @@
       "placeId": "87292738031203",
       "name": "Real Futbol X [ALPHA]",
       "link": "https://www.roblox.com/games/87292738031203",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-revisited"
-    },
-    {
-      "universeId": "10778771961",
-      "placeId": "126989791947732",
-      "name": "RAF: Reborn",
-      "link": "https://www.roblox.com/games/126989791947732",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-explore:top-trending"
-    },
-    {
-      "universeId": "10788809491",
-      "placeId": "124002194384692",
-      "name": "MXL",
-      "link": "https://www.roblox.com/games/124002194384692",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-explore:top-trending"
     },
     {
       "universeId": "10781916530",
       "placeId": "133221836754472",
       "name": "[🎄] Jump to Destroy Earth!",
       "link": "https://www.roblox.com/games/133221836754472",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:up-and-coming"
+    },
+    {
+      "universeId": "10788809491",
+      "placeId": "124002194384692",
+      "name": "MXL",
+      "link": "https://www.roblox.com/games/124002194384692",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-explore:up-and-coming"
+    },
+    {
+      "universeId": "10778771961",
+      "placeId": "126989791947732",
+      "name": "RAF: Reborn",
+      "link": "https://www.roblox.com/games/126989791947732",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-explore:top-trending"
     },
     {
       "universeId": "10778734057",
       "placeId": "75486440137365",
       "name": "mog your favorite streamer",
       "link": "https://www.roblox.com/games/75486440137365",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:up-and-coming"
-    },
-    {
-      "universeId": "10787667405",
-      "placeId": "132335197074703",
-      "name": "Giftsplosion",
-      "link": "https://www.roblox.com/games/132335197074703",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-explore:top-trending"
     },
     {
       "universeId": "10779857170",
       "placeId": "97019374692555",
       "name": "Parkour Fighting Game [NEW]",
       "link": "https://www.roblox.com/games/97019374692555",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-trending"
     },
     {
@@ -312,7 +320,15 @@
       "placeId": "80532598263122",
       "name": "[🏍️NEWBIKES!] QuietRiders",
       "link": "https://www.roblox.com/games/80532598263122",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-explore:up-and-coming"
+    },
+    {
+      "universeId": "10782099613",
+      "placeId": "122758666247525",
+      "name": "HANG OR FALL",
+      "link": "https://www.roblox.com/games/122758666247525",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:up-and-coming"
     },
     {
@@ -320,23 +336,15 @@
       "placeId": "135369384333679",
       "name": "[1-4 PLAYER] Do Not Swerve!",
       "link": "https://www.roblox.com/games/135369384333679",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-trending"
-    },
-    {
-      "universeId": "10782099613",
-      "placeId": "122758666247525",
-      "name": "HANG OR FALL",
-      "link": "https://www.roblox.com/games/122758666247525",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-explore:up-and-coming"
     },
     {
       "universeId": "10780203862",
       "placeId": "92392444713742",
       "name": "Funny Bunny[1-4]",
       "link": "https://www.roblox.com/games/92392444713742",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:up-and-coming"
     },
     {
@@ -344,7 +352,7 @@
       "placeId": "127135337719859",
       "name": "🎄[UPDATE 2] Record Shop Tycoon | Sell Albums!",
       "link": "https://www.roblox.com/games/127135337719859",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:up-and-coming"
     },
     {
@@ -352,23 +360,7 @@
       "placeId": "89331312018785",
       "name": "Anomaly Airlines ✈️",
       "link": "https://www.roblox.com/games/89331312018785",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-explore:up-and-coming"
-    },
-    {
-      "universeId": "10784089451",
-      "placeId": "140112916084750",
-      "name": "Space Civilization Game [BETA]",
-      "link": "https://www.roblox.com/games/140112916084750",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-explore:up-and-coming"
-    },
-    {
-      "universeId": "4126908979",
-      "placeId": "11639495622",
-      "name": "[FREE] PARKOUR Reborn",
-      "link": "https://www.roblox.com/games/11639495622",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-trending"
     },
     {
@@ -376,15 +368,31 @@
       "placeId": "123467409844694",
       "name": "🎄 [CHRISTMAS] Grow a Planet 🌍",
       "link": "https://www.roblox.com/games/123467409844694",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:up-and-coming"
+    },
+    {
+      "universeId": "10784089451",
+      "placeId": "140112916084750",
+      "name": "Space Civilization Game [BETA]",
+      "link": "https://www.roblox.com/games/140112916084750",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-explore:up-and-coming"
+    },
+    {
+      "universeId": "4126908979",
+      "placeId": "11639495622",
+      "name": "[FREE] PARKOUR Reborn",
+      "link": "https://www.roblox.com/games/11639495622",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-explore:top-trending"
     },
     {
       "universeId": "9588553716",
       "placeId": "127124970157336",
       "name": "[NUKES] Skyfront: Military Flight Sim",
       "link": "https://www.roblox.com/games/127124970157336",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-trending"
     },
     {
@@ -392,7 +400,7 @@
       "placeId": "71243430665158",
       "name": "Midnight Christmas [HORROR]",
       "link": "https://www.roblox.com/games/71243430665158",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:up-and-coming"
     },
     {
@@ -400,31 +408,23 @@
       "placeId": "97979319402732",
       "name": "Realistic Ragdoll City",
       "link": "https://www.roblox.com/games/97979319402732",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:up-and-coming"
-    },
-    {
-      "universeId": "10782377923",
-      "placeId": "123208467245916",
-      "name": "Anime Chess",
-      "link": "https://www.roblox.com/games/123208467245916",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-explore:top-trending"
     },
     {
       "universeId": "10779706510",
       "placeId": "100467515579848",
       "name": "Evolution Simulator",
       "link": "https://www.roblox.com/games/100467515579848",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-trending"
     },
     {
-      "universeId": "10775641682",
-      "placeId": "81335546821845",
-      "name": "Catch and Ride a Sandworm",
-      "link": "https://www.roblox.com/games/81335546821845",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "universeId": "10782377923",
+      "placeId": "123208467245916",
+      "name": "Anime Chess",
+      "link": "https://www.roblox.com/games/123208467245916",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-trending"
     },
     {
@@ -432,15 +432,23 @@
       "placeId": "103703599915814",
       "name": "[UPD] Ragdoll Hood",
       "link": "https://www.roblox.com/games/103703599915814",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:up-and-coming"
+    },
+    {
+      "universeId": "10775641682",
+      "placeId": "81335546821845",
+      "name": "Catch and Ride a Sandworm",
+      "link": "https://www.roblox.com/games/81335546821845",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-explore:top-trending"
     },
     {
       "universeId": "10779278931",
       "placeId": "102572017957768",
       "name": "[BOSS FIGHT] Survive Evil Worms 🪱",
       "link": "https://www.roblox.com/games/102572017957768",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:up-and-coming"
     },
     {
@@ -448,15 +456,23 @@
       "placeId": "72112867339754",
       "name": "Dangerous Cargo!",
       "link": "https://www.roblox.com/games/72112867339754",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:up-and-coming"
+    },
+    {
+      "universeId": "10773725068",
+      "placeId": "121851774357654",
+      "name": "What am i?",
+      "link": "https://www.roblox.com/games/121851774357654",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-explore:top-trending"
     },
     {
       "universeId": "10775527734",
       "placeId": "72743457682581",
       "name": "(Vent UPD) Draft Mania",
       "link": "https://www.roblox.com/games/72743457682581",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-trending"
     },
     {
@@ -464,7 +480,7 @@
       "placeId": "88071281611576",
       "name": "HELIOS",
       "link": "https://www.roblox.com/games/88071281611576",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:up-and-coming"
     },
     {
@@ -472,23 +488,15 @@
       "placeId": "7239319209",
       "name": "Ohio.",
       "link": "https://www.roblox.com/games/7239319209",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-revisited"
-    },
-    {
-      "universeId": "10773725068",
-      "placeId": "121851774357654",
-      "name": "What am i?",
-      "link": "https://www.roblox.com/games/121851774357654",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-explore:top-trending"
     },
     {
       "universeId": "7599404611",
       "placeId": "92141204718989",
       "name": "[❄️] Route 06",
       "link": "https://www.roblox.com/games/92141204718989",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-revisited"
     },
     {
@@ -496,7 +504,7 @@
       "placeId": "79709321022966",
       "name": "Crazy Ex [HORROR]",
       "link": "https://www.roblox.com/games/79709321022966",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:horror"
     },
     {
@@ -504,7 +512,7 @@
       "placeId": "71555971122895",
       "name": "🍂 Kemerovo RP [ОБНОВА]",
       "link": "https://www.roblox.com/games/71555971122895",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-revisited"
     },
     {
@@ -512,7 +520,7 @@
       "placeId": "102444267632811",
       "name": "Decide Who Lives [Story]",
       "link": "https://www.roblox.com/games/102444267632811",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:up-and-coming"
     },
     {
@@ -520,15 +528,7 @@
       "placeId": "10561456271",
       "name": "[❄️] The Vampire Legends 2",
       "link": "https://www.roblox.com/games/10561456271",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-explore:top-revisited"
-    },
-    {
-      "universeId": "10777161733",
-      "placeId": "111378994434405",
-      "name": "Noobs in Combat (V6.2)",
-      "link": "https://www.roblox.com/games/111378994434405",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-revisited"
     },
     {
@@ -536,7 +536,15 @@
       "placeId": "463915360",
       "name": "Be an Alien: Renewal",
       "link": "https://www.roblox.com/games/463915360",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-explore:top-revisited"
+    },
+    {
+      "universeId": "10777161733",
+      "placeId": "111378994434405",
+      "name": "Noobs in Combat (V6.2)",
+      "link": "https://www.roblox.com/games/111378994434405",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-revisited"
     },
     {
@@ -544,7 +552,7 @@
       "placeId": "8646026339",
       "name": "[🔁COUNTER & LOOP TRIGGERS] Tower Creator",
       "link": "https://www.roblox.com/games/8646026339",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-revisited"
     },
     {
@@ -552,15 +560,7 @@
       "placeId": "18432975025",
       "name": "Short Horror Games",
       "link": "https://www.roblox.com/games/18432975025",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-search:horror"
-    },
-    {
-      "universeId": "9177208241",
-      "placeId": "105663205434095",
-      "name": "🎄[Ep2] Burrowed Fears [HORROR]",
-      "link": "https://www.roblox.com/games/105663205434095",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:horror"
     },
     {
@@ -568,15 +568,23 @@
       "placeId": "108976361782015",
       "name": "Ragebait Simulator",
       "link": "https://www.roblox.com/games/108976361782015",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:up-and-coming"
+    },
+    {
+      "universeId": "9177208241",
+      "placeId": "105663205434095",
+      "name": "🎄[Ep2] Burrowed Fears [HORROR]",
+      "link": "https://www.roblox.com/games/105663205434095",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-search:horror"
     },
     {
       "universeId": "123956318",
       "placeId": "334730614",
       "name": "Kaizen [RP]",
       "link": "https://www.roblox.com/games/334730614",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-revisited"
     },
     {
@@ -584,7 +592,7 @@
       "placeId": "131716605322839",
       "name": "[🎄SALE ]BYBAT: Scene Builder",
       "link": "https://www.roblox.com/games/131716605322839",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-revisited"
     },
     {
@@ -592,7 +600,7 @@
       "placeId": "130522875331172",
       "name": "JUST ONE MORE ASYM [Chronos Update]",
       "link": "https://www.roblox.com/games/130522875331172",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-revisited"
     },
     {
@@ -600,7 +608,15 @@
       "placeId": "15873244701",
       "name": "[🔥] The Eternal Abyss",
       "link": "https://www.roblox.com/games/15873244701",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-explore:top-revisited"
+    },
+    {
+      "universeId": "3626363135",
+      "placeId": "9798463281",
+      "name": "[Jolly] Cube Combination",
+      "link": "https://www.roblox.com/games/9798463281",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-revisited"
     },
     {
@@ -608,7 +624,7 @@
       "placeId": "115172944053041",
       "name": "Where is Sara? [HORROR]",
       "link": "https://www.roblox.com/games/115172944053041",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:horror"
     },
     {
@@ -616,31 +632,15 @@
       "placeId": "88714203962405",
       "name": "Sunny Says! [HORROR]",
       "link": "https://www.roblox.com/games/88714203962405",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:horror"
-    },
-    {
-      "universeId": "3626363135",
-      "placeId": "9798463281",
-      "name": "[Jolly] Cube Combination",
-      "link": "https://www.roblox.com/games/9798463281",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-explore:top-revisited"
     },
     {
       "universeId": "1316421563",
       "placeId": "3840352284",
       "name": "Volleyball 4.2",
       "link": "https://www.roblox.com/games/3840352284",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-explore:top-revisited"
-    },
-    {
-      "universeId": "2618786652",
-      "placeId": "6870736769",
-      "name": "Daybreak",
-      "link": "https://www.roblox.com/games/6870736769",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-revisited"
     },
     {
@@ -648,7 +648,15 @@
       "placeId": "130929507719087",
       "name": "WARDEN 🐲 Sonaria Horror Escape",
       "link": "https://www.roblox.com/games/130929507719087",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-explore:top-revisited"
+    },
+    {
+      "universeId": "2618786652",
+      "placeId": "6870736769",
+      "name": "Daybreak",
+      "link": "https://www.roblox.com/games/6870736769",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-revisited"
     },
     {
@@ -656,7 +664,7 @@
       "placeId": "93635039874468",
       "name": "Burger Shack 🍔 [HORROR]",
       "link": "https://www.roblox.com/games/93635039874468",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:horror"
     },
     {
@@ -664,15 +672,7 @@
       "placeId": "17405588101",
       "name": "Insomnia [Horror]",
       "link": "https://www.roblox.com/games/17405588101",
-      "foundAt": "2026-12-22T21:46:05Z",
-      "source": "roblox-search:horror"
-    },
-    {
-      "universeId": "6996099240",
-      "placeId": "89490917156284",
-      "name": "[UPDATE] Nightmare Run",
-      "link": "https://www.roblox.com/games/89490917156284",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:horror"
     },
     {
@@ -680,15 +680,23 @@
       "placeId": "94776439976207",
       "name": "Refuse 2 Die [🎄 UPDATE!]",
       "link": "https://www.roblox.com/games/94776439976207",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-revisited"
+    },
+    {
+      "universeId": "6996099240",
+      "placeId": "89490917156284",
+      "name": "[UPDATE] Nightmare Run",
+      "link": "https://www.roblox.com/games/89490917156284",
+      "foundAt": "2026-12-22T21:56:03Z",
+      "source": "roblox-search:horror"
     },
     {
       "universeId": "10070257024",
       "placeId": "83795294827788",
       "name": "SCPs",
       "link": "https://www.roblox.com/games/83795294827788",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:horror"
     },
     {
@@ -696,7 +704,7 @@
       "placeId": "16894230496",
       "name": "The Exit 8!",
       "link": "https://www.roblox.com/games/16894230496",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:horror"
     },
     {
@@ -704,7 +712,7 @@
       "placeId": "132572780087817",
       "name": "Scary Evil Worm Tower",
       "link": "https://www.roblox.com/games/132572780087817",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:horror"
     },
     {
@@ -712,7 +720,7 @@
       "placeId": "84732814226564",
       "name": "[❄️] Da Downhill (MOBILE MACRO)",
       "link": "https://www.roblox.com/games/84732814226564",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-revisited"
     },
     {
@@ -720,7 +728,7 @@
       "placeId": "71547976750123",
       "name": "[❄️] Da Strike (UPD)",
       "link": "https://www.roblox.com/games/71547976750123",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-explore:top-revisited"
     },
     {
@@ -728,7 +736,7 @@
       "placeId": "124819062350272",
       "name": "Escape Locust [HORROR]",
       "link": "https://www.roblox.com/games/124819062350272",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:horror"
     },
     {
@@ -736,7 +744,7 @@
       "placeId": "881061848",
       "name": "Survive The Killers!",
       "link": "https://www.roblox.com/games/881061848",
-      "foundAt": "2026-12-22T21:46:05Z",
+      "foundAt": "2026-12-22T21:56:03Z",
       "source": "roblox-search:horror"
     }
   ]
