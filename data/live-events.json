@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:06:56Z",
+  "generatedAt": "2026-12-22T17:52:01Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -644,7 +644,7 @@
       "slug": "link-start",
       "gameName": "Link Start",
       "title": "SKILLTREES + GUILD BASE",
-      "description": "SWORD SKILL TREES\n- Unlock sword skills through a skill tree instead of just gaining them from proficiency!\n- Every weapon type has its own unique tree\n- Proficiency gives you points to unlock nodes\n- Some nodes upgrade a skill, and those upgrades get stronger with points in a specific stat\n\nGUILD BASE\n- Your guild can now own its own keep! Your Commander or Vice Commander can buy it from Heathcliff in Granzam for 50,000 Col\n- Work together to deposit Col into the guild bank and rebuild it from ruins\n- Build a Great Hall, Colosseum, Training Yard, Market Row, Workshops, Duelling Grounds and more\n- Shared guild storage\n\nRANKED 1V1s AND 3V3s\n- Fight other guilds from your guild base's Colosseum. You need to be in a guild to play\n- 1v1 wins and losses count towards your own ELO. 3v3s count towards your guild's ELO.",
+      "description": "SWORD SKILL TREES\n- Unlock sword skills through a skill tree instead of just gaining them from proficiency!\n- Every weapon type has its own unique tree\n- Proficiency gives you points to unlock nodes\n- Some nodes upgrade a skill, and those upgrades get stronger with points in a specific stat\n\nGUILD BASE\n- Your guild can now own its own keep! Your Commander or Vice Commander can buy it from Heathcliff in Granzam for 50,000 Col\n- Work together to deposit Col into the guild bank and rebuild it from ruins\n- Build a Great Hall, Colosseum, Training Yard, Market Row, Workshops, Duelling Grounds and more\n- Shared guild storage",
       "startTime": "2026-12-24T23:00:16.563+00:00",
       "endTime": "2026-12-24T23:30:16.563+00:00",
       "eventStatus": "upcoming",
@@ -884,6 +884,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/1221844923723154077",
       "rbxcodesUrl": "https://rbxcodes.online/codes/upd-horrific-housing"
+    },
+    {
+      "eventId": "397099684937728636",
+      "universeId": 10773025436,
+      "slug": "link-start",
+      "gameName": "Link Start",
+      "title": "Black Iron Dungeon",
+      "description": "???",
+      "startTime": "2027-01-02T23:00:54.083+00:00",
+      "endTime": "2027-01-02T23:30:54.083+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/397099684937728636",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/link-start"
     },
     {
       "eventId": "6455790855262438156",
