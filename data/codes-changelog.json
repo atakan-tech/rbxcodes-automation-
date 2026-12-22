@@ -1,5 +1,18 @@
 {
-  "generatedAt": "2026-12-22T12:23:49Z",
-  "discovered": [],
+  "generatedAt": "2026-12-22T13:44:01Z",
+  "discovered": [
+    {
+      "gameSlug": "winch-log-simulator-beta",
+      "gameName": "Winch Log Simulator [BETA]",
+      "universeId": 9621685250,
+      "code": "3KLIKES",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/98572303171584",
+      "firstSeenAt": "2026-12-22T13:44:01Z",
+      "lastCheckedAt": "2026-12-22T13:44:01Z",
+      "source": "roblox-description"
+    }
+  ],
   "removed": []
 }
