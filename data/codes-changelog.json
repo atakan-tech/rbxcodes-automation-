@@ -1,5 +1,30 @@
 {
-  "generatedAt": "2026-12-22T20:18:48Z",
-  "discovered": [],
+  "generatedAt": "2026-12-22T21:21:41Z",
+  "discovered": [
+    {
+      "gameSlug": "hyper-goal",
+      "gameName": "Hyper Goal",
+      "universeId": 10778856433,
+      "code": "GOALBOMB",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/134033829554817",
+      "firstSeenAt": "2026-12-22T21:21:41Z",
+      "lastCheckedAt": "2026-12-22T21:21:41Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "magic-school-rp",
+      "gameName": "Magic School RP",
+      "universeId": 10774796192,
+      "code": "Likes5000",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/95030242252551",
+      "firstSeenAt": "2026-12-22T21:21:41Z",
+      "lastCheckedAt": "2026-12-22T21:21:41Z",
+      "source": "roblox-description"
+    }
+  ],
   "removed": []
 }
