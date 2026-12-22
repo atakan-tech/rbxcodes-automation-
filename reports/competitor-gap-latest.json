@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-22 06:54 UTC",
+  "generated": "2026-12-22 12:16 UTC",
   "firecrawl_credits_used": 0,
   "sources": [
     {
       "source": "robloxden.com",
       "url": "https://robloxden.com/game-codes",
-      "games_found": 314,
+      "games_found": 309,
       "error": null
     },
     {
@@ -22,14 +22,50 @@
     }
   ],
   "own_games": {
-    "total": 485,
-    "from_sitemap_en": 485,
+    "total": 465,
+    "from_sitemap_en": 465,
     "hub_pages_checked": 1
   },
-  "competitor_games_total": 340,
-  "present_on_rbxcodes": 201,
-  "missing_count": 139,
+  "competitor_games_total": 335,
+  "present_on_rbxcodes": 184,
+  "missing_count": 151,
   "missing": [
+    {
+      "name": "Build Your WaterPark",
+      "competitor_slug": "build-your-waterpark",
+      "sources": [
+        "beebom.com",
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/build-your-waterpark",
+        "https://beebom.com/build-your-waterpark-codes/"
+      ]
+    },
+    {
+      "name": "Cookie Playground",
+      "competitor_slug": "cookie-playground",
+      "sources": [
+        "beebom.com",
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/cookie-playground",
+        "https://beebom.com/cookie-playground-codes/"
+      ]
+    },
+    {
+      "name": "Drag An Egg",
+      "competitor_slug": "drag-an-egg",
+      "sources": [
+        "beebom.com",
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/drag-an-egg",
+        "https://beebom.com/drag-an-egg-codes/"
+      ]
+    },
     {
       "name": "Blue Lock Rivals",
       "competitor_slug": "blue-lock-rivals",
@@ -43,6 +79,36 @@
       ]
     },
     {
+      "name": "Make Them Fit",
+      "competitor_slug": "make-them-fit",
+      "sources": [
+        "beebom.com"
+      ],
+      "competitor_urls": [
+        "https://beebom.com/make-them-fit-codes/"
+      ]
+    },
+    {
+      "name": "Calamity",
+      "competitor_slug": "calamity",
+      "sources": [
+        "beebom.com"
+      ],
+      "competitor_urls": [
+        "https://beebom.com/calamity-codes/"
+      ]
+    },
+    {
+      "name": "Kalye",
+      "competitor_slug": "kalye",
+      "sources": [
+        "beebom.com"
+      ],
+      "competitor_urls": [
+        "https://beebom.com/kalye-codes/"
+      ]
+    },
+    {
       "name": "Reverse Tower Defense",
       "competitor_slug": "reverse-tower-defense",
       "sources": [
@@ -50,26 +116,6 @@
       ],
       "competitor_urls": [
         "https://beebom.com/reverse-tower-defense-codes/"
-      ]
-    },
-    {
-      "name": "Shinobi Origins",
-      "competitor_slug": "shinobi-origins",
-      "sources": [
-        "beebom.com"
-      ],
-      "competitor_urls": [
-        "https://beebom.com/shinobi-origins-codes/"
-      ]
-    },
-    {
-      "name": "Animal Hospital",
-      "competitor_slug": "animal-hospital-anomaly",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/animal-hospital-anomaly"
       ]
     },
     {
@@ -83,13 +129,43 @@
       ]
     },
     {
-      "name": "MALAM SAMA OPAH",
-      "competitor_slug": "malam-sama-opah",
+      "name": "Shinobi Origins",
+      "competitor_slug": "shinobi-origins",
+      "sources": [
+        "beebom.com"
+      ],
+      "competitor_urls": [
+        "https://beebom.com/shinobi-origins-codes/"
+      ]
+    },
+    {
+      "name": "LifeTogether",
+      "competitor_slug": "lifetogether",
       "sources": [
         "robloxden.com"
       ],
       "competitor_urls": [
-        "https://robloxden.com/game-codes/malam-sama-opah"
+        "https://robloxden.com/game-codes/lifetogether"
+      ]
+    },
+    {
+      "name": "The Pran",
+      "competitor_slug": "the-pran",
+      "sources": [
+        "beebom.com"
+      ],
+      "competitor_urls": [
+        "https://beebom.com/the-pran-codes/"
+      ]
+    },
+    {
+      "name": "Don't Steal My Eggs!",
+      "competitor_slug": "dont-steal-my-eggs",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/dont-steal-my-eggs"
       ]
     },
     {
@@ -113,33 +189,33 @@
       ]
     },
     {
-      "name": "Black Gate: Breakout",
-      "competitor_slug": "black-gate-breakout",
+      "name": "Moped Drag",
+      "competitor_slug": "moped-drag",
       "sources": [
         "robloxden.com"
       ],
       "competitor_urls": [
-        "https://robloxden.com/game-codes/black-gate-breakout"
+        "https://robloxden.com/game-codes/moped-drag"
       ]
     },
     {
-      "name": "Calamity",
-      "competitor_slug": "calamity",
-      "sources": [
-        "beebom.com"
-      ],
-      "competitor_urls": [
-        "https://beebom.com/calamity-codes/"
-      ]
-    },
-    {
-      "name": "Lifetogether",
-      "competitor_slug": "lifetogether",
+      "name": "Steal A Brainrot",
+      "competitor_slug": "steal-a-brainrot",
       "sources": [
         "robloxden.com"
       ],
       "competitor_urls": [
-        "https://robloxden.com/game-codes/lifetogether"
+        "https://robloxden.com/game-codes/steal-a-brainrot"
+      ]
+    },
+    {
+      "name": "Dubai Rp",
+      "competitor_slug": "dubai-rp",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/dubai-rp"
       ]
     },
     {
@@ -163,16 +239,6 @@
       ]
     },
     {
-      "name": "Moped Drag",
-      "competitor_slug": "moped-drag",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/moped-drag"
-      ]
-    },
-    {
       "name": "My Pho Restaurant",
       "competitor_slug": "my-pho-restaurant",
       "sources": [
@@ -180,16 +246,6 @@
       ],
       "competitor_urls": [
         "https://beebom.com/my-pho-restaurant-codes/"
-      ]
-    },
-    {
-      "name": "Steal A Brainrot",
-      "competitor_slug": "steal-a-brainrot",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/steal-a-brainrot"
       ]
     },
     {
@@ -213,6 +269,16 @@
       ]
     },
     {
+      "name": "Adopt Me",
+      "competitor_slug": "adopt-me",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/adopt-me"
+      ]
+    },
+    {
       "name": "Plus 1 Stand Evolution",
       "competitor_slug": "plus-1-stand-evolution",
       "sources": [
@@ -220,26 +286,6 @@
       ],
       "competitor_urls": [
         "https://beebom.com/plus-1-stand-evolution-codes/"
-      ]
-    },
-    {
-      "name": "Murderers Vs Sheriffs",
-      "competitor_slug": "murderers-vs-sheriffs",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/murderers-vs-sheriffs"
-      ]
-    },
-    {
-      "name": "Roll For Cars",
-      "competitor_slug": "roll-for-cars",
-      "sources": [
-        "beebom.com"
-      ],
-      "competitor_urls": [
-        "https://beebom.com/roll-for-cars-codes/"
       ]
     },
     {
@@ -273,6 +319,16 @@
       ]
     },
     {
+      "name": "Roll For Cars",
+      "competitor_slug": "roll-for-cars",
+      "sources": [
+        "beebom.com"
+      ],
+      "competitor_urls": [
+        "https://beebom.com/roll-for-cars-codes/"
+      ]
+    },
+    {
       "name": "Tunnel Incremental",
       "competitor_slug": "tunnel-incremental",
       "sources": [
@@ -280,16 +336,6 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/tunnel-incremental"
-      ]
-    },
-    {
-      "name": "Raise The Biggest Family",
-      "competitor_slug": "raise-the-biggest-family",
-      "sources": [
-        "beebom.com"
-      ],
-      "competitor_urls": [
-        "https://beebom.com/raise-the-biggest-family-codes/"
       ]
     },
     {
@@ -370,16 +416,6 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/ocean-life"
-      ]
-    },
-    {
-      "name": "Build Your Waterpark",
-      "competitor_slug": "build-your-waterpark",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/build-your-waterpark"
       ]
     },
     {
@@ -653,16 +689,6 @@
       ]
     },
     {
-      "name": "Guess Flag Or Slap",
-      "competitor_slug": "guess-flag-or-slap",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/guess-flag-or-slap"
-      ]
-    },
-    {
       "name": "Fbi Raid Defense",
       "competitor_slug": "fbi-raid-defense",
       "sources": [
@@ -703,56 +729,6 @@
       ]
     },
     {
-      "name": "Tale Of Cultivation",
-      "competitor_slug": "tale-of-cultivation",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/tale-of-cultivation"
-      ]
-    },
-    {
-      "name": "Street To Pro Soccer Career",
-      "competitor_slug": "street-to-pro-soccer-career",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/street-to-pro-soccer-career"
-      ]
-    },
-    {
-      "name": "Open A Kpop Album",
-      "competitor_slug": "open-a-kpop-album",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/open-a-kpop-album"
-      ]
-    },
-    {
-      "name": "1 Speed Doodle Escape",
-      "competitor_slug": "1-speed-doodle-escape",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/1-speed-doodle-escape"
-      ]
-    },
-    {
-      "name": "Roll A Username",
-      "competitor_slug": "roll-a-username",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/roll-a-username"
-      ]
-    },
-    {
       "name": "Murder Mystery 2",
       "competitor_slug": "murder-mystery-2",
       "sources": [
@@ -760,16 +736,6 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/murder-mystery-2"
-      ]
-    },
-    {
-      "name": "Adopt Me",
-      "competitor_slug": "adopt-me",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/adopt-me"
       ]
     },
     {
@@ -793,6 +759,16 @@
       ]
     },
     {
+      "name": "Murderers Vs Sheriffs",
+      "competitor_slug": "murderers-vs-sheriffs",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/murderers-vs-sheriffs"
+      ]
+    },
+    {
       "name": "Catalog Avatar Creator",
       "competitor_slug": "catalog-avatar-creator",
       "sources": [
@@ -813,13 +789,23 @@
       ]
     },
     {
-      "name": "Dubai Rp",
-      "competitor_slug": "dubai-rp",
+      "name": "Kaiju Alpha",
+      "competitor_slug": "kaiju-alpha",
       "sources": [
         "robloxden.com"
       ],
       "competitor_urls": [
-        "https://robloxden.com/game-codes/dubai-rp"
+        "https://robloxden.com/game-codes/kaiju-alpha"
+      ]
+    },
+    {
+      "name": "Animal Hospital Anomaly",
+      "competitor_slug": "animal-hospital-anomaly",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/animal-hospital-anomaly"
       ]
     },
     {
@@ -903,6 +889,16 @@
       ]
     },
     {
+      "name": "Eat 1 Million Cookies",
+      "competitor_slug": "eat-1-million-cookies",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/eat-1-million-cookies"
+      ]
+    },
+    {
       "name": "Climb Keyboard Dumpling Tower",
       "competitor_slug": "climb-keyboard-dumpling-tower",
       "sources": [
@@ -923,6 +919,16 @@
       ]
     },
     {
+      "name": "Ragdoll Sandbox",
+      "competitor_slug": "ragdoll-sandbox",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/ragdoll-sandbox"
+      ]
+    },
+    {
       "name": "Murder Mystery Duels",
       "competitor_slug": "murder-mystery-duels",
       "sources": [
@@ -930,6 +936,16 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/murder-mystery-duels"
+      ]
+    },
+    {
+      "name": "Jujutsu Ragdoll Sandbox",
+      "competitor_slug": "jujutsu-ragdoll-sandbox",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/jujutsu-ragdoll-sandbox"
       ]
     },
     {
@@ -950,6 +966,16 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/ride-storm"
+      ]
+    },
+    {
+      "name": "Jujutsu Ragdoll",
+      "competitor_slug": "jujutsu-ragdoll",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/jujutsu-ragdoll"
       ]
     },
     {
@@ -993,6 +1019,16 @@
       ]
     },
     {
+      "name": "Slayers 2",
+      "competitor_slug": "slayers-2",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/slayers-2"
+      ]
+    },
+    {
       "name": "Pinkie Promise",
       "competitor_slug": "pinkie-promise",
       "sources": [
@@ -1013,6 +1049,16 @@
       ]
     },
     {
+      "name": "Street To Pro Soccer Career",
+      "competitor_slug": "street-to-pro-soccer-career",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/street-to-pro-soccer-career"
+      ]
+    },
+    {
       "name": "Anime Card Clash",
       "competitor_slug": "anime-card-clash",
       "sources": [
@@ -1023,6 +1069,16 @@
       ]
     },
     {
+      "name": "Drag Drive Simulator",
+      "competitor_slug": "drag-drive-simulator",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/drag-drive-simulator"
+      ]
+    },
+    {
       "name": "Hot Potato",
       "competitor_slug": "hot-potato",
       "sources": [
@@ -1030,6 +1086,26 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/hot-potato"
+      ]
+    },
+    {
+      "name": "Skibidi Tower Defense",
+      "competitor_slug": "skibidi-tower-defense",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/skibidi-tower-defense"
+      ]
+    },
+    {
+      "name": "Dragon Adventures",
+      "competitor_slug": "dragon-adventures",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/dragon-adventures"
       ]
     },
     {
@@ -1050,6 +1126,16 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/the-phone"
+      ]
+    },
+    {
+      "name": "Heavyweight Fishing",
+      "competitor_slug": "heavyweight-fishing",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/heavyweight-fishing"
       ]
     },
     {
@@ -1090,6 +1176,16 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/raise-a-catboy"
+      ]
+    },
+    {
+      "name": "Malam Sama Opah",
+      "competitor_slug": "malam-sama-opah",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/malam-sama-opah"
       ]
     },
     {
@@ -1163,6 +1259,16 @@
       ]
     },
     {
+      "name": "Dueling Grounds",
+      "competitor_slug": "dueling-grounds",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/dueling-grounds"
+      ]
+    },
+    {
       "name": "Emergency Response Liberty County",
       "competitor_slug": "emergency-response-liberty-county",
       "sources": [
@@ -1200,6 +1306,16 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/do-not-stop"
+      ]
+    },
+    {
+      "name": "Drive World",
+      "competitor_slug": "drive-world",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/drive-world"
       ]
     },
     {
@@ -1300,6 +1416,16 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/traitor-vs-sheriff-duels"
+      ]
+    },
+    {
+      "name": "Tale Of Cultivation",
+      "competitor_slug": "tale-of-cultivation",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/tale-of-cultivation"
       ]
     },
     {
