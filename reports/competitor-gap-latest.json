@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-21 18:41 UTC",
+  "generated": "2026-12-22 00:16 UTC",
   "firecrawl_credits_used": 0,
   "sources": [
     {
       "source": "robloxden.com",
       "url": "https://robloxden.com/game-codes",
-      "games_found": 318,
+      "games_found": 314,
       "error": null
     },
     {
@@ -22,14 +22,26 @@
     }
   ],
   "own_games": {
-    "total": 482,
-    "from_sitemap_en": 482,
+    "total": 479,
+    "from_sitemap_en": 479,
     "hub_pages_checked": 1
   },
-  "competitor_games_total": 344,
-  "present_on_rbxcodes": 202,
-  "missing_count": 142,
+  "competitor_games_total": 340,
+  "present_on_rbxcodes": 200,
+  "missing_count": 140,
   "missing": [
+    {
+      "name": "Blue Lock Rivals",
+      "competitor_slug": "blue-lock-rivals",
+      "sources": [
+        "beebom.com",
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/blue-lock-rivals",
+        "https://beebom.com/blue-lock-rivals-codes/"
+      ]
+    },
     {
       "name": "Shinobi Origins",
       "competitor_slug": "shinobi-origins",
@@ -91,23 +103,13 @@
       ]
     },
     {
-      "name": "Red's mm2!",
-      "competitor_slug": "red-s-mm2",
+      "name": "PINKIE PROMISE",
+      "competitor_slug": "pinkie-promise",
       "sources": [
         "robloxden.com"
       ],
       "competitor_urls": [
-        "https://robloxden.com/game-codes/red-s-mm2"
-      ]
-    },
-    {
-      "name": "Don't Steal My Eggs!",
-      "competitor_slug": "dont-steal-my-eggs",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/dont-steal-my-eggs"
+        "https://robloxden.com/game-codes/pinkie-promise"
       ]
     },
     {
@@ -151,16 +153,6 @@
       ]
     },
     {
-      "name": "Steal A Brainrot",
-      "competitor_slug": "steal-a-brainrot",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/steal-a-brainrot"
-      ]
-    },
-    {
       "name": "For Glory",
       "competitor_slug": "for-glory",
       "sources": [
@@ -168,6 +160,16 @@
       ],
       "competitor_urls": [
         "https://beebom.com/for-glory-codes/"
+      ]
+    },
+    {
+      "name": "Steal A Brainrot",
+      "competitor_slug": "steal-a-brainrot",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/steal-a-brainrot"
       ]
     },
     {
@@ -251,16 +253,6 @@
       ]
     },
     {
-      "name": "Raise The Biggest Family",
-      "competitor_slug": "raise-the-biggest-family",
-      "sources": [
-        "beebom.com"
-      ],
-      "competitor_urls": [
-        "https://beebom.com/raise-the-biggest-family-codes/"
-      ]
-    },
-    {
       "name": "Tunnel Incremental",
       "competitor_slug": "tunnel-incremental",
       "sources": [
@@ -268,6 +260,26 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/tunnel-incremental"
+      ]
+    },
+    {
+      "name": "Draw To Score",
+      "competitor_slug": "draw-to-score",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/draw-to-score"
+      ]
+    },
+    {
+      "name": "Raise The Biggest Family",
+      "competitor_slug": "raise-the-biggest-family",
+      "sources": [
+        "beebom.com"
+      ],
+      "competitor_urls": [
+        "https://beebom.com/raise-the-biggest-family-codes/"
       ]
     },
     {
@@ -408,16 +420,6 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/realistic-athletics"
-      ]
-    },
-    {
-      "name": "Jujutsu Zombie Survival",
-      "competitor_slug": "jujutsu-zombie-survival",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/jujutsu-zombie-survival"
       ]
     },
     {
@@ -741,16 +743,6 @@
       ]
     },
     {
-      "name": "Catastrophe",
-      "competitor_slug": "catastrophe",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/catastrophe"
-      ]
-    },
-    {
       "name": "1 Speed Doodle Escape",
       "competitor_slug": "1-speed-doodle-escape",
       "sources": [
@@ -998,16 +990,6 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/deagle-arena"
-      ]
-    },
-    {
-      "name": "Pinkie Promise",
-      "competitor_slug": "pinkie-promise",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/pinkie-promise"
       ]
     },
     {
