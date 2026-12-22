@@ -1,18 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:03:00Z",
-  "discovered": [
-    {
-      "gameSlug": "bloxng-crash-physics",
-      "gameName": "BloxNG [CRASH PHYSICS] 💥",
-      "universeId": 10770604649,
-      "code": "UPDATE3",
-      "reward": "",
-      "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/83784149502814",
-      "firstSeenAt": "2026-12-22T12:03:00Z",
-      "lastCheckedAt": "2026-12-22T12:03:00Z",
-      "source": "roblox-description"
-    }
-  ],
+  "generatedAt": "2026-12-22T12:23:49Z",
+  "discovered": [],
   "removed": []
 }
