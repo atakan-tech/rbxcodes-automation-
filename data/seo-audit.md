@@ -1,6 +1,6 @@
 # SEO-Audit
 
-Letzte Prüfung: 2026-12-22 06:58 UTC
+Letzte Prüfung: 2026-12-22 12:19 UTC
 
 ## Zusammenfassung
 
@@ -113,6 +113,7 @@ Letzte Prüfung: 2026-12-22 06:58 UTC
 - https://rbxcodes.online/codes/basketball-duels - fehlt: pt
 - https://rbxcodes.online/codes/basketball-legends - fehlt: pt
 - https://rbxcodes.online/codes/basketball-zero - fehlt: pt
+- https://rbxcodes.online/codes/battle-or-afk-for-ugc - fehlt: pt
 - https://rbxcodes.online/codes/be-a-soccer-star - fehlt: pt
 - https://rbxcodes.online/codes/be-venom-for-animals - fehlt: pt
 - https://rbxcodes.online/codes/beatball - fehlt: pt
@@ -292,7 +293,6 @@ Letzte Prüfung: 2026-12-22 06:58 UTC
 - https://rbxcodes.online/codes/jujutsu-farm - fehlt: pt
 - https://rbxcodes.online/codes/jujutsu-infinite - fehlt: pt
 - https://rbxcodes.online/codes/jujutsu-ragdoll-sandbox - fehlt: pt
-- https://rbxcodes.online/codes/jujutsu-zero - fehlt: pt
 
 ## Hinweise
 
