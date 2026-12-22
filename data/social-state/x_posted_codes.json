@@ -832,9 +832,11 @@
     "c3d412d610aae574",
     "008e47b013f0e064",
     "fa0f8fbe1281263d",
-    "701c26c1820743de"
+    "701c26c1820743de",
+    "9810751f64df7b60",
+    "4534a6cf60d408a3"
   ],
-  "_last_x_template": 9,
+  "_last_x_template": 0,
   "_instant_post_timestamps": [
     "2026-12-21T17:46:06.521827+00:00",
     "2026-12-21T17:46:06.521827+00:00",
@@ -897,5 +899,10 @@
     "FREECRATE",
     "ICEFISH",
     "WOODS"
+  ],
+  "1-samurai-adventure": [
+    "NARUTOSAMURAI",
+    "WORLD10",
+    "WPLAYERS"
   ]
 }
