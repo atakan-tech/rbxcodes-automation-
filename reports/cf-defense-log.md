@@ -74,3 +74,4 @@ Automated 10-minute Cloudflare Worker & WAF anomaly monitor.
 | 2026-12-22 06:25:59 UTC | 2,178 | 360,179 | 1,343,716 | reverted_to_baseline | Traffic calm >= 60m; reverted to baseline targeted shield |
 | 2026-12-22 06:46:12 UTC | 1,961 | 362,813 | 1,286,175 | noop | sec=medium, shield=True |
 | 2026-12-22 07:01:05 UTC | 2,468 | 365,313 | 1,249,235 | noop | sec=medium, shield=True |
+| 2026-12-22 07:16:02 UTC | 1,743 | 367,079 | 1,212,233 | noop | sec=medium, shield=True |
