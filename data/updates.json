@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-22T03:51:20Z",
+  "generatedAt": "2026-12-22T04:36:52Z",
   "updates": [
+    {
+      "universeId": 5750914919,
+      "placeId": 16732694052,
+      "slug": "fisch",
+      "name": "Fisch",
+      "updatedAt": "2026-12-22T04:33:53.092Z",
+      "previousUpdatedAt": "2026-12-21T18:49:06.385Z",
+      "summary": "🦈 Welcome to Fisch 🦈\nDive into Fisch, the ultimate fishing adventure where exploration and progression are yours to control. Cast your line to catch rare and unique fish, each with 400,000+ possible variations. Explore a growing world with your trusty rod, and maybe even reel in some new friends along the way!\n[How To Fish]\n• Hold down to cast your bobber\n• Await a bite. You can \"shake\" your rod to attract fish faster\n• When you have a bite, hold down or click to pull the white bar. Follow the blue line to the best of your ability; it's okay to mess up a few",
+      "iconUrl": "https://tr.rbxcdn.com/180DAY-fa72fc06a6523574f90eed402e8c4231/256/256/Image/Png/noFilter",
+      "robloxUrl": "https://www.roblox.com/games/16732694052",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/fisch"
+    },
+    {
+      "universeId": 245662005,
+      "placeId": 606849621,
+      "slug": "jailbreak",
+      "name": "Jailbreak",
+      "updatedAt": "2026-12-22T04:12:01.095Z",
+      "previousUpdatedAt": "2026-12-08T18:27:40.293Z",
+      "summary": "Crime or Justice! Organize a robbery or catch criminals! Go together or solo! And find the fastest cars to rule the server.\n👀\nProgrammed by Badcc and Epic_Tank.\nBuilt by asimo3089 & the community.",
+      "iconUrl": "https://tr.rbxcdn.com/180DAY-a47e4b9e95e4ce919d309b285078b162/256/256/Image/Png/noFilter",
+      "robloxUrl": "https://www.roblox.com/games/606849621",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/jailbreak"
+    },
     {
       "universeId": 83148140,
       "placeId": 174238106,
@@ -180,18 +204,6 @@
       "iconUrl": "https://tr.rbxcdn.com/180DAY-c90c97d5495579df0d8329458aaa5f1f/256/256/Image/Png/noFilter",
       "robloxUrl": "https://www.roblox.com/games/15101393044",
       "rbxcodesUrl": "https://rbxcodes.online/codes/dress-to-impress"
-    },
-    {
-      "universeId": 5750914919,
-      "placeId": 16732694052,
-      "slug": "fisch",
-      "name": "Fisch",
-      "updatedAt": "2026-12-21T18:49:06.385Z",
-      "previousUpdatedAt": "2026-12-21T05:42:23.063Z",
-      "summary": "🦈 Welcome to Fisch 🦈\nDive into Fisch, the ultimate fishing adventure where exploration and progression are yours to control. Cast your line to catch rare and unique fish, each with 400,000+ possible variations. Explore a growing world with your trusty rod, and maybe even reel in some new friends along the way!\n[How To Fish]\n• Hold down to cast your bobber\n• Await a bite. You can \"shake\" your rod to attract fish faster\n• When you have a bite, hold down or click to pull the white bar. Follow the blue line to the best of your ability; it's okay to mess up a few",
-      "iconUrl": "https://tr.rbxcdn.com/180DAY-fa72fc06a6523574f90eed402e8c4231/256/256/Image/Png/noFilter",
-      "robloxUrl": "https://www.roblox.com/games/16732694052",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/fisch"
     },
     {
       "universeId": 16680835,
@@ -588,18 +600,6 @@
       "iconUrl": "https://tr.rbxcdn.com/180DAY-dd7c00351ab8f76533ce4b4256db8521/256/256/Image/Png/noFilter",
       "robloxUrl": "https://www.roblox.com/games/13822889",
       "rbxcodesUrl": "https://rbxcodes.online/codes/lumber-tycoon-2"
-    },
-    {
-      "universeId": 245662005,
-      "placeId": 606849621,
-      "slug": "jailbreak",
-      "name": "Jailbreak",
-      "updatedAt": "2026-12-08T18:27:40.293Z",
-      "previousUpdatedAt": null,
-      "summary": "❄️ Coming December: A New Robbery!\nOrganize a robbery or catch criminals! Go together or solo! And find the fastest cars to rule the server.\nProgrammed by Badcc and Epic_Tank.\nBuilt by asimo3089 & the community.",
-      "iconUrl": "https://tr.rbxcdn.com/180DAY-a47e4b9e95e4ce919d309b285078b162/256/256/Image/Png/noFilter",
-      "robloxUrl": "https://www.roblox.com/games/606849621",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/jailbreak"
     },
     {
       "universeId": 2440500124,
