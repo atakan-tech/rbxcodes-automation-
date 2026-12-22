@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-22T11:38:40Z",
+  "generatedAt": "2026-12-22T12:03:00Z",
   "discovered": [
     {
-      "gameSlug": "king-crimson-the-bizarre-journey",
-      "gameName": "[KILLER QUEEN] The Bizarre Journey",
-      "universeId": 10766431714,
-      "code": "CLICKBOOM!",
+      "gameSlug": "bloxng-crash-physics",
+      "gameName": "BloxNG [CRASH PHYSICS] 💥",
+      "universeId": 10770604649,
+      "code": "UPDATE3",
       "reward": "",
       "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/112453860991361",
-      "firstSeenAt": "2026-12-22T11:38:40Z",
-      "lastCheckedAt": "2026-12-22T11:38:40Z",
+      "sourceUrl": "https://www.roblox.com/games/83784149502814",
+      "firstSeenAt": "2026-12-22T12:03:00Z",
+      "lastCheckedAt": "2026-12-22T12:03:00Z",
       "source": "roblox-description"
     }
   ],
