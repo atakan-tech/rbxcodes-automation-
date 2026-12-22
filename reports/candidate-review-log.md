@@ -1,23 +1,12 @@
 # Candidate Review Log
 
-- **Timestamp (UTC):** 2026-12-22T21:23:00Z
+- **Timestamp (UTC):** 2026-12-22T22:04:59Z
 - **Mode:** LIVE
-- **Input candidates:** 9
-- **Promoted:** 6
+- **Input candidates:** 3
+- **Promoted:** 0
 - **Rejected:** 0
 - **Kept (borderline):** 3
 - **Expired (>14d):** 0
-
-## Promoted Codes
-
-| Game | Slug | Code | Source | Reason |
-| --- | --- | --- | --- | --- |
-| ChessBox [UPD 3] | `chessbox-upd-3` | `CHESSPASS` | `roblox_description` | `verified_live_code_context` |
-| ChessBox [UPD 3] | `chessbox-upd-3` | `NOCLIP` | `roblox_description` | `verified_live_code_context` |
-| ChessBox [UPD 3] | `chessbox-upd-3` | `SPECTATE` | `roblox_description` | `verified_live_code_context` |
-| ChessBox [UPD 3] | `chessbox-upd-3` | `UPDATE3` | `roblox_description` | `verified_live_code_context` |
-| [🎄] Underground War | `underground-war` | `JINGLEBELLS` | `roblox_description` | `verified_live_code_context` |
-| [🎄] Underground War | `underground-war` | `MERRYCHRISTMAS` | `roblox_description` | `verified_live_code_context` |
 
 ## Kept (Borderline)
 
