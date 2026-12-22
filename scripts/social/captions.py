@@ -236,15 +236,14 @@ def _rotating_caption(game: dict, now: datetime | None, salt: str) -> str | None
 
 
 def tiktok_caption(game: dict, now: datetime | None = None) -> str:
-    rotating = _rotating_caption(game, now, "tiktok")
-    if rotating:
-        text = f"{rotating}\nAll working codes on rbxcodes.online"
-    else:
-        text = (
-            f"NEW {game['name']} codes ({month_year(now)})! "
-            f"All working codes on rbxcodes.online "
-            f"#RobloxCodes {game_tag(game)} #Roblox #RobloxTikTok"
-        )
+    codes = game.get("codes") or []
+    reward = next((_clean_reward(c.get("reward")) for c in codes if c.get("reward")), FALLBACK_REWARD)
+    slug = canonical_slug(game["slug"], game.get("name"))
+    text = (
+        f"All {len(codes)} working {game['name']} codes for {reward} ({month_year(now)})! 🎁 "
+        f"Full list & 1-click copy: rbxcodes.online/codes/{slug} (link in bio) "
+        f"{game_tag(game)} #RobloxCodes #Roblox"
+    )
     return assert_public_text(text, label="TikTok caption")
 
 
