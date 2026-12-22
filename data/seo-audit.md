@@ -1,6 +1,6 @@
 # SEO-Audit
 
-Letzte Prüfung: 2026-12-22 00:19 UTC
+Letzte Prüfung: 2026-12-22 00:54 UTC
 
 ## Zusammenfassung
 
@@ -122,7 +122,6 @@ Letzte Prüfung: 2026-12-22 00:19 UTC
 - https://rbxcodes.online/codes/berry-avenue-rp - fehlt: pt
 - https://rbxcodes.online/codes/betta-fish-tycoon - fehlt: pt
 - https://rbxcodes.online/codes/bey-rivals - fehlt: pt
-- https://rbxcodes.online/codes/bike-crash-playground - fehlt: pt
 - https://rbxcodes.online/codes/bike-engine - fehlt: pt
 - https://rbxcodes.online/codes/blade-ball - fehlt: pt
 - https://rbxcodes.online/codes/blockspin - fehlt: pt
@@ -165,7 +164,6 @@ Letzte Prüfung: 2026-12-22 00:19 UTC
 - https://rbxcodes.online/codes/catch-a-monster - fehlt: pt
 - https://rbxcodes.online/codes/chaos-mod - fehlt: pt
 - https://rbxcodes.online/codes/chaos-tanks - fehlt: pt
-- https://rbxcodes.online/codes/chessbox - fehlt: pt
 - https://rbxcodes.online/codes/chicken-farm - fehlt: pt
 - https://rbxcodes.online/codes/chill-for-ugc - fehlt: pt
 - https://rbxcodes.online/codes/chop-a-forest - fehlt: pt
@@ -293,6 +291,8 @@ Letzte Prüfung: 2026-12-22 00:19 UTC
 - https://rbxcodes.online/codes/jujutsu-infinite - fehlt: pt
 - https://rbxcodes.online/codes/jujutsu-ragdoll-sandbox - fehlt: pt
 - https://rbxcodes.online/codes/jujutsu-zero - fehlt: pt
+- https://rbxcodes.online/codes/jump-for-cases - fehlt: pt
+- https://rbxcodes.online/codes/junk-mechanics - fehlt: pt
 
 ## Hinweise
 
