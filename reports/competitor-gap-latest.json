@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-22 00:50 UTC",
+  "generated": "2026-12-22 06:16 UTC",
   "firecrawl_credits_used": 0,
   "sources": [
     {
       "source": "robloxden.com",
       "url": "https://robloxden.com/game-codes",
-      "games_found": 313,
+      "games_found": 314,
       "error": null
     },
     {
@@ -22,13 +22,13 @@
     }
   ],
   "own_games": {
-    "total": 485,
-    "from_sitemap_en": 485,
+    "total": 483,
+    "from_sitemap_en": 483,
     "hub_pages_checked": 1
   },
-  "competitor_games_total": 339,
+  "competitor_games_total": 340,
   "present_on_rbxcodes": 201,
-  "missing_count": 138,
+  "missing_count": 139,
   "missing": [
     {
       "name": "Blue Lock Rivals",
@@ -40,6 +40,16 @@
       "competitor_urls": [
         "https://robloxden.com/game-codes/blue-lock-rivals",
         "https://beebom.com/blue-lock-rivals-codes/"
+      ]
+    },
+    {
+      "name": "Reverse Tower Defense",
+      "competitor_slug": "reverse-tower-defense",
+      "sources": [
+        "beebom.com"
+      ],
+      "competitor_urls": [
+        "https://beebom.com/reverse-tower-defense-codes/"
       ]
     },
     {
@@ -63,6 +73,26 @@
       ]
     },
     {
+      "name": "Roburbia",
+      "competitor_slug": "roburbia",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/roburbia"
+      ]
+    },
+    {
+      "name": "MALAM SAMA OPAH",
+      "competitor_slug": "malam-sama-opah",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/malam-sama-opah"
+      ]
+    },
+    {
       "name": "Ability Craft",
       "competitor_slug": "ability-craft",
       "sources": [
@@ -83,16 +113,6 @@
       ]
     },
     {
-      "name": "Roburbia",
-      "competitor_slug": "roburbia",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/roburbia"
-      ]
-    },
-    {
       "name": "Calamity",
       "competitor_slug": "calamity",
       "sources": [
@@ -103,23 +123,13 @@
       ]
     },
     {
-      "name": "PINKIE PROMISE",
-      "competitor_slug": "pinkie-promise",
+      "name": "Black Gate: Breakout",
+      "competitor_slug": "black-gate-breakout",
       "sources": [
         "robloxden.com"
       ],
       "competitor_urls": [
-        "https://robloxden.com/game-codes/pinkie-promise"
-      ]
-    },
-    {
-      "name": "Grow Fruit To Fight",
-      "competitor_slug": "grow-fruit-to-fight",
-      "sources": [
-        "beebom.com"
-      ],
-      "competitor_urls": [
-        "https://beebom.com/grow-fruit-to-fight-codes/"
+        "https://robloxden.com/game-codes/black-gate-breakout"
       ]
     },
     {
@@ -133,6 +143,16 @@
       ]
     },
     {
+      "name": "Grow Fruit To Fight",
+      "competitor_slug": "grow-fruit-to-fight",
+      "sources": [
+        "beebom.com"
+      ],
+      "competitor_urls": [
+        "https://beebom.com/grow-fruit-to-fight-codes/"
+      ]
+    },
+    {
       "name": "The Time Of Ninja",
       "competitor_slug": "the-time-of-ninja",
       "sources": [
@@ -140,6 +160,16 @@
       ],
       "competitor_urls": [
         "https://beebom.com/the-time-of-ninja-codes/"
+      ]
+    },
+    {
+      "name": "Moped Drag",
+      "competitor_slug": "moped-drag",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/moped-drag"
       ]
     },
     {
@@ -153,16 +183,6 @@
       ]
     },
     {
-      "name": "For Glory",
-      "competitor_slug": "for-glory",
-      "sources": [
-        "beebom.com"
-      ],
-      "competitor_urls": [
-        "https://beebom.com/for-glory-codes/"
-      ]
-    },
-    {
       "name": "Steal A Brainrot",
       "competitor_slug": "steal-a-brainrot",
       "sources": [
@@ -173,13 +193,13 @@
       ]
     },
     {
-      "name": "Dubai Rp",
-      "competitor_slug": "dubai-rp",
+      "name": "For Glory",
+      "competitor_slug": "for-glory",
       "sources": [
-        "robloxden.com"
+        "beebom.com"
       ],
       "competitor_urls": [
-        "https://robloxden.com/game-codes/dubai-rp"
+        "https://beebom.com/for-glory-codes/"
       ]
     },
     {
@@ -270,16 +290,6 @@
       ],
       "competitor_urls": [
         "https://beebom.com/raise-the-biggest-family-codes/"
-      ]
-    },
-    {
-      "name": "Beyond Nen",
-      "competitor_slug": "beyond-nen",
-      "sources": [
-        "beebom.com"
-      ],
-      "competitor_urls": [
-        "https://beebom.com/beyond-nen-codes/"
       ]
     },
     {
@@ -453,16 +463,6 @@
       ]
     },
     {
-      "name": "Sell Hot Cocoa Anomaly",
-      "competitor_slug": "sell-hot-cocoa-anomaly",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/sell-hot-cocoa-anomaly"
-      ]
-    },
-    {
       "name": "Ascendia Online",
       "competitor_slug": "ascendia-online",
       "sources": [
@@ -510,6 +510,16 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/1-stand-evolution"
+      ]
+    },
+    {
+      "name": "Takraw Legends",
+      "competitor_slug": "takraw-legends",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/takraw-legends"
       ]
     },
     {
@@ -683,6 +693,16 @@
       ]
     },
     {
+      "name": "Warung Madura Tycoon",
+      "competitor_slug": "warung-madura-tycoon",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/warung-madura-tycoon"
+      ]
+    },
+    {
       "name": "Tale Of Cultivation",
       "competitor_slug": "tale-of-cultivation",
       "sources": [
@@ -710,16 +730,6 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/open-a-kpop-album"
-      ]
-    },
-    {
-      "name": "Catastrophe",
-      "competitor_slug": "catastrophe",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/catastrophe"
       ]
     },
     {
@@ -800,6 +810,16 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/evade"
+      ]
+    },
+    {
+      "name": "Dubai Rp",
+      "competitor_slug": "dubai-rp",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/dubai-rp"
       ]
     },
     {
@@ -973,6 +993,16 @@
       ]
     },
     {
+      "name": "Pinkie Promise",
+      "competitor_slug": "pinkie-promise",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/pinkie-promise"
+      ]
+    },
+    {
       "name": "Realistic Ragdoll Mma",
       "competitor_slug": "realistic-ragdoll-mma",
       "sources": [
@@ -1060,16 +1090,6 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/raise-a-catboy"
-      ]
-    },
-    {
-      "name": "Malam Sama Opah",
-      "competitor_slug": "malam-sama-opah",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/malam-sama-opah"
       ]
     },
     {
@@ -1180,16 +1200,6 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/do-not-stop"
-      ]
-    },
-    {
-      "name": "Moped Drag",
-      "competitor_slug": "moped-drag",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/moped-drag"
       ]
     },
     {
