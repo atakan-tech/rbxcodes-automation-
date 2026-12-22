@@ -1,18 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:10:15Z",
-  "discovered": [
-    {
-      "gameSlug": "2-hide-block",
-      "gameName": "[🎅] Hide & Block⛏️",
-      "universeId": 10772740216,
-      "code": "EVILSANTA",
-      "reward": "",
-      "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/79899177267858",
-      "firstSeenAt": "2026-12-22T19:10:15Z",
-      "lastCheckedAt": "2026-12-22T19:10:15Z",
-      "source": "roblox-description"
-    }
-  ],
+  "generatedAt": "2026-12-22T19:33:58Z",
+  "discovered": [],
   "removed": []
 }
