@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:17:14Z",
+  "generatedAt": "2026-12-22T21:26:57Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -431,19 +431,6 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/99-nights-in-the-forest"
     },
     {
-      "eventId": "6005772570427785874",
-      "universeId": 98929893,
-      "slug": "dragon-ball-rage",
-      "gameName": "Dragon Ball Rage",
-      "title": "The Winter Solstice",
-      "description": "A primordial force has awoken from its slumber, sending an ominous chill throughout the islands of Dragon Ball Rage. Watch the skies, traveler.\n\n- Everwinter Island has surfaced once more, harboring an ancient secret 💫 \n- Event enemies appear for a limited time! Defeat them to earn seasonal rewards! 🐅 \n- Battle Garuri to acquire his skills; a new ability awaits those looking to push their limits... ❄️\n- Limited-time bundle \"Gift of Polaris\", featuring a remastered event form and Winter-themed cosmetics 🎁\n- More balance changes 📜",
-      "startTime": "2026-12-22T23:32:42.869+00:00",
-      "endTime": "2027-01-31T20:32:42.869+00:00",
-      "eventStatus": "upcoming",
-      "eventUrl": "https://www.roblox.com/events/6005772570427785874",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/dragon-ball-rage"
-    },
-    {
       "eventId": "1912932851991577134",
       "universeId": 16680835,
       "slug": "notoriety-a-payday-experience",
@@ -468,6 +455,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/3171044226056192561",
       "rbxcodesUrl": "https://rbxcodes.online/codes/theme-park-tycoon-2"
+    },
+    {
+      "eventId": "6005772570427785874",
+      "universeId": 98929893,
+      "slug": "dragon-ball-rage",
+      "gameName": "Dragon Ball Rage",
+      "title": "The Winter Solstice",
+      "description": "A primordial force has awoken from its slumber, sending an ominous chill throughout the islands of Dragon Ball Rage. Watch the skies, traveler.\n\n- Everwinter Island has surfaced once more, harboring an ancient secret 💫 \n- Event enemies appear for a limited time! Defeat them to earn seasonal rewards! 🐅 \n- Battle Garuri to acquire his skills; a new ability awaits those looking to push their limits... ❄️\n- Limited-time bundle \"Gift of Polaris\", featuring a remastered event form and Winter-themed cosmetics 🎁\n- More balance changes 📜",
+      "startTime": "2026-12-23T10:32:42.869+00:00",
+      "endTime": "2027-01-31T20:32:42.869+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/6005772570427785874",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/dragon-ball-rage"
     },
     {
       "eventId": "8321265425105158772",
