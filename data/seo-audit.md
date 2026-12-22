@@ -1,12 +1,12 @@
 # SEO-Audit
 
-Letzte Prüfung: 2026-12-21 18:45 UTC
+Letzte Prüfung: 2026-12-22 00:19 UTC
 
 ## Zusammenfassung
 
 - Geprüfte Seiten: **250**
 - Fehlerhafte Seiten: **0**
-- Defekte interne Links: **71**
+- Defekte interne Links: **0**
 - Fehlende Title-Tags: **0**
 - Fehlende Meta-Descriptions: **0**
 - Fehlende Viewport-Tags: **0**
@@ -23,77 +23,7 @@ Letzte Prüfung: 2026-12-21 18:45 UTC
 
 ## Defekte interne Links
 
-- https://rbxcodes.online/ar/codes/1-drain-water-for-treasure - HTTP 429
-- https://rbxcodes.online/ar/codes/1-flash-evolution - HTTP 429
-- https://rbxcodes.online/ar/codes/1-gun-forge - HTTP 429
-- https://rbxcodes.online/ar/codes/1-hacker-evolve - HTTP 429
-- https://rbxcodes.online/ar/codes/1-heat-a-knife - HTTP 429
-- https://rbxcodes.online/ar/codes/1-leviathan-evolution - HTTP 429
-- https://rbxcodes.online/ar/codes/1-samurai-adventure - HTTP 429
-- https://rbxcodes.online/ar/codes/1-shadow-army - HTTP 429
-- https://rbxcodes.online/ar/codes/1-speed-keyboard-escape-candy-and-chocolate - HTTP 429
-- https://rbxcodes.online/ar/codes/1-venom-evolution - HTTP 429
-- https://rbxcodes.online/ar/codes/1-worm-evolution - HTTP 429
-- https://rbxcodes.online/ar/codes/100-days-at-sea - HTTP 429
-- https://rbxcodes.online/ar/codes/100-miles-down-the-river - HTTP 429
-- https://rbxcodes.online/ar/codes/a-bizarre-run - HTTP 429
-- https://rbxcodes.online/ar/codes/a-long-flight - HTTP 429
-- https://rbxcodes.online/ar/codes/adventure-time-rpg - HTTP 429
-- https://rbxcodes.online/ar/codes/afk-4-ugc - HTTP 429
-- https://rbxcodes.online/ar/codes/all-star-tower-defense - HTTP 429
-- https://rbxcodes.online/ar/codes/an-unordinary-campaign - HTTP 429
-- https://rbxcodes.online/ar/codes/anaconda-playground - HTTP 429
-- https://rbxcodes.online/ar/codes/anime-adventures - HTTP 429
-- https://rbxcodes.online/ar/codes/anime-astral-simulator - HTTP 429
-- https://rbxcodes.online/ar/codes/anime-breaker - HTTP 429
-- https://rbxcodes.online/ar/codes/anime-card-farm - HTTP 429
-- https://rbxcodes.online/ar/codes/beatball - HTTP 429
-- https://rbxcodes.online/ar/codes/bed-brawl - HTTP 429
-- https://rbxcodes.online/ar/codes/bedwars-ultimate-pvp - HTTP 429
-- https://rbxcodes.online/ar/codes/bee-swarm-simulator - HTTP 429
-- https://rbxcodes.online/ar/codes/berry-avenue-rp - HTTP 429
-- https://rbxcodes.online/ar/codes/betta-fish-tycoon - HTTP 429
-- https://rbxcodes.online/ar/codes/bey-rivals - HTTP 429
-- https://rbxcodes.online/ar/codes/bike-crash-playground - HTTP 429
-- https://rbxcodes.online/ar/codes/bike-engine - HTTP 429
-- https://rbxcodes.online/ar/codes/blade-ball - HTTP 429
-- https://rbxcodes.online/ar/codes/bloodlines - HTTP 429
-- https://rbxcodes.online/ar/codes/blox-fruits - HTTP 429
-- https://rbxcodes.online/ar/codes/bloxng - HTTP 429
-- https://rbxcodes.online/ar/codes/bloxstrike - HTTP 429
-- https://rbxcodes.online/ar/codes/blue-lock-farm - HTTP 429
-- https://rbxcodes.online/ar/codes/blue-lock-rivals - HTTP 429
-- https://rbxcodes.online/ar/codes/boxing-beta - HTTP 429
-- https://rbxcodes.online/ar/codes/brainrot-evolution - HTTP 429
-- https://rbxcodes.online/ar/codes/break-apart-mech-battles - HTTP 429
-- https://rbxcodes.online/ar/codes/breakdoor - HTTP 429
-- https://rbxcodes.online/ar/codes/bridge-battles - HTTP 429
-- https://rbxcodes.online/ar/codes/bubble-gum-simulator-infinity - HTTP 429
-- https://rbxcodes.online/ar/codes/build-a-ball - HTTP 429
-- https://rbxcodes.online/ar/codes/build-a-bank - HTTP 429
-- https://rbxcodes.online/ar/codes/chill-for-ugc - HTTP 429
-- https://rbxcodes.online/ar/codes/chop-a-forest - HTTP 429
-- https://rbxcodes.online/ar/codes/chop-a-tree-and-grow-an-egg - HTTP 429
-- https://rbxcodes.online/ar/codes/climb-and-jump-tower - HTTP 429
-- https://rbxcodes.online/ar/codes/clover-adventure - HTTP 429
-- https://rbxcodes.online/ar/codes/clover-retribution - HTTP 429
-- https://rbxcodes.online/ar/codes/club-roblox-rp - HTTP 429
-- https://rbxcodes.online/ar/codes/cluck-or-hide - HTTP 429
-- https://rbxcodes.online/ar/codes/collect-all-pets - HTTP 429
-- https://rbxcodes.online/ar/codes/color-block - HTTP 429
-- https://rbxcodes.online/ar/codes/combat-arena - HTTP 429
-- https://rbxcodes.online/ar/codes/combat-warriors - HTTP 429
-- https://rbxcodes.online/ar/codes/conquer-the-world-ww2 - HTTP 429
-- https://rbxcodes.online/ar/codes/cookie-playground - HTTP 429
-- https://rbxcodes.online/ar/codes/corsa-legends - HTTP 429
-- https://rbxcodes.online/ar/codes/cozy-town-rp - HTTP 429
-- https://rbxcodes.online/ar/codes/crazy-8-ball - HTTP 429
-- https://rbxcodes.online/ar/codes/create-swords - HTTP 429
-- https://rbxcodes.online/ar/codes/creatures-of-sonaria-survive-kaiju-animals - HTTP 429
-- https://rbxcodes.online/ar/codes/criminal-simulator - HTTP 429
-- https://rbxcodes.online/ar/codes/criminality - HTTP 429
-- https://rbxcodes.online/ar/codes/da-hood - HTTP 429
-- https://rbxcodes.online/ar/codes/dandy-s-world - HTTP 429
+- Keine gefunden.
 
 ## Fehlende Title-Tags
 
@@ -174,6 +104,7 @@ Letzte Prüfung: 2026-12-21 18:45 UTC
 - https://rbxcodes.online/codes/assassin - fehlt: pt
 - https://rbxcodes.online/codes/asylum-life - fehlt: pt
 - https://rbxcodes.online/codes/attack-on-titan-revolution - fehlt: pt
+- https://rbxcodes.online/codes/azur-s-difficulty-rpg - fehlt: pt
 - https://rbxcodes.online/codes/azure-latch - fehlt: pt
 - https://rbxcodes.online/codes/backseat-rally - fehlt: pt
 - https://rbxcodes.online/codes/baddies - fehlt: pt
@@ -200,7 +131,6 @@ Letzte Prüfung: 2026-12-21 18:45 UTC
 - https://rbxcodes.online/codes/bloxng - fehlt: pt
 - https://rbxcodes.online/codes/bloxstrike - fehlt: pt
 - https://rbxcodes.online/codes/blue-lock-farm - fehlt: pt
-- https://rbxcodes.online/codes/blue-lock-rivals - fehlt: pt
 - https://rbxcodes.online/codes/bounce-for-eggs - fehlt: pt
 - https://rbxcodes.online/codes/boxing-beta - fehlt: pt
 - https://rbxcodes.online/codes/brainrot-evolution - fehlt: pt
