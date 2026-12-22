@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22 06:16 UTC",
+  "generated": "2026-12-22 06:54 UTC",
   "firecrawl_credits_used": 0,
   "sources": [
     {
@@ -22,8 +22,8 @@
     }
   ],
   "own_games": {
-    "total": 483,
-    "from_sitemap_en": 483,
+    "total": 485,
+    "from_sitemap_en": 485,
     "hub_pages_checked": 1
   },
   "competitor_games_total": 340,
@@ -113,16 +113,6 @@
       ]
     },
     {
-      "name": "Calamity",
-      "competitor_slug": "calamity",
-      "sources": [
-        "beebom.com"
-      ],
-      "competitor_urls": [
-        "https://beebom.com/calamity-codes/"
-      ]
-    },
-    {
       "name": "Black Gate: Breakout",
       "competitor_slug": "black-gate-breakout",
       "sources": [
@@ -130,6 +120,16 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/black-gate-breakout"
+      ]
+    },
+    {
+      "name": "Calamity",
+      "competitor_slug": "calamity",
+      "sources": [
+        "beebom.com"
+      ],
+      "competitor_urls": [
+        "https://beebom.com/calamity-codes/"
       ]
     },
     {
@@ -213,16 +213,6 @@
       ]
     },
     {
-      "name": "Murderers Vs Sheriffs",
-      "competitor_slug": "murderers-vs-sheriffs",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/murderers-vs-sheriffs"
-      ]
-    },
-    {
       "name": "Plus 1 Stand Evolution",
       "competitor_slug": "plus-1-stand-evolution",
       "sources": [
@@ -230,6 +220,16 @@
       ],
       "competitor_urls": [
         "https://beebom.com/plus-1-stand-evolution-codes/"
+      ]
+    },
+    {
+      "name": "Murderers Vs Sheriffs",
+      "competitor_slug": "murderers-vs-sheriffs",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/murderers-vs-sheriffs"
       ]
     },
     {

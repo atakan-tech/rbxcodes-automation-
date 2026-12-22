@@ -1,6 +1,6 @@
 # Competitor Gap Scan – rbxcodes.online
 
-Stand: 2026-12-22 06:16 UTC · Firecrawl-Credits: 0
+Stand: 2026-12-22 06:54 UTC · Firecrawl-Credits: 0
 
 ## Quellen
 
@@ -12,7 +12,7 @@ Stand: 2026-12-22 06:16 UTC · Firecrawl-Credits: 0
 
 ## Abgleich
 
-- Eigene Spiele (Hub /game-codes + Sitemap): **483**
+- Eigene Spiele (Hub /game-codes + Sitemap): **485**
 - Spiele bei der Konkurrenz (dedupliziert): **340**
 - Davon bei uns vorhanden: **201**
 - **Fehlend bei uns: 139**
@@ -29,8 +29,8 @@ Stand: 2026-12-22 06:16 UTC · Firecrawl-Credits: 0
 | 6 | MALAM SAMA OPAH | malam-sama-opah | robloxden.com |
 | 7 | Ability Craft | ability-craft | beebom.com |
 | 8 | Patrol Sim | patrol-sim | beebom.com |
-| 9 | Calamity | calamity | beebom.com |
-| 10 | Black Gate: Breakout | black-gate-breakout | robloxden.com |
+| 9 | Black Gate: Breakout | black-gate-breakout | robloxden.com |
+| 10 | Calamity | calamity | beebom.com |
 | 11 | Lifetogether | lifetogether | robloxden.com |
 | 12 | Grow Fruit To Fight | grow-fruit-to-fight | beebom.com |
 | 13 | The Time Of Ninja | the-time-of-ninja | beebom.com |
@@ -39,8 +39,8 @@ Stand: 2026-12-22 06:16 UTC · Firecrawl-Credits: 0
 | 16 | Steal A Brainrot | steal-a-brainrot | robloxden.com |
 | 17 | For Glory | for-glory | beebom.com |
 | 18 | Pixel Zombie Arena | pixel-zombie-arena | beebom.com |
-| 19 | Murderers Vs Sheriffs | murderers-vs-sheriffs | robloxden.com |
-| 20 | Plus 1 Stand Evolution | plus-1-stand-evolution | beebom.com |
+| 19 | Plus 1 Stand Evolution | plus-1-stand-evolution | beebom.com |
+| 20 | Murderers Vs Sheriffs | murderers-vs-sheriffs | robloxden.com |
 | 21 | Roll For Cars | roll-for-cars | beebom.com |
 | 22 | Bitwalls | bitwalls | robloxden.com |
 | 23 | Elemental Champions | elemental-champions | robloxden.com |
