@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:22:12Z",
+  "generatedAt": "2026-12-22T10:22:26Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -663,6 +663,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/6800306861261324883",
       "rbxcodesUrl": "https://rbxcodes.online/codes/blade-ball"
+    },
+    {
+      "eventId": "8322549813264646742",
+      "universeId": 83148140,
+      "slug": "red-vs-blue-plane-wars",
+      "gameName": "✈RED VS BLUE PLANE WARS!",
+      "title": "Winter Volcano!! 🌋",
+      "description": "",
+      "startTime": "2026-12-25T13:00:27.98+00:00",
+      "endTime": "2027-01-01T13:00:27.98+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/8322549813264646742",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/red-vs-blue-plane-wars"
     },
     {
       "eventId": "6742175503259664993",
