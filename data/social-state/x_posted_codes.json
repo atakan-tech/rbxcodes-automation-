@@ -840,9 +840,11 @@
     "d649da2d6d0a3129",
     "9e4d672ff2394ec7",
     "ad1e2d2a194f8431",
-    "1c06cc4691a5368b"
+    "1c06cc4691a5368b",
+    "b8af5c7e91e8855e",
+    "38ee89c03ed18c83"
   ],
-  "_last_x_template": 5,
+  "_last_x_template": 6,
   "_instant_post_timestamps": [
     "2026-12-21T17:46:06.521827+00:00",
     "2026-12-21T17:46:06.521827+00:00",
@@ -925,5 +927,10 @@
     "dumpling2026",
     "like12k",
     "like15k"
+  ],
+  "voxel-magic-battles": [
+    "6KLIKES",
+    "CHRISTMAS1",
+    "LEVIAHORRAY"
   ]
 }
