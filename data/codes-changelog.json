@@ -1,18 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:53:54Z",
-  "discovered": [
-    {
-      "gameSlug": "chaos-tanks",
-      "gameName": "[TEAMS] CHAOS TANKS",
-      "universeId": 10778858352,
-      "code": "PULSAR",
-      "reward": "",
-      "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/103402983218206",
-      "firstSeenAt": "2026-12-22T04:53:54Z",
-      "lastCheckedAt": "2026-12-22T04:53:54Z",
-      "source": "roblox-description"
-    }
-  ],
+  "generatedAt": "2026-12-22T05:18:49Z",
+  "discovered": [],
   "removed": []
 }
