@@ -838,9 +838,11 @@
     "3a608f035bfa47c6",
     "04b0c934bc2bbf0d",
     "d649da2d6d0a3129",
-    "9e4d672ff2394ec7"
+    "9e4d672ff2394ec7",
+    "ad1e2d2a194f8431",
+    "1c06cc4691a5368b"
   ],
-  "_last_x_template": 2,
+  "_last_x_template": 5,
   "_instant_post_timestamps": [
     "2026-12-21T17:46:06.521827+00:00",
     "2026-12-21T17:46:06.521827+00:00",
@@ -918,5 +920,10 @@
     "6MILVISITS",
     "CHRISTMAS",
     "SANRIO"
+  ],
+  "steal-a-dumpling": [
+    "dumpling2026",
+    "like12k",
+    "like15k"
   ]
 }
