@@ -1,18 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:13:48Z",
-  "discovered": [
-    {
-      "gameSlug": "steal-a-dumpling",
-      "gameName": "[🎄]Steal A Dumpling",
-      "universeId": 10770229689,
-      "code": "like15k",
-      "reward": "",
-      "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/106848769832476",
-      "firstSeenAt": "2026-12-22T03:13:48Z",
-      "lastCheckedAt": "2026-12-22T03:13:48Z",
-      "source": "roblox-description"
-    }
-  ],
+  "generatedAt": "2026-12-22T03:37:09Z",
+  "discovered": [],
   "removed": []
 }
