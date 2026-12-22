@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-22T10:22:26Z",
+  "generatedAt": "2026-12-22T10:40:22Z",
   "updates": [
+    {
+      "universeId": 7326934954,
+      "placeId": 79546208627805,
+      "slug": "99-nights-in-the-forest",
+      "name": "99 Nights in the Forest",
+      "updatedAt": "2026-12-22T10:23:19.758Z",
+      "previousUpdatedAt": "2026-12-19T12:47:22.474Z",
+      "summary": "Build a camp with friends.\nSomething is watching you.\n99 Nights in the Forest",
+      "iconUrl": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/256/256/Image/Png/noFilter",
+      "robloxUrl": "https://www.roblox.com/games/79546208627805",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/99-nights-in-the-forest"
+    },
     {
       "universeId": 88070565,
       "placeId": 185655149,
@@ -444,18 +456,6 @@
       "iconUrl": "https://tr.rbxcdn.com/180DAY-f7f0051d64aabb834f442af7ace1a138/256/256/Image/Png/noFilter",
       "robloxUrl": "https://www.roblox.com/games/76558904092080",
       "rbxcodesUrl": "https://rbxcodes.online/codes/the-forge"
-    },
-    {
-      "universeId": 7326934954,
-      "placeId": 79546208627805,
-      "slug": "99-nights-in-the-forest",
-      "name": "99 Nights in the Forest",
-      "updatedAt": "2026-12-19T12:47:22.474Z",
-      "previousUpdatedAt": "2026-12-16T00:26:46.207Z",
-      "summary": "Build a camp with friends.\nSomething is watching you.\n99 Nights in the Forest",
-      "iconUrl": "https://tr.rbxcdn.com/180DAY-19e3aaa1ae731446d75fee81a6a987fb/256/256/Image/Png/noFilter",
-      "robloxUrl": "https://www.roblox.com/games/79546208627805",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/99-nights-in-the-forest"
     },
     {
       "universeId": 98929893,
