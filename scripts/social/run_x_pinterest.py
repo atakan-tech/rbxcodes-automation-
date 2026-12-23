@@ -42,6 +42,24 @@ def render_thumbnail(game: dict, out_jpg: Path) -> Path:
     return out_jpg
 
 
+def _has_valid_universe_id(game: dict) -> bool:
+    try:
+        return int(game.get("universeId") or 0) > 0
+    except (TypeError, ValueError):
+        return False
+
+
+def filter_games_with_universe_id(games: list[dict]) -> list[dict]:
+    """Drop games without a usable universeId so one bad entry cannot crash the run."""
+    valid = []
+    for g in games:
+        if _has_valid_universe_id(g):
+            valid.append(g)
+        else:
+            print(f"Skipping {g.get('slug') or g.get('name') or '?'}: missing or invalid universeId.")
+    return valid
+
+
 def _text_hash(text: str) -> str:
     return hashlib.sha256(text.strip().encode("utf-8")).hexdigest()[:16]
 
@@ -57,6 +75,7 @@ def run(args, *, client: BufferClient | None = None, games: list[dict] | None = 
         last_tpl = None
 
     games = games if games is not None else load_games(Path(args.root), live=not args.offline, fetcher=fetcher)
+    games = filter_games_with_universe_id(games)
     selected = select_games(games, posted, min_codes=3, require_new=True, limit=MAX_POSTS)
     result = {"dryRun": bool(args.dry_run), "selected": [g["slug"] for g in selected], "posted": [], "skipped": []}
 
