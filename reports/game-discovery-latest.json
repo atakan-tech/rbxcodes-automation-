@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T09:34:02Z",
+  "generatedAt": "2026-12-23T09:57:20Z",
   "dryRun": false,
   "sources": [
     "https://apis.roblox.com/explore-api/v1/get-sorts",
     "https://apis.roblox.com/search-api/omni-search",
     "https://games.roblox.com/v1/games"
   ],
-  "candidateCount": 561,
-  "unseenCount": 120,
+  "candidateCount": 563,
+  "unseenCount": 119,
   "qualifiedCount": 0,
   "errors": [],
   "addedGames": []
