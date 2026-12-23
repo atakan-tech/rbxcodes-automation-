@@ -1,6 +1,6 @@
 # Candidate Review Log
 
-- **Timestamp (UTC):** 2026-12-23T18:41:07Z
+- **Timestamp (UTC):** 2026-12-23T19:11:06Z
 - **Mode:** LIVE
 - **Input candidates:** 4
 - **Promoted:** 1
@@ -12,7 +12,7 @@
 
 | Game | Slug | Code | Source | Reason |
 | --- | --- | --- | --- | --- |
-| SQUARE UP  | `square-up-trading` | `CATCHAFADE` | `roblox_description` | `verified_live_code_context` |
+| [❄️] Throw a Net for Sea Monsters! | `world-2-throw-a-net-for-sea-animals` | `CHRISTMAS` | `roblox_description` | `verified_live_code_context` |
 
 ## Kept (Borderline)
 

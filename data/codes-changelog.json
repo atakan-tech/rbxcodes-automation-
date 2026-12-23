@@ -1,5 +1,18 @@
 {
-  "generatedAt": "2026-12-23T18:58:49Z",
-  "discovered": [],
+  "generatedAt": "2026-12-23T19:11:06Z",
+  "discovered": [
+    {
+      "gameSlug": "world-2-throw-a-net-for-sea-animals",
+      "gameName": "[❄️] Throw a Net for Sea Monsters!",
+      "universeId": 10777529106,
+      "code": "CHRISTMAS",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/114009598009632",
+      "firstSeenAt": "2026-12-23T19:11:06Z",
+      "lastCheckedAt": "2026-12-23T19:11:06Z",
+      "source": "roblox-description"
+    }
+  ],
   "removed": []
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:58:49Z",
+  "generatedAt": "2026-12-23T19:11:06Z",
   "checkedGames": {
     "1-assassin-leveling": "2026-12-23T18:58:49Z",
     "1-crush-the-floor": "2026-12-23T18:58:49Z",
@@ -357,7 +357,7 @@
     "winch-log-simulator-beta": "2026-12-23T18:58:49Z",
     "winter-car-crushers-2-physics-simulation": "2026-12-23T18:58:49Z",
     "winter-hunt-realistic-car-driving": "2026-12-23T18:58:49Z",
-    "world-2-throw-a-net-for-sea-animals": "2026-12-23T18:58:49Z",
+    "world-2-throw-a-net-for-sea-animals": "2026-12-23T19:11:06Z",
     "world-nations-sandbox": "2026-12-23T18:58:49Z",
     "world-zero-anime-rpg": "2026-12-23T18:58:49Z",
     "wwe-x-aew-build-a-wrestling-show": "2026-12-23T18:58:49Z",
@@ -3680,6 +3680,18 @@
       "sourceUrl": "https://www.roblox.com/games/114009598009632",
       "firstSeenAt": "2026-12-19T10:07:09Z",
       "lastCheckedAt": "2026-12-19T10:07:09Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "world-2-throw-a-net-for-sea-animals",
+      "gameName": "[❄️] Throw a Net for Sea Monsters!",
+      "universeId": 10777529106,
+      "code": "CHRISTMAS",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/114009598009632",
+      "firstSeenAt": "2026-12-23T19:11:06Z",
+      "lastCheckedAt": "2026-12-23T19:11:06Z",
       "source": "roblox-description"
     },
     {

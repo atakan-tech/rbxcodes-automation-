@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T18:56:11Z",
-  "count": 4,
+  "generatedAt": "2026-12-23T19:11:06Z",
+  "count": 3,
   "autoPromotedCount": 0,
   "candidates": [
     {
@@ -18,7 +18,7 @@
       "gameUpdated": "2026-12-23T09:24:58.167Z",
       "firstSeenAt": "2026-12-21T15:44:50Z",
       "reviewReason": "previous_codes_section",
-      "lastReviewedAt": "2026-12-23T18:01:10Z"
+      "lastReviewedAt": "2026-12-23T19:11:06Z"
     },
     {
       "game": "[🎄CHRISTMAS] Doodle World",
@@ -35,7 +35,7 @@
       "gameUpdated": "2026-12-23T15:48:35.299Z",
       "firstSeenAt": "2026-12-21T15:44:50Z",
       "reviewReason": "previous_codes_section",
-      "lastReviewedAt": "2026-12-23T18:01:10Z"
+      "lastReviewedAt": "2026-12-23T19:11:06Z"
     },
     {
       "game": "Train to Fight",
@@ -52,21 +52,7 @@
       "gameUpdated": "2026-02-26T06:12:27.548Z",
       "firstSeenAt": "2026-12-21T15:44:50Z",
       "reviewReason": "short_generic_word",
-      "lastReviewedAt": "2026-12-23T18:01:10Z"
-    },
-    {
-      "game": "[❄️] Throw a Net for Sea Monsters!",
-      "slug": "world-2-throw-a-net-for-sea-animals",
-      "universeId": 10777529106,
-      "code": "CHRISTMAS",
-      "status": "active",
-      "reward": "",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/114009598009632",
-      "snippet": "...imals across 30 zones. 🧊 Dive into the Frozen Abyss for Pearls and the Ice Egg! 🎁 Codes: CHRISTMAS, ADVENT, 750LIKES, 150KVISITS, AUTO, WORLD2, VOID",
-      "detectedAt": "2026-12-23T18:56:11Z",
-      "playing": 467,
-      "gameUpdated": "2026-12-23T18:43:53.683Z"
+      "lastReviewedAt": "2026-12-23T19:11:06Z"
     }
   ]
 }
