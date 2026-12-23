@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:37:00Z",
+  "generatedAt": "2026-12-23T20:53:18Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -487,11 +487,11 @@
       "universeId": 98929893,
       "slug": "dragon-ball-rage",
       "gameName": "Dragon Ball Rage",
-      "title": "The Winter Solstice",
+      "title": "The Winter Solstice [OUT]",
       "description": "A primordial force has awoken from its slumber, sending an ominous chill throughout the islands of Dragon Ball Rage. Watch the skies, traveler.\n\n- Everwinter Island has surfaced once more, harboring an ancient secret 💫 \n- Event enemies appear for a limited time! Defeat them to earn seasonal rewards! 🐅 \n- Battle Garuri to acquire his skills; a new ability awaits those looking to push their limits... ❄️\n- Limited-time bundle \"Gift of Polaris\", featuring a remastered event form and Winter-themed cosmetics 🎁\n- More balance changes 📜",
-      "startTime": "2026-12-23T21:32:42.869+00:00",
+      "startTime": "2026-12-23T20:50:42.869+00:00",
       "endTime": "2027-01-31T20:32:42.869+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/6005772570427785874",
       "rbxcodesUrl": "https://rbxcodes.online/codes/dragon-ball-rage"
     },
@@ -617,7 +617,7 @@
       "universeId": 10776816185,
       "slug": "road-to-area-51",
       "gameName": "Road to Area 51",
-      "title": "Road to Area 51 Christmas",
+      "title": "Road to the North Pole",
       "description": "More to come soon!",
       "startTime": "2026-12-24T22:00:06.602+00:00",
       "endTime": "2026-12-31T22:00:06.602+00:00",
