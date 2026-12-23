@@ -20,7 +20,7 @@ _STOP = {"and", "the", "of", "a", "codes", "code", "roblox", "part", "new", "now
 _EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D]")
 _known: set[str] | None = None
 _by_uid: dict[str, str] = {}
-REGISTRY_URL = "https://raw.githubusercontent.com/ymptbpws5d-glitch/rbxcodes-automation-/main/data/registry-slugs.json"
+REGISTRY_URL = "https://raw.githubusercontent.com/atakan-tech/rbxcodes-automation-/main/data/registry-slugs.json"
 _LOCAL_REGISTRY = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "registry-slugs.json")
 
 

@@ -28,7 +28,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          repository: ymptbpws5d-glitch/rbxcodes-online
+          repository: atakan-tech/rbxcodes-online
           ref: main
           token: ${{ secrets.RBXCODES_ONLINE_PAT }}
 
