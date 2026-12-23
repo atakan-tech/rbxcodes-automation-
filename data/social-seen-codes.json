@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:44:09Z",
+  "updated_at": "2026-12-23T19:11:15Z",
   "seen_codes": {
     "1-assassin-leveling": [
       "leveling"
@@ -443,6 +443,7 @@
       "snowday"
     ],
     "square-up-trading": [
+      "catchafade",
       "squareup",
       "streetteam",
       "thepit"
@@ -664,7 +665,8 @@
       "larp"
     ],
     "xmas-1-heat-a-knife": [
-      "1mfavs"
+      "1mfavs",
+      "update1"
     ],
     "xmas-event-chaos-mod": [
       "merrychaos2026"
