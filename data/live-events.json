@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:12:11Z",
+  "generatedAt": "2026-12-23T06:22:42Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -429,6 +429,19 @@
       "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/2841170468698980947",
       "rbxcodesUrl": "https://rbxcodes.online/codes/99-nights-in-the-forest"
+    },
+    {
+      "eventId": "7652970740989428495",
+      "universeId": 79301772,
+      "slug": "plane-crazy-update",
+      "gameName": "🔨Plane Crazy🔨 [UPDATE]",
+      "title": "Added logic blocks",
+      "description": "Create crazy inventions using the new logic feature\n43 logic blocks have been added\n\nA Invisible motor setting has also been added",
+      "startTime": "2026-12-23T06:35:32.548+00:00",
+      "endTime": "2026-12-30T07:35:32.548+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/7652970740989428495",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/plane-crazy-update"
     },
     {
       "eventId": "1912932851991577134",
