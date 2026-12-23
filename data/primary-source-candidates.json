@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T21:21:39Z",
-  "count": 3,
+  "generatedAt": "2026-12-23T21:57:09Z",
+  "count": 4,
   "autoPromotedCount": 0,
   "candidates": [
     {
@@ -13,8 +13,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/134381727982611",
       "snippet": "...conquer dungeons 📢 Join our community for updates and exclusive codes! 🎁Previous Codes: 2K-LIKES, THXFOR5K, 12klikes, 20000LIKES, 30K-LIKES, EVO60SPARK, EVO120HYPE, 240evoRISE 👍Next code...",
-      "detectedAt": "2026-12-23T21:10:59Z",
-      "playing": 1256,
+      "detectedAt": "2026-12-23T21:57:09Z",
+      "playing": 1211,
       "gameUpdated": "2026-12-23T09:24:58.167Z",
       "firstSeenAt": "2026-12-21T15:44:50Z",
       "reviewReason": "previous_codes_section",
@@ -30,8 +30,8 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/5116869569",
       "snippet": "...he first key) to go on Expeditions! 🌋 AMBASA PART 1 HAS BEEN ADDED... 🎁 Previous Codes: BungoPizza, 225KLikes, 225KLikes1, YippeeGems 👍 New code at 250K Likes! 💎 Roblox Plus users get ext...",
-      "detectedAt": "2026-12-23T21:10:59Z",
-      "playing": 860,
+      "detectedAt": "2026-12-23T21:57:09Z",
+      "playing": 841,
       "gameUpdated": "2026-12-23T15:48:35.299Z",
       "firstSeenAt": "2026-12-21T15:44:50Z",
       "reviewReason": "previous_codes_section",
@@ -47,12 +47,26 @@
       "sourceType": "roblox_description",
       "sourceUrl": "https://www.roblox.com/games/129163919591388",
       "snippet": "...our own! 🔥 Master Unique Fighting Styles – Unlock them with hard-earned Respect! 🎁 Code: NEW, 100likes, 1KLIKES, 5KLiKEs, 12kliKES, 25KLIkES, 50Klikes Next Code: 120K likes 🤩J...",
-      "detectedAt": "2026-12-23T21:10:59Z",
-      "playing": 617,
+      "detectedAt": "2026-12-23T21:57:09Z",
+      "playing": 575,
       "gameUpdated": "2026-02-26T06:12:27.548Z",
       "firstSeenAt": "2026-12-21T15:44:50Z",
       "reviewReason": "short_generic_word",
       "lastReviewedAt": "2026-12-23T21:21:39Z"
+    },
+    {
+      "game": "Heist",
+      "slug": "heist",
+      "universeId": 6355103076,
+      "code": "TY1700",
+      "status": "active",
+      "reward": "",
+      "sourceType": "roblox_description",
+      "sourceUrl": "https://www.roblox.com/games/18758287008",
+      "snippet": "...s, take on new contracts and robberies, drive 3 new vehicles & more! 💼 🎁 1.7K LIKES CODE \"TY1700\": $30K CASH & 50% BANK BOOST (2h)! 👍 NEXT AT 1,800 LIKES! 🏦 Rob ATMs, the Jewelry Store,...",
+      "detectedAt": "2026-12-23T21:57:09Z",
+      "playing": 390,
+      "gameUpdated": "2026-12-23T21:50:27.499Z"
     }
   ]
 }
