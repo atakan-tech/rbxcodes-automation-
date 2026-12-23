@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:39:00Z",
+  "generatedAt": "2026-12-23T08:31:35Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -452,7 +452,7 @@
       "description": "\"Every now and then, we receive anomalous contracts. We don't know who sent them or why. However, the rewards they promise us seem worthwhile. The catch is that we're only given a short duration of time before these contracts expire, and there's no telling when we'll see them again. Bring your crew and get rolling. Time is of the essence.\"",
       "startTime": "2026-12-23T08:00:00+00:00",
       "endTime": "2026-12-26T08:00:00+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/1912932851991577134",
       "rbxcodesUrl": "https://rbxcodes.online/codes/notoriety-a-payday-experience"
     },
