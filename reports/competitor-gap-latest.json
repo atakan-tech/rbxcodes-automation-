@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23 00:16 UTC",
+  "generated": "2026-12-23 00:50 UTC",
   "firecrawl_credits_used": 0,
   "sources": [
     {
@@ -22,13 +22,13 @@
     }
   ],
   "own_games": {
-    "total": 490,
-    "from_sitemap_en": 490,
+    "total": 493,
+    "from_sitemap_en": 493,
     "hub_pages_checked": 1
   },
   "competitor_games_total": 333,
-  "present_on_rbxcodes": 200,
-  "missing_count": 133,
+  "present_on_rbxcodes": 199,
+  "missing_count": 134,
   "missing": [
     {
       "name": "Raise An Ant Colony",
@@ -688,6 +688,16 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/jupiter-incident-2011"
+      ]
+    },
+    {
+      "name": "Ro Cam",
+      "competitor_slug": "ro-cam",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/ro-cam"
       ]
     },
     {
