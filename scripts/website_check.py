@@ -83,8 +83,8 @@ def check_response(response):
     if response.status != 200:
         raise AssertionError(f"erwartet HTTP 200, tatsächlich HTTP {response.status}")
     body = response.text()
-    # Cloudflare bettet dieses Skript auch in normale Seiten ein (keine Challenge)
-    cleaned = re.sub(r"challenge-platform(?:/h/[a-z])?/scripts/jsd", "", body)
+    # Cloudflare bettet diese Skripte (jsd, precursor/main.js) auch in normale Seiten ein (keine Challenge)
+    cleaned = re.sub(r"challenge-platform(?:/h/[a-z])?/scripts/(?:jsd|precursor/main\.js)", "", body)
     found = [m for m in MARKERS if m in cleaned]
     if found:
         raise AssertionError(f"erwartet normale Seite, tatsächlich Cloudflare-Challenge {found}")
