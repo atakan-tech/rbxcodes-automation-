@@ -1,21 +1,21 @@
 # Competitor Gap Scan – rbxcodes.online
 
-Stand: 2026-12-23 13:41 UTC · Firecrawl-Credits: 0
+Stand: 2026-12-23 18:16 UTC · Firecrawl-Credits: 0
 
 ## Quellen
 
 | Quelle | URL | Spiele erkannt | Fehler |
 |---|---|---|---|
-| robloxden.com | https://robloxden.com/game-codes | 335 | – |
+| robloxden.com | https://robloxden.com/game-codes | 326 | – |
 | progameguides.com | https://progameguides.com/roblox/ | 0 | direct HTTP 403 |
 | beebom.com | https://beebom.com/tag/roblox-codes/ | 47 | – |
 
 ## Abgleich
 
-- Eigene Spiele (Hub /game-codes + Sitemap): **2527**
-- Spiele bei der Konkurrenz (dedupliziert): **359**
-- Davon bei uns vorhanden: **330**
-- **Fehlend bei uns: 29**
+- Eigene Spiele (Hub /game-codes + Sitemap): **2656**
+- Spiele bei der Konkurrenz (dedupliziert): **350**
+- Davon bei uns vorhanden: **322**
+- **Fehlend bei uns: 28**
 
 ## Fehlende Spiele (Trend zuerst)
 
@@ -40,15 +40,14 @@ Stand: 2026-12-23 13:41 UTC · Firecrawl-Credits: 0
 | 17 | Tunnel Incremental | tunnel-incremental | robloxden.com |
 | 18 | Skyfront Military Flight Sim | skyfront-military-flight-sim | robloxden.com |
 | 19 | Ocean Life | ocean-life | robloxden.com |
-| 20 | Ultimate Draft | ultimate-draft | robloxden.com |
-| 21 | Operation One | operation-one | robloxden.com |
-| 22 | Raise A Catboy | raise-a-catboy | robloxden.com |
-| 23 | Malam Sama Opah | malam-sama-opah | robloxden.com |
-| 24 | Mafia | mafia | robloxden.com |
-| 25 | Bubu And Dudu Obby | bubu-and-dudu-obby | robloxden.com |
-| 26 | Conquer Europe Ww 2 | conquer-europe-ww-2 | robloxden.com |
-| 27 | Superbox Siege Defense | superbox-siege-defense | robloxden.com |
-| 28 | 2 | 2 | robloxden.com |
-| 29 | 56 | 56 | robloxden.com |
+| 20 | Operation One | operation-one | robloxden.com |
+| 21 | Raise A Catboy | raise-a-catboy | robloxden.com |
+| 22 | Malam Sama Opah | malam-sama-opah | robloxden.com |
+| 23 | Mafia | mafia | robloxden.com |
+| 24 | Bubu And Dudu Obby | bubu-and-dudu-obby | robloxden.com |
+| 25 | Conquer Europe Ww 2 | conquer-europe-ww-2 | robloxden.com |
+| 26 | Superbox Siege Defense | superbox-siege-defense | robloxden.com |
+| 27 | 2 | 2 | robloxden.com |
+| 28 | 56 | 56 | robloxden.com |
 
 Nur Kandidaten – vor dem Anlegen prüfen, ob es echte, aktive Codes gibt (keine erfundenen Codes).

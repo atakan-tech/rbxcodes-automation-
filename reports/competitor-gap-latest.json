@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-23 13:41 UTC",
+  "generated": "2026-12-23 18:16 UTC",
   "firecrawl_credits_used": 0,
   "sources": [
     {
       "source": "robloxden.com",
       "url": "https://robloxden.com/game-codes",
-      "games_found": 335,
+      "games_found": 326,
       "error": null
     },
     {
@@ -22,13 +22,13 @@
     }
   ],
   "own_games": {
-    "total": 2527,
-    "from_sitemap_en": 352,
-    "hub_pages_checked": 44
+    "total": 2656,
+    "from_sitemap_en": 498,
+    "hub_pages_checked": 46
   },
-  "competitor_games_total": 359,
-  "present_on_rbxcodes": 330,
-  "missing_count": 29,
+  "competitor_games_total": 350,
+  "present_on_rbxcodes": 322,
+  "missing_count": 28,
   "missing": [
     {
       "name": "Make Them Fit",
@@ -218,16 +218,6 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/ocean-life"
-      ]
-    },
-    {
-      "name": "Ultimate Draft",
-      "competitor_slug": "ultimate-draft",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/ultimate-draft"
       ]
     },
     {
