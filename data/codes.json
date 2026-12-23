@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:28:41Z",
+  "generatedAt": "2026-12-23T18:41:07Z",
   "checkedGames": {
     "1-assassin-leveling": "2026-12-23T18:06:07Z",
     "1-crush-the-floor": "2026-12-23T18:06:07Z",
@@ -266,7 +266,7 @@
     "sol-s-rng-x-ado": "2026-12-23T18:28:41Z",
     "soon-evade": "2026-12-23T18:28:41Z",
     "speed-run-4": "2026-12-23T18:28:41Z",
-    "square-up-trading": "2026-12-23T18:28:41Z",
+    "square-up-trading": "2026-12-23T18:41:07Z",
     "squid-game-x": "2026-12-23T18:28:41Z",
     "steal-a-balut": "2026-12-23T18:28:41Z",
     "steal-a-brainrot": "2026-12-23T18:28:41Z",
@@ -2540,6 +2540,18 @@
       "sourceUrl": "https://www.roblox.com/games/124776064870956",
       "firstSeenAt": "2026-12-19T09:09:45Z",
       "lastCheckedAt": "2026-12-19T09:09:45Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "square-up-trading",
+      "gameName": "SQUARE UP ",
+      "universeId": 10775473753,
+      "code": "CATCHAFADE",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/131553473495083",
+      "firstSeenAt": "2026-12-23T18:41:07Z",
+      "lastCheckedAt": "2026-12-23T18:41:07Z",
       "source": "roblox-description"
     },
     {

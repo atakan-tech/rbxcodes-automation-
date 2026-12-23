@@ -1,5 +1,18 @@
 {
-  "generatedAt": "2026-12-23T14:08:47Z",
-  "discovered": [],
+  "generatedAt": "2026-12-23T18:41:07Z",
+  "discovered": [
+    {
+      "gameSlug": "square-up-trading",
+      "gameName": "SQUARE UP ",
+      "universeId": 10775473753,
+      "code": "CATCHAFADE",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/131553473495083",
+      "firstSeenAt": "2026-12-23T18:41:07Z",
+      "lastCheckedAt": "2026-12-23T18:41:07Z",
+      "source": "roblox-description"
+    }
+  ],
   "removed": []
 }

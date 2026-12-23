@@ -1,22 +1,8 @@
 {
-  "generatedAt": "2026-12-23T18:26:08Z",
-  "count": 4,
+  "generatedAt": "2026-12-23T18:41:07Z",
+  "count": 3,
   "autoPromotedCount": 0,
   "candidates": [
-    {
-      "game": "SQUARE UP ",
-      "slug": "square-up-trading",
-      "universeId": 10775473753,
-      "code": "CATCHAFADE",
-      "status": "active",
-      "reward": "",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/131553473495083",
-      "snippet": "...from your HUD. ADVENT CALENDAR - a present under the tree every day until Dec 31. CODES CATCHAFADE (new) SQUAREUP THEPIT STREETTEAM (group members) Like and favorite the game for more in...",
-      "detectedAt": "2026-12-23T18:26:08Z",
-      "playing": 1669,
-      "gameUpdated": "2026-12-23T18:19:08.778Z"
-    },
     {
       "game": "Evomon[🎄S5 MerryMon]",
       "slug": "evomon-s5-merrymon",
