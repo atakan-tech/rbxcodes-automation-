@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:51:48Z",
+  "generatedAt": "2026-12-23T15:16:36Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -478,7 +478,7 @@
       "description": "",
       "startTime": "2026-12-23T15:00:56.135+00:00",
       "endTime": "2026-12-31T10:00:56.135+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/8321265425105158772",
       "rbxcodesUrl": "https://rbxcodes.online/codes/steal-an-anime-pack"
     },
