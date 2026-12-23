@@ -1,18 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:10:51Z",
-  "discovered": [
-    {
-      "gameSlug": "my-anime-card-empire",
-      "gameName": "My Anime Card Empire",
-      "universeId": 10771378822,
-      "code": "WELCOME",
-      "reward": "free cash",
-      "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/110928866714033",
-      "firstSeenAt": "2026-12-23T06:10:51Z",
-      "lastCheckedAt": "2026-12-23T06:10:51Z",
-      "source": "roblox-description"
-    }
-  ],
+  "generatedAt": "2026-12-23T06:32:02Z",
+  "discovered": [],
   "removed": []
 }
