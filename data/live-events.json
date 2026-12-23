@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:13:31Z",
+  "generatedAt": "2026-12-23T10:57:07Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -470,19 +470,6 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/theme-park-tycoon-2"
     },
     {
-      "eventId": "6005772570427785874",
-      "universeId": 98929893,
-      "slug": "dragon-ball-rage",
-      "gameName": "Dragon Ball Rage",
-      "title": "The Winter Solstice",
-      "description": "A primordial force has awoken from its slumber, sending an ominous chill throughout the islands of Dragon Ball Rage. Watch the skies, traveler.\n\n- Everwinter Island has surfaced once more, harboring an ancient secret 💫 \n- Event enemies appear for a limited time! Defeat them to earn seasonal rewards! 🐅 \n- Battle Garuri to acquire his skills; a new ability awaits those looking to push their limits... ❄️\n- Limited-time bundle \"Gift of Polaris\", featuring a remastered event form and Winter-themed cosmetics 🎁\n- More balance changes 📜",
-      "startTime": "2026-12-23T10:32:42.869+00:00",
-      "endTime": "2027-01-31T20:32:42.869+00:00",
-      "eventStatus": "upcoming",
-      "eventUrl": "https://www.roblox.com/events/6005772570427785874",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/dragon-ball-rage"
-    },
-    {
       "eventId": "8321265425105158772",
       "universeId": 10701622575,
       "slug": "steal-an-anime-pack",
@@ -520,6 +507,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/8487308251352924734",
       "rbxcodesUrl": "https://rbxcodes.online/codes/volleyball-legends"
+    },
+    {
+      "eventId": "6005772570427785874",
+      "universeId": 98929893,
+      "slug": "dragon-ball-rage",
+      "gameName": "Dragon Ball Rage",
+      "title": "The Winter Solstice",
+      "description": "A primordial force has awoken from its slumber, sending an ominous chill throughout the islands of Dragon Ball Rage. Watch the skies, traveler.\n\n- Everwinter Island has surfaced once more, harboring an ancient secret 💫 \n- Event enemies appear for a limited time! Defeat them to earn seasonal rewards! 🐅 \n- Battle Garuri to acquire his skills; a new ability awaits those looking to push their limits... ❄️\n- Limited-time bundle \"Gift of Polaris\", featuring a remastered event form and Winter-themed cosmetics 🎁\n- More balance changes 📜",
+      "startTime": "2026-12-23T16:32:42.869+00:00",
+      "endTime": "2027-01-31T20:32:42.869+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/6005772570427785874",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/dragon-ball-rage"
     },
     {
       "eventId": "6346124169257812582",
@@ -702,6 +702,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/6800306861261324883",
       "rbxcodesUrl": "https://rbxcodes.online/codes/blade-ball"
+    },
+    {
+      "eventId": "6317664776765964908",
+      "universeId": 994732206,
+      "slug": "blox-fruits",
+      "gameName": "Blox Fruits",
+      "title": "Free Fruit Every Hour",
+      "description": "Tap the compass indicator to teleport to the North Pole, and grab your FREE FRUIT! ",
+      "startTime": "2026-12-25T05:00:33.247+00:00",
+      "endTime": "2026-12-27T03:00:33.247+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/6317664776765964908",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/blox-fruits"
     },
     {
       "eventId": "6742175503259664993",
