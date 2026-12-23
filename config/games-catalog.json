@@ -1,6 +1,6 @@
 {
   "curatedCount": 31,
-  "totalCount": 3209,
+  "totalCount": 3210,
   "games": [
     {
       "universeId": 10774764208,
@@ -218,6 +218,13 @@
       "slug": "link-start",
       "name": "Link Start",
       "curated": true
+    },
+    {
+      "universeId": 10771378822,
+      "placeId": 110928866714033,
+      "slug": "my-anime-card-empire",
+      "name": "My Anime Card Empire",
+      "curated": false
     },
     {
       "universeId": 10147028504,

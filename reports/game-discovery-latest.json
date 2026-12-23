@@ -1,19 +1,25 @@
 {
-  "generatedAt": "2026-12-23T05:22:55Z",
+  "generatedAt": "2026-12-23T06:10:51Z",
   "dryRun": false,
   "sources": [
     "https://apis.roblox.com/explore-api/v1/get-sorts",
     "https://apis.roblox.com/search-api/omni-search",
     "https://games.roblox.com/v1/games"
   ],
-  "candidateCount": 428,
-  "unseenCount": 84,
-  "qualifiedCount": 0,
-  "errors": [
-    "roblox-search 'simulator codes' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=simulator+codes&sessionId=494cf33c-dd1e-4a3f-a82b-3f807a0b44d4&pageType=all",
-    "roblox-search 'anime codes' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=anime+codes&sessionId=494cf33c-dd1e-4a3f-a82b-3f807a0b44d4&pageType=all",
-    "roblox-search 'tycoon' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=tycoon&sessionId=494cf33c-dd1e-4a3f-a82b-3f807a0b44d4&pageType=all",
-    "roblox-search 'horror' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=horror&sessionId=494cf33c-dd1e-4a3f-a82b-3f807a0b44d4&pageType=all"
-  ],
-  "addedGames": []
+  "candidateCount": 559,
+  "unseenCount": 120,
+  "qualifiedCount": 1,
+  "errors": [],
+  "addedGames": [
+    {
+      "universeId": 10771378822,
+      "placeId": 110928866714033,
+      "slug": "my-anime-card-empire",
+      "name": "My Anime Card Empire",
+      "codes": [
+        "WELCOME"
+      ],
+      "url": "https://rbxcodes.online/codes/my-anime-card-empire"
+    }
+  ]
 }
