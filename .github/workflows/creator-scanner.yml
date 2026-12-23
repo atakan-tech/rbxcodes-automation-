@@ -1,8 +1,9 @@
 name: Creator Scanner
 
 on:
-  schedule:
-    - cron: "*/5 * * * *"   # alle 6 Stunden
+  # Paused 2026-12-23 (missing CREATOR_SCANNER_TOKEN):
+  # schedule:
+  #   - cron: "*/5 * * * *"   # alle 6 Stunden
   workflow_dispatch:
 
 permissions:

@@ -1,8 +1,9 @@
 name: Taunus Webdesign Daily Outreach
 
 on:
-  schedule:
-    - cron: "0,30 4-10 * * *"
+  # Paused 2026-12-23 (never send outreach emails without explicit approval):
+  # schedule:
+  #   - cron: "0,30 4-10 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

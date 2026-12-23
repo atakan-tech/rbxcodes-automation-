@@ -1,8 +1,9 @@
 name: Discord Codes Feed
 
 on:
-  schedule:
-    - cron: "*/5 * * * *"
+  # Paused 2026-12-23 (missing DISCORD_BOT_TOKEN):
+  # schedule:
+  #   - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
