@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:06:14Z",
+  "generatedAt": "2026-12-23T01:24:57Z",
   "dryRun": false,
   "sources": [
     "https://apis.roblox.com/explore-api/v1/get-sorts",
@@ -7,7 +7,7 @@
     "https://games.roblox.com/v1/games"
   ],
   "candidateCount": 555,
-  "unseenCount": 114,
+  "unseenCount": 117,
   "qualifiedCount": 0,
   "errors": [],
   "addedGames": []
