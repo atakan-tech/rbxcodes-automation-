@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-23 06:54 UTC",
+  "generated": "2026-12-23 13:41 UTC",
   "firecrawl_credits_used": 0,
   "sources": [
     {
       "source": "robloxden.com",
       "url": "https://robloxden.com/game-codes",
-      "games_found": 308,
+      "games_found": 335,
       "error": null
     },
     {
@@ -22,24 +22,14 @@
     }
   ],
   "own_games": {
-    "total": 2216,
-    "from_sitemap_en": 497,
-    "hub_pages_checked": 93
+    "total": 2527,
+    "from_sitemap_en": 352,
+    "hub_pages_checked": 44
   },
-  "competitor_games_total": 333,
-  "present_on_rbxcodes": 315,
-  "missing_count": 18,
+  "competitor_games_total": 359,
+  "present_on_rbxcodes": 330,
+  "missing_count": 29,
   "missing": [
-    {
-      "name": "MALAM SAMA OPAH",
-      "competitor_slug": "malam-sama-opah",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/malam-sama-opah"
-      ]
-    },
     {
       "name": "Make Them Fit",
       "competitor_slug": "make-them-fit",
@@ -58,6 +48,126 @@
       ],
       "competitor_urls": [
         "https://beebom.com/calamity-codes/"
+      ]
+    },
+    {
+      "name": "Build A Moto Garage",
+      "competitor_slug": "build-a-moto-garage",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/build-a-moto-garage"
+      ]
+    },
+    {
+      "name": "Spear And Hatch",
+      "competitor_slug": "spear-and-hatch",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/spear-and-hatch"
+      ]
+    },
+    {
+      "name": "Penny To Billionaire",
+      "competitor_slug": "penny-to-billionaire",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/penny-to-billionaire"
+      ]
+    },
+    {
+      "name": "Doomsday Defense",
+      "competitor_slug": "doomsday-defense",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/doomsday-defense"
+      ]
+    },
+    {
+      "name": "Indonesia Bus Manager",
+      "competitor_slug": "indonesia-bus-manager",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/indonesia-bus-manager"
+      ]
+    },
+    {
+      "name": "Jujutsu Civilization",
+      "competitor_slug": "jujutsu-civilization",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/jujutsu-civilization"
+      ]
+    },
+    {
+      "name": "Build A Muay Thai Gym",
+      "competitor_slug": "build-a-muay-thai-gym",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/build-a-muay-thai-gym"
+      ]
+    },
+    {
+      "name": "Dimension Piece",
+      "competitor_slug": "dimension-piece",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/dimension-piece"
+      ]
+    },
+    {
+      "name": "Clean The Graveyard",
+      "competitor_slug": "clean-the-graveyard",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/clean-the-graveyard"
+      ]
+    },
+    {
+      "name": "Parkour Fighting Game",
+      "competitor_slug": "parkour-fighting-game",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/parkour-fighting-game"
+      ]
+    },
+    {
+      "name": "Run A Paris Cafe",
+      "competitor_slug": "run-a-paris-cafe",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/run-a-paris-cafe"
+      ]
+    },
+    {
+      "name": "Anime Incursions",
+      "competitor_slug": "anime-incursions",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/anime-incursions"
       ]
     },
     {
@@ -121,16 +231,6 @@
       ]
     },
     {
-      "name": "Warung Madura Tycoon",
-      "competitor_slug": "warung-madura-tycoon",
-      "sources": [
-        "robloxden.com"
-      ],
-      "competitor_urls": [
-        "https://robloxden.com/game-codes/warung-madura-tycoon"
-      ]
-    },
-    {
       "name": "Operation One",
       "competitor_slug": "operation-one",
       "sources": [
@@ -148,6 +248,16 @@
       ],
       "competitor_urls": [
         "https://robloxden.com/game-codes/raise-a-catboy"
+      ]
+    },
+    {
+      "name": "Malam Sama Opah",
+      "competitor_slug": "malam-sama-opah",
+      "sources": [
+        "robloxden.com"
+      ],
+      "competitor_urls": [
+        "https://robloxden.com/game-codes/malam-sama-opah"
       ]
     },
     {
