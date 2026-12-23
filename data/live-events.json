@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:21:57Z",
+  "generatedAt": "2026-12-23T16:38:32Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -487,11 +487,11 @@
       "universeId": 6931042565,
       "slug": "volleyball-legends",
       "gameName": "Volleyball Legends",
-      "title": "STYLE RETURN",
-      "description": "ANOTHER Style will be returning from the 23rd to 25th of December! Check the STYLOTRON on the 21st to see its rarity!",
+      "title": "KAZANA RETURNS",
+      "description": "KAZANA returns from the 23rd to 25th of December!",
       "startTime": "2026-12-23T16:30:13.198+00:00",
       "endTime": "2026-12-25T16:30:13.198+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/8487308251352924734",
       "rbxcodesUrl": "https://rbxcodes.online/codes/volleyball-legends"
     },
