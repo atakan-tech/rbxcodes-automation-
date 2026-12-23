@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:41:20Z",
+  "generatedAt": "2026-12-23T18:01:10Z",
   "count": 3,
   "autoPromotedCount": 0,
   "candidates": [
@@ -18,7 +18,7 @@
       "gameUpdated": "2026-12-23T09:24:58.167Z",
       "firstSeenAt": "2026-12-21T15:44:50Z",
       "reviewReason": "previous_codes_section",
-      "lastReviewedAt": "2026-12-23T16:56:07Z"
+      "lastReviewedAt": "2026-12-23T18:01:10Z"
     },
     {
       "game": "[🎄CHRISTMAS] Doodle World",
@@ -35,7 +35,7 @@
       "gameUpdated": "2026-12-23T15:48:35.299Z",
       "firstSeenAt": "2026-12-21T15:44:50Z",
       "reviewReason": "previous_codes_section",
-      "lastReviewedAt": "2026-12-23T16:56:07Z"
+      "lastReviewedAt": "2026-12-23T18:01:10Z"
     },
     {
       "game": "Train to Fight",
@@ -52,7 +52,7 @@
       "gameUpdated": "2026-02-26T06:12:27.548Z",
       "firstSeenAt": "2026-12-21T15:44:50Z",
       "reviewReason": "short_generic_word",
-      "lastReviewedAt": "2026-12-23T16:56:07Z"
+      "lastReviewedAt": "2026-12-23T18:01:10Z"
     }
   ]
 }
