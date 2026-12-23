@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:09:15Z",
+  "generatedAt": "2026-12-23T13:39:13Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -936,6 +936,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/882786011795554989",
       "rbxcodesUrl": "https://rbxcodes.online/codes/upd-horrific-housing"
+    },
+    {
+      "eventId": "6241061525270954610",
+      "universeId": 88070565,
+      "slug": "welcome-to-bloxburg",
+      "gameName": "[🛠️] Welcome to Bloxburg ",
+      "title": "💆‍♀️New Spa Location🫧",
+      "description": "Hej Bloxburgers!!\n\nGetting ready for the New Year is all about winding down, recharging, and welcoming a fresh start! ✨ \n\nAnd what better way to do that than with a relaxing spa day in Bloxburg? 🧖‍♀️💆",
+      "startTime": "2026-12-28T13:00:16.568+00:00",
+      "endTime": "2027-01-11T12:55:16.568+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/6241061525270954610",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/welcome-to-bloxburg"
     },
     {
       "eventId": "1221844923723154077",
