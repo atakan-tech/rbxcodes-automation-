@@ -1,6 +1,6 @@
 # SEO-Audit
 
-Letzte Prüfung: 2026-12-23 00:54 UTC
+Letzte Prüfung: 2026-12-23 06:58 UTC
 
 ## Zusammenfassung
 
@@ -58,11 +58,11 @@ Letzte Prüfung: 2026-12-23 00:54 UTC
 - https://rbxcodes.online/codes/1-gun-forge - fehlt: pt
 - https://rbxcodes.online/codes/1-hacker-evolve - fehlt: pt
 - https://rbxcodes.online/codes/1-heat-a-knife - fehlt: pt
-- https://rbxcodes.online/codes/1-keyboard-tube-slide - fehlt: pt
 - https://rbxcodes.online/codes/1-leviathan-evolution - fehlt: pt
 - https://rbxcodes.online/codes/1-samurai-adventure - fehlt: pt
 - https://rbxcodes.online/codes/1-shadow-army - fehlt: pt
 - https://rbxcodes.online/codes/1-speed-keyboard-escape-candy-and-chocolate - fehlt: pt
+- https://rbxcodes.online/codes/1-stickman-evolution - fehlt: pt
 - https://rbxcodes.online/codes/1-venom-evolution - fehlt: pt
 - https://rbxcodes.online/codes/1-worm-evolution - fehlt: pt
 - https://rbxcodes.online/codes/100-days-at-sea - fehlt: pt
