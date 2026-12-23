@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-23T01:16:58Z",
+  "generatedAt": "2026-12-23T01:39:28Z",
   "updates": [
+    {
+      "universeId": 10773025436,
+      "placeId": 126607615038559,
+      "slug": "link-start",
+      "name": "Link Start",
+      "updatedAt": "2026-12-23T01:26:42.801Z",
+      "previousUpdatedAt": "2026-12-22T23:05:06.023Z",
+      "summary": "Exploiting will result in a permanent ban.\nCredits to Blotnik for clothing.",
+      "iconUrl": "https://tr.rbxcdn.com/180DAY-c08893344ef2cbd55565bcf177c7828a/256/256/Image/Png/noFilter",
+      "robloxUrl": "https://www.roblox.com/games/126607615038559",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/link-start"
+    },
     {
       "universeId": 10776505075,
       "placeId": 125668991074299,
@@ -96,18 +108,6 @@
       "iconUrl": "https://tr.rbxcdn.com/180DAY-c90c97d5495579df0d8329458aaa5f1f/256/256/Image/Png/noFilter",
       "robloxUrl": "https://www.roblox.com/games/15101393044",
       "rbxcodesUrl": "https://rbxcodes.online/codes/dress-to-impress"
-    },
-    {
-      "universeId": 10773025436,
-      "placeId": 126607615038559,
-      "slug": "link-start",
-      "name": "Link Start",
-      "updatedAt": "2026-12-22T23:05:06.023Z",
-      "previousUpdatedAt": "2026-12-22T20:43:13.289Z",
-      "summary": "Exploiting will result in a permanent ban.\nCredits to Blotnik for clothing.",
-      "iconUrl": "https://tr.rbxcdn.com/180DAY-c08893344ef2cbd55565bcf177c7828a/256/256/Image/Png/noFilter",
-      "robloxUrl": "https://www.roblox.com/games/126607615038559",
-      "rbxcodesUrl": "https://rbxcodes.online/codes/link-start"
     },
     {
       "universeId": 10701622575,
