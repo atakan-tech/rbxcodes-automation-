@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-23T19:11:06Z",
+  "generatedAt": "2026-12-23T19:23:43Z",
   "discovered": [
     {
-      "gameSlug": "world-2-throw-a-net-for-sea-animals",
-      "gameName": "[❄️] Throw a Net for Sea Monsters!",
-      "universeId": 10777529106,
-      "code": "CHRISTMAS",
+      "gameSlug": "criminality",
+      "gameName": "[❄️] Criminality",
+      "universeId": 1494262959,
+      "code": "WINTER26",
       "reward": "",
       "status": "active",
-      "sourceUrl": "https://www.roblox.com/games/114009598009632",
-      "firstSeenAt": "2026-12-23T19:11:06Z",
-      "lastCheckedAt": "2026-12-23T19:11:06Z",
+      "sourceUrl": "https://www.roblox.com/games/4588604953",
+      "firstSeenAt": "2026-12-23T19:23:43Z",
+      "lastCheckedAt": "2026-12-23T19:23:43Z",
       "source": "roblox-description"
     }
   ],
