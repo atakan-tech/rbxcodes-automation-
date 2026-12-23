@@ -1,6 +1,6 @@
 # Competitor Gap Scan – rbxcodes.online
 
-Stand: 2026-12-23 18:16 UTC · Firecrawl-Credits: 0
+Stand: 2026-12-23 18:44 UTC · Firecrawl-Credits: 0
 
 ## Quellen
 
@@ -12,7 +12,7 @@ Stand: 2026-12-23 18:16 UTC · Firecrawl-Credits: 0
 
 ## Abgleich
 
-- Eigene Spiele (Hub /game-codes + Sitemap): **2656**
+- Eigene Spiele (Hub /game-codes + Sitemap): **2660**
 - Spiele bei der Konkurrenz (dedupliziert): **350**
 - Davon bei uns vorhanden: **322**
 - **Fehlend bei uns: 28**
