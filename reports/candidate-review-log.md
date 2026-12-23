@@ -1,19 +1,12 @@
 # Candidate Review Log
 
-- **Timestamp (UTC):** 2026-12-23T19:24:29Z
+- **Timestamp (UTC):** 2026-12-23T20:21:05Z
 - **Mode:** LIVE
-- **Input candidates:** 5
-- **Promoted:** 2
+- **Input candidates:** 3
+- **Promoted:** 0
 - **Rejected:** 0
 - **Kept (borderline):** 3
 - **Expired (>14d):** 0
-
-## Promoted Codes
-
-| Game | Slug | Code | Source | Reason |
-| --- | --- | --- | --- | --- |
-| [🎄] Voxel Magic Battles | `voxel-magic-battles` | `CHRISTMAS2` | `roblox_description` | `verified_live_code_context` |
-| [🎄] Voxel Magic Battles | `voxel-magic-battles` | `CHRISTMAS3` | `roblox_description` | `verified_live_code_context` |
 
 ## Kept (Borderline)
 
