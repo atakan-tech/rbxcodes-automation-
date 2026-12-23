@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:38:32Z",
+  "generatedAt": "2026-12-23T17:01:58Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -951,6 +951,19 @@
       "rbxcodesUrl": "https://rbxcodes.online/codes/upd-horrific-housing"
     },
     {
+      "eventId": "5983547496828371576",
+      "universeId": 5569032992,
+      "slug": "dandy-s-world",
+      "gameName": "Dandy's World",
+      "title": "Only Two Weeks Left!",
+      "description": "- Claim your Calendar skins, stickers, and profile print rewards!\n- Last chance to unlock the 4 Christmas Toons until next year!\n",
+      "startTime": "2027-01-01T20:00:59.608+00:00",
+      "endTime": "2027-01-08T20:00:59.608+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/5983547496828371576",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/dandy-s-world"
+    },
+    {
       "eventId": "397099684937728636",
       "universeId": 10773025436,
       "slug": "link-start",
@@ -962,6 +975,19 @@
       "eventStatus": "upcoming",
       "eventUrl": "https://www.roblox.com/events/397099684937728636",
       "rbxcodesUrl": "https://rbxcodes.online/codes/link-start"
+    },
+    {
+      "eventId": "8698022902993388140",
+      "universeId": 5569032992,
+      "slug": "dandy-s-world",
+      "gameName": "Dandy's World",
+      "title": "Final Week of Christmas!",
+      "description": "- Last chance to purchase both the Snow-Time & Sleigh-Time cosmetic packs!\n- Last chance to unlock the 4 Christmas Toons until next year!\n- Final chance to claim your Calendar skins, stickers, and profile print rewards!",
+      "startTime": "2027-01-08T20:00:59.608+00:00",
+      "endTime": "2027-01-15T19:55:59.608+00:00",
+      "eventStatus": "upcoming",
+      "eventUrl": "https://www.roblox.com/events/8698022902993388140",
+      "rbxcodesUrl": "https://rbxcodes.online/codes/dandy-s-world"
     },
     {
       "eventId": "6455790855262438156",
