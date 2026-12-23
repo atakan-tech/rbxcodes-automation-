@@ -1,19 +1,14 @@
 {
-  "generatedAt": "2026-12-23T00:36:02Z",
+  "generatedAt": "2026-12-23T01:06:14Z",
   "dryRun": false,
   "sources": [
     "https://apis.roblox.com/explore-api/v1/get-sorts",
     "https://apis.roblox.com/search-api/omni-search",
     "https://games.roblox.com/v1/games"
   ],
-  "candidateCount": 434,
-  "unseenCount": 89,
+  "candidateCount": 555,
+  "unseenCount": 114,
   "qualifiedCount": 0,
-  "errors": [
-    "roblox-search 'new codes' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=new+codes&sessionId=ae933ee7-f1a3-4bca-930c-a6bb99cfddce&pageType=all",
-    "roblox-search 'simulator codes' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=simulator+codes&sessionId=ae933ee7-f1a3-4bca-930c-a6bb99cfddce&pageType=all",
-    "roblox-search 'obby' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=obby&sessionId=ae933ee7-f1a3-4bca-930c-a6bb99cfddce&pageType=all",
-    "roblox-search 'tycoon' failed: HTTP 429 for https://apis.roblox.com/search-api/omni-search?searchQuery=tycoon&sessionId=ae933ee7-f1a3-4bca-930c-a6bb99cfddce&pageType=all"
-  ],
+  "errors": [],
   "addedGames": []
 }
