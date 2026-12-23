@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:31:35Z",
+  "generatedAt": "2026-12-23T10:13:31Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -465,7 +465,7 @@
       "description": "Transform your park with the new dynamic snow weather and greatly increased guest counts, making your park more lively than ever!",
       "startTime": "2026-12-23T10:00:42.596+00:00",
       "endTime": "2026-12-30T10:00:42.596+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/3171044226056192561",
       "rbxcodesUrl": "https://rbxcodes.online/codes/theme-park-tycoon-2"
     },
