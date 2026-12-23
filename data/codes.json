@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:23:43Z",
+  "generatedAt": "2026-12-23T19:24:29Z",
   "checkedGames": {
     "1-assassin-leveling": "2026-12-23T19:23:43Z",
     "1-crush-the-floor": "2026-12-23T19:23:43Z",
@@ -345,7 +345,7 @@
     "vehicles-ragdoll-restaurant": "2026-12-19T05:10:12Z",
     "violence-district": "2026-12-23T19:23:43Z",
     "volleyball-legends": "2026-12-23T19:23:43Z",
-    "voxel-magic-battles": "2026-12-23T19:23:43Z",
+    "voxel-magic-battles": "2026-12-23T19:24:29Z",
     "voxel-wars": "2026-12-23T19:23:43Z",
     "w15-throw-a-coin": "2026-12-23T19:23:43Z",
     "w5-1-anime-destroy-planet": "2026-12-23T19:23:43Z",
@@ -3525,6 +3525,30 @@
       "sourceUrl": "https://www.roblox.com/games/126782143050830",
       "firstSeenAt": "2026-12-19T19:38:16Z",
       "lastCheckedAt": "2026-12-19T19:38:16Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "voxel-magic-battles",
+      "gameName": "[🎄] Voxel Magic Battles",
+      "universeId": 10773220786,
+      "code": "CHRISTMAS2",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/126782143050830",
+      "firstSeenAt": "2026-12-23T19:24:29Z",
+      "lastCheckedAt": "2026-12-23T19:24:29Z",
+      "source": "roblox-description"
+    },
+    {
+      "gameSlug": "voxel-magic-battles",
+      "gameName": "[🎄] Voxel Magic Battles",
+      "universeId": 10773220786,
+      "code": "CHRISTMAS3",
+      "reward": "",
+      "status": "active",
+      "sourceUrl": "https://www.roblox.com/games/126782143050830",
+      "firstSeenAt": "2026-12-23T19:24:29Z",
+      "lastCheckedAt": "2026-12-23T19:24:29Z",
       "source": "roblox-description"
     },
     {

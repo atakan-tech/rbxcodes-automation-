@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T19:21:05Z",
-  "count": 5,
+  "generatedAt": "2026-12-23T19:24:29Z",
+  "count": 3,
   "autoPromotedCount": 1,
   "candidates": [
     {
@@ -53,34 +53,6 @@
       "firstSeenAt": "2026-12-21T15:44:50Z",
       "reviewReason": "short_generic_word",
       "lastReviewedAt": "2026-12-23T19:11:06Z"
-    },
-    {
-      "game": "[🎄] Voxel Magic Battles",
-      "slug": "voxel-magic-battles",
-      "universeId": 10773220786,
-      "code": "CHRISTMAS2",
-      "status": "active",
-      "reward": "",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/126782143050830",
-      "snippet": "...s to earn 🎄 Christmas event live now 🆕 New magic every week 🎟️ CODES 6KLIKES CHRISTMAS1 CHRISTMAS2 CHRISTMAS3 LEVIAHORRAY (join the group first) 👍 Next code at 10,000 likes!",
-      "detectedAt": "2026-12-23T19:21:05Z",
-      "playing": 268,
-      "gameUpdated": "2026-12-23T19:10:50.619Z"
-    },
-    {
-      "game": "[🎄] Voxel Magic Battles",
-      "slug": "voxel-magic-battles",
-      "universeId": 10773220786,
-      "code": "CHRISTMAS3",
-      "status": "active",
-      "reward": "",
-      "sourceType": "roblox_description",
-      "sourceUrl": "https://www.roblox.com/games/126782143050830",
-      "snippet": "...Christmas event live now 🆕 New magic every week 🎟️ CODES 6KLIKES CHRISTMAS1 CHRISTMAS2 CHRISTMAS3 LEVIAHORRAY (join the group first) 👍 Next code at 10,000 likes!",
-      "detectedAt": "2026-12-23T19:21:05Z",
-      "playing": 268,
-      "gameUpdated": "2026-12-23T19:10:50.619Z"
     }
   ]
 }

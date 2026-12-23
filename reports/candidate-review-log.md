@@ -1,9 +1,9 @@
 # Candidate Review Log
 
-- **Timestamp (UTC):** 2026-12-23T19:11:06Z
+- **Timestamp (UTC):** 2026-12-23T19:24:29Z
 - **Mode:** LIVE
-- **Input candidates:** 4
-- **Promoted:** 1
+- **Input candidates:** 5
+- **Promoted:** 2
 - **Rejected:** 0
 - **Kept (borderline):** 3
 - **Expired (>14d):** 0
@@ -12,7 +12,8 @@
 
 | Game | Slug | Code | Source | Reason |
 | --- | --- | --- | --- | --- |
-| [❄️] Throw a Net for Sea Monsters! | `world-2-throw-a-net-for-sea-animals` | `CHRISTMAS` | `roblox_description` | `verified_live_code_context` |
+| [🎄] Voxel Magic Battles | `voxel-magic-battles` | `CHRISTMAS2` | `roblox_description` | `verified_live_code_context` |
+| [🎄] Voxel Magic Battles | `voxel-magic-battles` | `CHRISTMAS3` | `roblox_description` | `verified_live_code_context` |
 
 ## Kept (Borderline)
 
