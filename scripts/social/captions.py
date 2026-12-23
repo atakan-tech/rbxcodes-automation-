@@ -188,37 +188,90 @@ def x_expired_reply_caption(game: dict) -> str:
     return assert_public_text(text, label="X expired reply caption")
 
 
-def pinterest_title(game: dict, now: datetime | None = None) -> str:
-    my = month_year(now)
-    name = game["name"]
-    total = len(game.get("codes") or [])
-    titles = [
-        f"{name} Roblox Codes ({my})",
-        f"{total} Working {name} Codes ({my})",
-        f"New {name} Codes – {my} List",
-        f"{name} Free Rewards & Codes ({my})",
-    ]
-    title = titles[_variant_index(game, len(titles), salt="pin-title")]
-    return assert_public_text(title[:100], label="Pinterest title")
+PIN_TITLE_MAX = 70
+PIN_DESC_MAX = 220
+PIN_UTM = "utm_source=pinterest"
+
+# Grok 4.7's 4 honest Pinterest templates: (title, description).
+PINTEREST_TEMPLATES: tuple[tuple[str, str], ...] = (
+    (
+        "{Game} Codes ({Month} {Year})",
+        "{N} {Game} codes for {Month} {Year}. Top: {TopCode}{RewardClause}. Cross-checked daily from public sources, not tested in-game. {URL}",
+    ),
+    (
+        "How to Redeem {Game} Codes",
+        "Where to enter {Game} codes, plus {N} codes for {Month} {Year}. Includes {TopCode}. Cross-checked daily from public sources. {URL}",
+    ),
+    (
+        "{Game} Code: {TopCode}",
+        "{TopCode} is a listed {Game} code{RewardClause}. {More} more for {Month} {Year}. Not tested in-game — a code may already be expired. {URL}",
+    ),
+    (
+        "New {Game} Codes | {Month} {Year}",
+        "Updated {Game} code list for {Month} {Year}. {N} codes, led by {TopCode}. Cross-checked daily across public sources. {URL}",
+    ),
+)
 
 
-def pinterest_caption(game: dict, now: datetime | None = None) -> str:
-    codes = _code_list(game, 3)
-    total = len(game.get("codes") or [])
-    name = game["name"]
-    tag = game_tag(game)
-    my = month_year(now)
-    copied = ", ".join(codes)
-    extra = f" and {total - len(codes)} more" if total > len(codes) else ""
-    templates = [
-        f"Working {name} Roblox codes for {my}: {copied}{extra}. All {total} verified codes & rewards on rbxcodes.online. #RobloxCodes #Roblox {tag}",
-        f"Looking for {name} codes in {my}? Try {copied}{extra} — {total} verified active codes updated daily on rbxcodes.online. {tag} #RobloxCodes",
-        f"Unlock free rewards in {name} ({my}): {copied}{extra}. See all {total} active codes + expiry status on rbxcodes.online! #Roblox {tag}",
-        f"Updated {my} list of {total} active {name} codes! Redeem {copied}{extra} now on rbxcodes.online. #RobloxCodes {tag}",
-        f"{name} players: {total} working codes live for {my}, including {copied}{extra}. One-tap copy on rbxcodes.online! {tag} #Roblox",
-        f"Fresh {name} Roblox codes ({my}) — {copied}{extra} ({total} total active). Verified rewards list on rbxcodes.online. #RobloxCodes #Roblox {tag}",
-    ]
-    text = templates[_variant_index(game, len(templates), salt="pin-cap")]
+def pinterest_url(game: dict) -> str:
+    slug = str(game.get("slug") or "").strip()
+    url = fix_url(str(game.get("url") or f"{SITE}/codes/{slug}"), game.get("name"))
+    url = re.sub(r"([?&])(?:src|utm_source)=[^&#]*&?", r"\1", url).rstrip("?&")
+    return url + ("&" if "?" in url else "?") + PIN_UTM
+
+
+def _pin_index(game: dict) -> int:
+    return _variant_index(game, len(PINTEREST_TEMPLATES), salt="pin-tpl")
+
+
+def _pin_fields(game: dict, now: datetime | None) -> dict:
+    stamp = now or datetime.now(timezone.utc)
+    codes = game.get("codes") or []
+    top = codes[0] if codes else {}
+    reward = _clean_reward(top.get("reward"))
+    return {
+        "Game": str(game["name"]).strip(),
+        "Month": stamp.strftime("%B"),
+        "Year": stamp.strftime("%Y"),
+        "TopCode": str(top.get("code") or "").strip(),
+        "Reward": reward,
+        "N": str(len(codes)),
+        "More": str(max(len(codes) - 1, 0)),
+        "URL": pinterest_url(game),
+    }
+
+
+def _trim(text: str, limit: int) -> str:
+    if len(text) <= limit:
+        return text
+    cut = text[: limit - 1].rstrip()
+    if " " in cut:
+        cut = cut[: cut.rfind(" ")].rstrip(" ,.:;|-")
+    return cut + "…"
+
+
+def pinterest_title(game: dict, now: datetime | None = None, index: int | None = None) -> str:
+    idx = _pin_index(game) if index is None else index
+    f = _pin_fields(game, now)
+    title = PINTEREST_TEMPLATES[idx][0].format(**f)
+    if len(title) > PIN_TITLE_MAX:
+        short = dict(f, Game=_trim(f["Game"], 40))
+        title = _trim(PINTEREST_TEMPLATES[idx][0].format(**short), PIN_TITLE_MAX)
+    return assert_public_text(title, label="Pinterest title")
+
+
+def pinterest_caption(game: dict, now: datetime | None = None, index: int | None = None) -> str:
+    idx = _pin_index(game) if index is None else index
+    f = _pin_fields(game, now)
+    tpl = PINTEREST_TEMPLATES[idx][1]
+    url = f["URL"]
+    text = tpl.format(RewardClause=f" ({f['Reward']})", **f)
+    if len(text) > PIN_DESC_MAX:
+        text = tpl.format(RewardClause="", **f)
+    if len(text) > PIN_DESC_MAX:
+        body = text[: -len(url)].rstrip()
+        body = _trim(body, PIN_DESC_MAX - len(url) - 1)
+        text = f"{body} {url}"
     return assert_public_text(text, label="Pinterest caption")
 
 

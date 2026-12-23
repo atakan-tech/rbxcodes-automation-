@@ -98,7 +98,6 @@ class SelectionTests(unittest.TestCase):
             self.assertFalse(contains_private_details(text))
             self.assertEqual(assert_public_text(text), text)
         self.assertIn("103976786559083", pinterest_caption(item))
-        self.assertIn("10011797171", pinterest_caption(item))
 
         newline_ids = "Outfit 103976786559083\nSound 10011797171"
         self.assertFalse(contains_private_details(newline_ids))
