@@ -1,25 +1,14 @@
 {
-  "generatedAt": "2026-12-23T06:10:51Z",
+  "generatedAt": "2026-12-23T06:19:41Z",
   "dryRun": false,
   "sources": [
     "https://apis.roblox.com/explore-api/v1/get-sorts",
     "https://apis.roblox.com/search-api/omni-search",
     "https://games.roblox.com/v1/games"
   ],
-  "candidateCount": 559,
-  "unseenCount": 120,
-  "qualifiedCount": 1,
+  "candidateCount": 558,
+  "unseenCount": 116,
+  "qualifiedCount": 0,
   "errors": [],
-  "addedGames": [
-    {
-      "universeId": 10771378822,
-      "placeId": 110928866714033,
-      "slug": "my-anime-card-empire",
-      "name": "My Anime Card Empire",
-      "codes": [
-        "WELCOME"
-      ],
-      "url": "https://rbxcodes.online/codes/my-anime-card-empire"
-    }
-  ]
+  "addedGames": []
 }
