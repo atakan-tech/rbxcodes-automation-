@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:16:36Z",
+  "generatedAt": "2026-12-23T15:37:05Z",
   "events": [
     {
       "eventId": "4677907941014241948",
@@ -491,7 +491,7 @@
       "description": "",
       "startTime": "2026-12-23T15:30:48.918+00:00",
       "endTime": "2026-12-23T19:30:48.918+00:00",
-      "eventStatus": "upcoming",
+      "eventStatus": "active",
       "eventUrl": "https://www.roblox.com/events/3186971771226161752",
       "rbxcodesUrl": "https://rbxcodes.online/codes/anime-pixel-defense"
     },
